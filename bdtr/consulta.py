@@ -20,8 +20,15 @@ Ids: d:<clave del catálogo>, c:<concepto>, eje:<eje>, i:<institución>, l:<luga
 import argparse, collections, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GRAPH = os.path.join(ROOT, "DTR_grafo", "graph.json")
-TEXTOS = os.path.join(ROOT, "DTR_textos")
+
+
+def _primero(*rutas):
+    return next((r for r in rutas if os.path.exists(r)), rutas[0])
+
+
+# funciona desde el repositorio (raíz/bdtr) y desde la carpeta del proyecto (DTR_grafo/bdtr)
+GRAPH = _primero(os.path.join(ROOT, "DTR_grafo", "graph.json"), os.path.join(ROOT, "graph.json"))
+TEXTOS = _primero(os.path.join(ROOT, "DTR_textos"), os.path.join(os.path.dirname(ROOT), "DTR_textos"))
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
