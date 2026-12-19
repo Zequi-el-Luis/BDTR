@@ -1,215 +1,214 @@
-# Informe del grafo de conocimiento DTR
+# Informe del grafo de conocimiento DTR (v2)
 
-- Documentos: 74 (1 con poco texto, probablemente escaneados, sin conexiones)
-- Conceptos: 78
-- Relaciones documento–concepto: 829; relaciones de similitud documento–documento: 113
+_Generado el 2026-12-19 con `DTR_grafo/build.py`._
 
-## Conceptos más centrales (número de documentos conectados)
+## Resumen
 
-- **Sostenibilidad / recursos naturales**: 46 documentos
-- **Municipio**: 36 documentos
-- **México**: 34 documentos
-- **FAO**: 34 documentos
-- **Seguridad alimentaria**: 30 documentos
-- **SAGARPA / SADER**: 27 documentos
-- **Participación**: 24 documentos
-- **Enfoque territorial**: 24 documentos
-- **Innovación**: 23 documentos
-- **Pobreza rural**: 22 documentos
-- **Género y mujeres**: 22 documentos
-- **Extensionismo**: 21 documentos
-- **MERCOSUR / Sudamérica**: 20 documentos
-- **PESA**: 19 documentos
-- **Andes / Comunidad Andina**: 19 documentos
-- **Asistencia técnica**: 18 documentos
-- **Política pública**: 16 documentos
-- **Nutrición**: 16 documentos
-- **IICA**: 16 documentos
-- **Gestión forestal**: 15 documentos
+- **74 documentos** (2 sin texto extraíble: requieren OCR), **75 conceptos** en **8 ejes**, 25 instituciones, 12 lugares y 8 rutas de lectura.
+- 1587 relaciones: trata 978, se_ubica_en 176, publicado_por 105, pertenece_a 75, incluye_lectura 54, cita_o_dialoga_con 52, similar_a 51 y 96 relaciones conceptuales curadas (62 tipos).
+- Confianza: EXTRACTED = detectado en el texto con evidencia citada; CURATED = ontología/catálogo experto; INFERRED = similitud léxica o cita probable.
 
-## Conceptos poco cubiertos (documentos con 3 o más menciones; posibles huecos)
+## Conceptos núcleo (PageRank en la red documento–concepto)
 
-- Productor a productor: 2 documentos
-- Escala ELCSA: 2 documentos
-- Producción para el Bienestar: 3 documentos
-- Transformación productiva: 4 documentos
-- Diagnóstico participativo: 4 documentos
-- UTEP / UTE: 4 documentos
-- PEC (Programa Especial Concurrente): 7 documentos
-- Red GTD: 7 documentos
-- Tlaxcala: 7 documentos
-- CECS / centros de extensión: 9 documentos
-- Consejos de desarrollo rural: 9 documentos
-- Promoción comunitaria: 9 documentos
+| # | Concepto | Eje | Documentos que lo tratan |
+|---|---|---|---|
+| 1 | [Extensionismo rural](../wiki/conceptos/extensionismo.md) | Extensionismo y desarrollo de capacidades | 26 |
+| 2 | [Enfoque territorial](../wiki/conceptos/enfoque_territorial.md) | Fundamentos del enfoque territorial | 26 |
+| 3 | [PESA](../wiki/conceptos/pesa.md) | Políticas, programas e instituciones | 18 |
+| 4 | [Perfil del extensionista / agente de desarrollo](../wiki/conceptos/extensionistas.md) | Extensionismo y desarrollo de capacidades | 23 |
+| 5 | [Pobreza rural](../wiki/conceptos/pobreza.md) | Dimensión social y de bienestar | 27 |
+| 6 | [Seguridad alimentaria y nutricional](../wiki/conceptos/seguridad_alimentaria.md) | Dimensión social y de bienestar | 27 |
+| 7 | [Asistencia técnica](../wiki/conceptos/asistencia_tecnica.md) | Extensionismo y desarrollo de capacidades | 21 |
+| 8 | [Nutrición y alimentación](../wiki/conceptos/nutricion.md) | Dimensión social y de bienestar | 22 |
+| 9 | [Gobierno municipal](../wiki/conceptos/municipio.md) | Dimensión político-institucional | 25 |
+| 10 | [Política pública rural](../wiki/conceptos/politica_publica.md) | Políticas, programas e instituciones | 23 |
+| 11 | [Territorio rural](../wiki/conceptos/territorio.md) | Fundamentos del enfoque territorial | 18 |
+| 12 | [Agencias de Desarrollo Rural (ADR)](../wiki/conceptos/adr.md) | Políticas, programas e instituciones | 15 |
+| 13 | [Agricultura familiar](../wiki/conceptos/agricultura_familiar.md) | Dimensión económica | 17 |
+| 14 | [Escuelas de campo (ECA)](../wiki/conceptos/escuelas_campo.md) | Extensionismo y desarrollo de capacidades | 11 |
+| 15 | [Actores territoriales y alianzas](../wiki/conceptos/actores_territoriales.md) | Dimensión político-institucional | 19 |
+| 16 | [Innovación](../wiki/conceptos/innovacion.md) | Extensionismo y desarrollo de capacidades | 21 |
+| 17 | [Ganadería y silvopastoril](../wiki/conceptos/ganaderia.md) | Dimensión económica | 23 |
+| 18 | [Indicadores](../wiki/conceptos/indicadores.md) | Ciclo de gestión territorial y métodos | 21 |
+| 19 | [Desarrollo de capacidades](../wiki/conceptos/desarrollo_capacidades.md) | Extensionismo y desarrollo de capacidades | 24 |
+| 20 | [Pueblos indígenas](../wiki/conceptos/pueblos_indigenas.md) | Dimensión social y de bienestar | 19 |
+
+## Documentos más centrales
+
+- [El enfoque territorial del desarrollo rural](../wiki/documentos/IICA2003-ET.md) — IICA 2003
+- [Desarrollo territorial rural](../wiki/documentos/RIMISP2004-DTR.md) — RIMISP; FIDA; BID 2004
+- [Las redes de conocimiento para la gestión territorial: el caso de la Red GTD](../wiki/documentos/GYPP2018-REDGTD.md) — Gestión y Política Pública (CIDE) 2018
+- [SiGET 1: Introducción al proceso de gestión del desarrollo de los territorios rurales](../wiki/documentos/IICA2016-SIGET1.md) — IICA 2016
+- [Estructura institucional y participación de actores en la estrategia de desarrollo territorial rural: Paraná Centro y Huamantla](../wiki/documentos/GYPP2015-EDTR.md) — Gestión y Política Pública (CIDE) 2015
+- [Extensionismo y gestión territorial para el desarrollo rural](../wiki/documentos/IICA2012-EXTGT.md) — IICA; INCA Rural; Red GTD 2012
+- [SiGET 5: Tareas operativas en la gestión social del desarrollo de los territorios rurales](../wiki/documentos/IICA2017-SIGET5.md) — IICA 2017
+- [SiGET 4: Tareas estratégicas para la gestión del desarrollo de los territorios rurales](../wiki/documentos/IICA2017-SIGET4.md) — IICA 2017
+- [Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México](../wiki/documentos/IICA2013-CASOS.md) — IICA; Red GTD 2013
+- [Lineamientos operativos de la UTE Agrícola / Sistemas Producto: gestión de modelos productivos](../wiki/documentos/SAGARPA2012-UTE.md) — SAGARPA; INCA Rural 2012
+- [Desarrollo territorial participativo y negociado (DTPN)](../wiki/documentos/FAO2005-DTPN.md) — FAO 2005
+- [Metodología PESA México: manual para agentes de desarrollo rural](../wiki/documentos/FAO2015-PESAMET.md) — FAO; SAGARPA 2015
+
+## Documentos puente (unen comunidades distintas)
+
+- Desarrollo territorial rural (RIMISP2004-DTR): conecta 4 comunidades
+- El enfoque territorial del desarrollo rural (IICA2003-ET): conecta 4 comunidades
+- Extensionismo y gestión territorial para el desarrollo rural (IICA2012-EXTGT): conecta 4 comunidades
+- Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México (IICA2013-CASOS): conecta 4 comunidades
+- Metodología PESA México: manual para agentes de desarrollo rural (FAO2015-PESAMET): conecta 3 comunidades
+- Desarrollo territorial participativo y negociado (DTPN) (FAO2005-DTPN): conecta 4 comunidades
+- Panorama de la seguridad alimentaria y nutricional en México 2012 (FAO2013-PANSAN): conecta 4 comunidades
+- Lineamientos operativos de la UTE Agrícola / Sistemas Producto: gestión de modelos productivos (SAGARPA2012-UTE): conecta 5 comunidades
+- Análisis del extensionismo agrícola en México (OCDE2011-EXT): conecta 5 comunidades
+- Desarrollo territorial, innovación y comunicación rural (FAO2016-COM): conecta 4 comunidades
 
 ## Comunidades temáticas
 
-### Comunidad 1: Sostenibilidad / recursos naturales, Enfoque territorial, Género y mujeres, Pobreza rural
+### 1. Extensionismo rural · Perfil del extensionista / agente de desarrollo · Asistencia técnica
 
-Conceptos: Sostenibilidad / recursos naturales, Enfoque territorial, Género y mujeres, Pobreza rural, MERCOSUR / Sudamérica, Andes / Comunidad Andina, IICA, América Latina, Agricultura familiar, Chile, Concertación / negociación, Institucionalidad, Descentralización, Extensión digital / TIC, Empleo rural no agrícola, Cambio climático, Capital social, RIMISP, Juventud rural, Transformación productiva, Identidad territorial, Vínculos rural-urbanos
+Conceptos: Extensionismo rural, Perfil del extensionista / agente de desarrollo, Asistencia técnica, Agricultura familiar, Innovación, Indicadores, Desarrollo de capacidades, Cadenas de valor y sistemas producto, CECS y centros de seguimiento, Sistematización de experiencias, Transferencia de tecnología, Seguimiento y evaluación, Pequeños productores, Organización y asociatividad, Componente de extensionismo (SAGARPA), Extensión digital y TIC, UTE / UTEP, Gestión del conocimiento y redes, Financiamiento rural, De productor a productor
 
-Documentos:
-- SiGET 5 Tareas operativas gestion social territorios (03_Metodologias_y_manuales)
-- Estrategias reformas e inversiones extension rural America del Sur (01_Extensionismo)
-- Desarrollo territorial rural en ALC (02_Gestion_territorial)
-- Desarrollo territorial innovacion y comunicacion rural (02_Gestion_territorial)
-- Extension rural digital MERCOSUR (01_Extensionismo)
-- El enfoque territorial del desarrollo rural (02_Gestion_territorial)
-- Enfoques de desarrollo territorial y rural (02_Gestion_territorial)
-- Programa sectorial 2025-2030 avance (04_Politicas_y_evaluaciones)
-- Gestion del desarrollo sostenible en territorios rurales metodos para la planificacion (02_Gestion_territorial)
-- Pobreza rural y politicas publicas ALC (04_Politicas_y_evaluaciones)
-- Introduccion al proceso de gestion del desarrollo de los territorios rurales (03_Metodologias_y_manuales)
-- Estrategias y mecanismos que facilitan el acercamiento entre la oferta y demanda de servicios (01_Extensionismo)
-- DTPN Desarrollo territorial participativo y negociado (03_Metodologias_y_manuales)
-- SiGET 4 Tareas estrategicas gestion territorios rurales (03_Metodologias_y_manuales)
-- Politicas para la prosperidad rural (02_Gestion_territorial)
-- Desarrollo rural sostenible enfoque territorial sinopsis (02_Gestion_territorial)
-- Schejtman Berdegue Desarrollo territorial rural (02_Gestion_territorial)
-- Modelos desarrollo rural enfoque territorial (02_Gestion_territorial)
-- Iniciativa regional agricultura familiar y DRT (02_Gestion_territorial)
+- Lineamientos operativos de la UTE Agrícola / Sistemas Producto: gestión de modelos productivos (SAGARPA2012-UTE)
+- Evaluación de resultados del Componente Desarrollo de Capacidades y Extensionismo Rural 2013 (SAGARPA2014-EVAL)
+- Estrategias y mecanismos que facilitan el acercamiento entre la oferta y la demanda de servicios de apoyo a la agricultura familiar (IICA2018-OFDEM)
+- Análisis de procesos del Componente Extensionismo 2016-2017: Chiapas (SAGARPA2017-CHIS)
+- Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café (IICA2013-CAFE)
+- Desarrollo territorial, innovación y comunicación rural (FAO2016-COM)
+- Análisis de procesos del Componente Extensionismo 2016-2017: Estado de México (SAGARPA2017-MEX)
+- Lineamientos operativos de la Unidad Técnica Especializada Pecuaria (UTEP) (SAGARPA2012-UTEP)
+- Extensionismo territorial en un entorno de innovación y buenas prácticas (IICA2017-EXTTER)
+- Modelo de intervención de extensionismo, desarrollo de capacidades y asociatividad para pequeños productores (RIMISP2018-MOD)
+- Desempeño, Visión y Estrategia (DVE) para los servicios de asistencia técnica y extensión rural con énfasis en agricultura familiar (IICA2017-DVE)
+- Análisis del extensionismo agrícola en México (OCDE2011-EXT)
+- Extensión rural digital: necesidades, desafíos y herramientas digitales en el MERCOSUR ampliado (IICA2026-DIGITAL)
+- Estrategias, reformas e inversiones en los sistemas de extensión rural y asistencia técnica en América del Sur (FAO2016-SUR)
+- Informe de avance del Programa Institucional 2020 del INCA Rural (INCA2021-PI)
+- Gestión municipal en SAN y agricultura familiar: la experiencia de El Salvador (FAO2022-MUNSAN)
+- Extensión rural para el desarrollo de la agricultura y la seguridad alimentaria (IICA2010-EXTSAN)
+- El papel de la extensión en procesos de gestión forestal sostenible en México (CH2022-FOREST)
+- ¿Qué son los CECS? Centros Estatales de Capacitación y Seguimiento (SAGARPA-CECS)
+- Asistencia técnica y extensión rural 4.0 (IICA2021-ATER40)
 
-### Comunidad 2: México, SAGARPA / SADER, PESA, Agencias de desarrollo rural (ADR)
+### 2. Enfoque territorial · Territorio rural · Actores territoriales y alianzas
 
-Conceptos: México, SAGARPA / SADER, PESA, Agencias de desarrollo rural (ADR), Traspatio / hogar, Promoción comunitaria, Guerrero, CONEVAL, Agua y suelo
+Conceptos: Enfoque territorial, Territorio rural, Actores territoriales y alianzas, Institucionalidad y transformación institucional, Descentralización y federalismo, Concertación y negociación, Gestión de recursos naturales, Gobernanza territorial, Cohesión social y territorial, Plan / agenda de desarrollo territorial, Multidimensionalidad, Capital social, Transformación productiva, Vínculos rural-urbanos y nueva ruralidad, SiGET (IICA), Capitales del territorio, DTPN (FAO), Identidad territorial, Empleo e ingreso rural no agrícola
 
-Documentos:
-- Diseno de evaluacion PESA (05_Planeacion_ESAN_y_planes)
-- Diplomado promocion comunitaria Manual 5 (05_Planeacion_ESAN_y_planes)
-- Diplomado promocion comunitaria Manual 6 (05_Planeacion_ESAN_y_planes)
-- Experiencias del PESA en Mexico (05_Planeacion_ESAN_y_planes)
-- Diplomado promocion comunitaria Manual 2 (05_Planeacion_ESAN_y_planes)
-- Seguimiento Estrategia Desarrollo Territorial (02_Gestion_territorial)
-- Evaluacion integral PESA 2015 (05_Planeacion_ESAN_y_planes)
-- Diplomado promocion comunitaria Manual 3 (05_Planeacion_ESAN_y_planes)
-- Metodologia PESA Mexico Manual agentes desarrollo rural (03_Metodologias_y_manuales)
-- PESA ante recorte presupuestal (05_Planeacion_ESAN_y_planes)
-- Gobernanza y ADR en el PESA (02_Gestion_territorial)
-- Diplomado promocion comunitaria Manual 1 (05_Planeacion_ESAN_y_planes)
-- 15 anos de PESA (05_Planeacion_ESAN_y_planes)
+- El enfoque territorial del desarrollo rural (IICA2003-ET)
+- Desarrollo territorial rural (RIMISP2004-DTR)
+- SiGET 1: Introducción al proceso de gestión del desarrollo de los territorios rurales (IICA2016-SIGET1)
+- SiGET 5: Tareas operativas en la gestión social del desarrollo de los territorios rurales (IICA2017-SIGET5)
+- SiGET 4: Tareas estratégicas para la gestión del desarrollo de los territorios rurales (IICA2017-SIGET4)
+- Desarrollo territorial participativo y negociado (DTPN) (FAO2005-DTPN)
+- Desarrollo territorial rural en América Latina y el Caribe (FAO2019-DTR)
+- Gestión del desarrollo sostenible en territorios rurales: métodos para la planificación (IICA2008-SEPUL)
+- DTPN: la facilitación para la gobernanza territorial (FAO2013-DTPN)
+- Políticas para la prosperidad rural (IICA2006-PROSP)
+- Desarrollo rural sostenible: enfoque territorial (sinopsis) (IICA2003-SINOP)
+- Enfoques de desarrollo territorial y rural (CIDES2009-ENF)
+- Modelos de desarrollo rural con enfoque territorial en los países de la Comunidad Andina (CAN2012-MOD)
+- Desarrollo territorial rural: análisis de experiencias en Brasil, Chile y México (FAO2007-DTR)
+- Pobreza rural y políticas públicas en América Latina y el Caribe (Tomo II) (FAO2013-POB)
 
-### Comunidad 3: Innovación, Extensionismo, Asistencia técnica, Monitoreo y evaluación
+### 3. Nutrición y alimentación · Gobierno municipal · Escuelas de campo (ECA)
 
-Conceptos: Innovación, Extensionismo, Asistencia técnica, Monitoreo y evaluación, Chiapas, Desarrollo de capacidades, Transferencia de tecnología, Estado de México, Pequeños productores
+Conceptos: Nutrición y alimentación, Gobierno municipal, Escuelas de campo (ECA), Pueblos indígenas, Facilitación, Café, Género y mujeres rurales, Gestión forestal comunitaria, Agroecología, Desarrollo rural sostenible, Cambio climático y resiliencia, Mercados y comercialización, Diagnóstico participativo, Producción para el Bienestar, Escala ELCSA
 
-Documentos:
-- Desempeño, Visión y Estrategia (DVE) para los servicios de Asistencia Técnica y Extensión (01_Extensionismo)
-- Modelo intervencion extensionismo pequenos productores (01_Extensionismo)
-- Analisis del extensionismo agricola en Mexico (01_Extensionismo)
-- Extensionismo territorial en un entorno de innovacion y buenas practicas (01_Extensionismo)
-- extensión rural  para el desarrollo de la agricultura y la seguridad alimentaria (01_Extensionismo)
-- Componente capacidades y extensionismo Informe final 2013 (04_Politicas_y_evaluaciones)
-- Analisis procesos Componente Extensionismo Edomex (04_Politicas_y_evaluaciones)
-- Analisis procesos Componente Extensionismo Chiapas (04_Politicas_y_evaluaciones)
-- Buenas prácticas de extensión para capacitar, organizar y transferir tecnologias a los productores de cafe (01_Extensionismo)
-- ASISTENCIA TÉCNICA Y EXTENSIÓN RURAL 4.0 (01_Extensionismo)
+- Evaluación de procesos del programa Producción para el Bienestar (CONEVAL2022-PPB)
+- Desarrollo territorial con la gente: la experiencia de Caldono (FAO2020-CALDONO)
+- Guía metodológica de escuelas de campo para facilitadores en el proceso de extensión agropecuaria (FAO2009-ECA)
+- Programa Sectorial de Agricultura y Desarrollo Rural 2025-2030: informe de avance (SADER2026-PS)
+- Guía para el establecimiento de escuelas de campo (Plan de Agricultura Familiar) (FAO2011-ECA)
+- Panorama de la seguridad alimentaria y nutricional en México 2012 (FAO2013-PANSAN)
+- Plan Municipal de Desarrollo Rural Sustentable 2008-2010, San Francisco Ozolotepec (OAX2008-PMDRS)
+- Reglas de operación del programa Producción para el Bienestar 2026 (SADER2026-ROP)
+- Modelo de intervención en SAN a nivel municipal (San Juan de Limay) (FAO2012-SANMUN)
+- Guía para el establecimiento de escuelas de campo con enfoque de SAN (FAO2022-ECASAN)
+- Escala Latinoamericana y Caribeña de Seguridad Alimentaria (ELCSA) (FAO2012-ELCSA)
+- Plan de gestión comunitario y territorial Huañaco Millao (FAO2012-HUANACO)
+- Guía metodológica para ECA en sistemas silvopastoriles agroecológicos (FAO2015-ECASILVO)
+- Iniciativa regional agricultura familiar y desarrollo rural territorial (FAO2015-IR)
+- Guía metodológica de sistematización (FAO2004-SIST)
+- Diagnóstico rural participativo y planificación comunitaria (FAO2008-DRP)
 
-### Comunidad 4: Municipio, Pueblos indígenas, Café, Cadenas de valor
+### 4. PESA · Pobreza rural · Seguridad alimentaria y nutricional
 
-Conceptos: Municipio, Pueblos indígenas, Café, Cadenas de valor, Consejos de desarrollo rural, Ley de Desarrollo Rural Sustentable, Oaxaca, Organización de productores, Tlaxcala, Proyectos productivos, Plan de desarrollo territorial
+Conceptos: PESA, Pobreza rural, Seguridad alimentaria y nutricional, Agencias de Desarrollo Rural (ADR), Ganadería y silvopastoril, Participación social, Promoción comunitaria, Traspatio y hogar saludable, Focalización y selección de territorios, Reglas de operación, Proyectos productivos, Agua y suelo, Juventud rural, Planeación participativa
 
-Documentos:
-- Construyendo el DRS en los territorios de Mexico (02_Gestion_territorial)
-- Extensionismo y Gestión Territorial para el Desarrollo Rural (01_Extensionismo)
-- Desarrollo territorial rural (02_Gestion_territorial)
-- PMDRS San Francisco Ozolotepec (05_Planeacion_ESAN_y_planes)
-- Catastro politicas DTR Mexico (02_Gestion_territorial)
-- Desarrollo territorial con la gente (02_Gestion_territorial)
-- Estructura institucional EDTR Parana Huamantla (02_Gestion_territorial)
+- Metodología PESA México: manual para agentes de desarrollo rural (FAO2015-PESAMET)
+- Gobernanza y agencias de desarrollo rural en el PESA (AGER2020-ADR)
+- Evaluación integral del desempeño del PESA 2015 en Tlaxcala (TLAX2016-PESA)
+- Experiencias del PESA en México (FAO2014-PESAEXP)
+- Diplomado en promoción comunitaria, Manual 2: Aprendiendo a ser agente de cambio (FAO2014-DIP2)
+- Diplomado en promoción comunitaria, Manual 1: Entrando al camino del desarrollo (FAO2014-DIP1)
+- Catastro de políticas y programas de desarrollo territorial rural en México (RIMISP2009-CAT)
+- Diseño de evaluación del PESA (CONEVAL2015-PESA)
+- Diplomado en promoción comunitaria, Manual 4: La seguridad alimentaria en mi comunidad (FAO2014-DIP4)
+- Diplomado en promoción comunitaria, Manual 5: Lo que podemos hacer para mejorar (FAO2014-DIP5)
+- Enfoque territorial participativo (FAO2013-ETP)
+- Diplomado en promoción comunitaria, Manual 3: Promoviendo el cambio en la comunidad (FAO2014-DIP3)
+- Diplomado en promoción comunitaria, Manual 6: Tendiendo puentes para el desarrollo (FAO2014-DIP6)
+- El PESA ante el recorte presupuestal 2017 (EA2017-PESA)
 
-### Comunidad 5: FAO, Seguridad alimentaria, Participación, Nutrición
+### 5. Política pública rural · Ciclo de gestión territorial · Estrategia de Desarrollo Territorial (EDT/EDTR)
 
-Conceptos: FAO, Seguridad alimentaria, Participación, Nutrición, Mercados, Sistematización
+Conceptos: Política pública rural, Ciclo de gestión territorial, Estrategia de Desarrollo Territorial (EDT/EDTR), Ley de Desarrollo Rural Sustentable, Consejos de desarrollo rural sustentable, Red GTD, Programa Especial Concurrente (PEC)
 
-Documentos:
-- Gestion municipal SAN y agricultura familiar (05_Planeacion_ESAN_y_planes)
-- Diplomado promocion comunitaria Manual 4 Seguridad alimentaria (05_Planeacion_ESAN_y_planes)
-- Guia metodologica de sistematizacion (05_Planeacion_ESAN_y_planes)
-- Panorama SAN Mexico 2012 (05_Planeacion_ESAN_y_planes)
-- Modelo intervencion SAN nivel municipal (05_Planeacion_ESAN_y_planes)
-- Enfoque territorial participativo (03_Metodologias_y_manuales)
-- Asistencia tecnica y extension rural participativa ALC (01_Extensionismo)
+- Las redes de conocimiento para la gestión territorial: el caso de la Red GTD (GYPP2018-REDGTD)
+- Estructura institucional y participación de actores en la estrategia de desarrollo territorial rural: Paraná Centro y Huamantla (GYPP2015-EDTR)
+- Extensionismo y gestión territorial para el desarrollo rural (IICA2012-EXTGT)
+- Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México (IICA2013-CASOS)
+- Seguimiento a la Estrategia de Desarrollo Territorial (IICA2011-EDT)
+- Construyendo el desarrollo rural sustentable en los territorios de México (IICA2005-MX)
 
-### Comunidad 6: Indicadores, INCA Rural, CECS / centros de extensión, UTEP / UTE
+## Conexiones sorprendentes
 
-Conceptos: Indicadores, INCA Rural, CECS / centros de extensión, UTEP / UTE, PEC (Programa Especial Concurrente)
+Pares de documentos muy parecidos que pertenecen a carpetas o instituciones distintas:
 
-Documentos:
-- Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México (02_Gestion_territorial)
-- Lineamientos operativos UTEP (03_Metodologias_y_manuales)
-- Informe avance Programa Institucional 2020 (01_Extensionismo)
-- SAGARPA Lineamientos operativos UTE gestion de modelos (03_Metodologias_y_manuales)
-- SAGARPA Boletin 1 Que son los CECS (01_Extensionismo)
+- Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México ↔ ¿Qué son los CECS? Centros Estatales de Capacitación y Seguimiento (similitud 0.254)
+- Extensionismo territorial en un entorno de innovación y buenas prácticas ↔ Análisis de procesos del Componente Extensionismo 2016-2017: Chiapas (similitud 0.209)
+- Iniciativa regional agricultura familiar y desarrollo rural territorial ↔ SiGET 1: Introducción al proceso de gestión del desarrollo de los territorios rurales (similitud 0.209)
+- Extensionismo territorial en un entorno de innovación y buenas prácticas ↔ Evaluación de resultados del Componente Desarrollo de Capacidades y Extensionismo Rural 2013 (similitud 0.195)
+- Extensionismo y gestión territorial para el desarrollo rural ↔ Evaluación de resultados del Componente Desarrollo de Capacidades y Extensionismo Rural 2013 (similitud 0.172)
+- Extensionismo territorial en un entorno de innovación y buenas prácticas ↔ Análisis de procesos del Componente Extensionismo 2016-2017: Estado de México (similitud 0.165)
+- Diseño de evaluación del PESA ↔ Metodología PESA México: manual para agentes de desarrollo rural (similitud 0.164)
+- Estructura institucional y participación de actores en la estrategia de desarrollo territorial rural: Paraná Centro y Huamantla ↔ Extensionismo y gestión territorial para el desarrollo rural (similitud 0.163)
+- Metodología PESA México: manual para agentes de desarrollo rural ↔ Evaluación integral del desempeño del PESA 2015 en Tlaxcala (similitud 0.153)
+- Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México ↔ Lineamientos operativos de la UTE Agrícola / Sistemas Producto: gestión de modelos productivos (similitud 0.143)
 
-### Comunidad 7: Facilitación, Ganadería / silvopastoril, Escuelas de campo, Agroecología
+## Diálogos entre textos (citas probables)
 
-Conceptos: Facilitación, Ganadería / silvopastoril, Escuelas de campo, Agroecología, Gobernanza
+- **El enfoque territorial del desarrollo rural** es retomado por 17 documentos
+- **Desarrollo territorial rural** es retomado por 13 documentos
+- **Análisis del extensionismo agrícola en México** es retomado por 5 documentos
+- **Construyendo el desarrollo rural sustentable en los territorios de México** es retomado por 5 documentos
+- **Desarrollo territorial participativo y negociado (DTPN)** es retomado por 4 documentos
+- **Metodología PESA México: manual para agentes de desarrollo rural** es retomado por 3 documentos
+- **SiGET 1: Introducción al proceso de gestión del desarrollo de los territorios rurales** es retomado por 2 documentos
+- **Escala Latinoamericana y Caribeña de Seguridad Alimentaria (ELCSA)** es retomado por 1 documentos
+- **Gestión del desarrollo sostenible en territorios rurales: métodos para la planificación** es retomado por 1 documentos
+- **Las redes de conocimiento para la gestión territorial: el caso de la Red GTD** es retomado por 1 documentos
 
-Documentos:
-- Guia escuelas de campo sistemas silvopastoriles (03_Metodologias_y_manuales)
-- Guia escuelas de campo para facilitadores extension (03_Metodologias_y_manuales)
-- Guia para el establecimiento de escuelas de campo (03_Metodologias_y_manuales)
-- DTPN Facilitacion para la gobernanza territorial (03_Metodologias_y_manuales)
-- Guia escuelas de campo seguridad alimentaria y nutricional (03_Metodologias_y_manuales)
+## Huecos de la biblioteca (conceptos con poca cobertura)
 
-### Comunidad 8: Gestión forestal, Diagnóstico participativo
+- Escala ELCSA: 2 documentos con ≥3 menciones
+- De productor a productor: 3 documentos con ≥3 menciones
+- Producción para el Bienestar: 3 documentos con ≥3 menciones
+- SiGET (IICA): 3 documentos con ≥3 menciones
+- DTPN (FAO): 3 documentos con ≥3 menciones
+- Empleo e ingreso rural no agrícola: 4 documentos con ≥3 menciones
+- UTE / UTEP: 5 documentos con ≥3 menciones
+- Financiamiento rural: 6 documentos con ≥3 menciones
+- Red GTD: 6 documentos con ≥3 menciones
+- Programa Especial Concurrente (PEC): 7 documentos con ≥3 menciones
+- Componente de extensionismo (SAGARPA): 7 documentos con ≥3 menciones
+- CECS y centros de seguimiento: 8 documentos con ≥3 menciones
 
-Conceptos: Gestión forestal, Diagnóstico participativo
+Sugerencias del experto DTR para completar la biblioteca: textos recientes sobre **financiamiento rural**, **juventud y relevo generacional**, **circuitos cortos y mercados territoriales**, **cambio climático en territorios**, y la serie completa **SiGET (fascículos 2 y 3)** del IICA; además, aplicar OCR a los documentos escaneados.
 
-Documentos:
-- Plan gestion comunitario territorial Huanaco Millao (05_Planeacion_ESAN_y_planes)
-- Papel de la extension en gestion forestal sostenible Mexico (01_Extensionismo)
-- Diagnostico rural participativo y planificacion comunitaria (05_Planeacion_ESAN_y_planes)
+## Preguntas que el grafo responde bien
 
-### Comunidad 9: Política pública, Gestión territorial, Gestión del conocimiento, Red GTD
-
-Conceptos: Política pública, Gestión territorial, Gestión del conocimiento, Red GTD
-
-Documentos:
-- Redes de conocimiento gestion territorial Red GTD (02_Gestion_territorial)
-
-### Comunidad 10: Reglas de operación, Producción para el Bienestar
-
-Conceptos: Reglas de operación, Producción para el Bienestar
-
-Documentos:
-- Evaluacion procesos Produccion para el Bienestar (04_Politicas_y_evaluaciones)
-- Reglas de operacion Produccion para el Bienestar (04_Politicas_y_evaluaciones)
-
-### Comunidad 11: Escala ELCSA
-
-Conceptos: Escala ELCSA
-
-Documentos:
-- Escala ELCSA seguridad alimentaria (05_Planeacion_ESAN_y_planes)
-
-### Comunidad 14: 
-
-Conceptos: 
-
-Documentos:
-- Experiencias de los extensionistas de la red de alto rendimiento en el desarrollo rural en Mexico (01_Extensionismo)
-
-## Documentos puente (conectan más comunidades distintas)
-
-- SiGET 5 Tareas operativas gestion social territorios (03_Metodologias_y_manuales): 7 comunidades
-- Reglas de operacion Produccion para el Bienestar (04_Politicas_y_evaluaciones): 7 comunidades
-- Programa sectorial 2025-2030 avance (04_Politicas_y_evaluaciones): 7 comunidades
-- Gobernanza y ADR en el PESA (02_Gestion_territorial): 7 comunidades
-- Escala ELCSA seguridad alimentaria (05_Planeacion_ESAN_y_planes): 7 comunidades
-- Analisis procesos Componente Extensionismo Chiapas (04_Politicas_y_evaluaciones): 7 comunidades
-- SiGET 4 Tareas estrategicas gestion territorios rurales (03_Metodologias_y_manuales): 6 comunidades
-- Seguimiento Estrategia Desarrollo Territorial (02_Gestion_territorial): 6 comunidades
-- Plan gestion comunitario territorial Huanaco Millao (05_Planeacion_ESAN_y_planes): 6 comunidades
-- Papel de la extension en gestion forestal sostenible Mexico (01_Extensionismo): 6 comunidades
-
-## Pares de documentos más parecidos
-
-- Guia para el establecimiento de escuelas de campo ↔ Guia escuelas de campo seguridad alimentaria y nutricional (similitud 0.976)
-- SAGARPA Boletin 1 Que son los CECS ↔ SAGARPA Lineamientos operativos UTE gestion de modelos (similitud 0.948)
-- Extensionismo territorial en un entorno de innovacion y buenas practicas ↔ Analisis del extensionismo agricola en Mexico (similitud 0.942)
-- Metodologia PESA Mexico Manual agentes desarrollo rural ↔ Experiencias del PESA en Mexico (similitud 0.936)
-- Diseno de evaluacion PESA ↔ 15 anos de PESA (similitud 0.925)
-- Diplomado promocion comunitaria Manual 2 ↔ Diplomado promocion comunitaria Manual 3 (similitud 0.925)
-- Diplomado promocion comunitaria Manual 2 ↔ Diplomado promocion comunitaria Manual 6 (similitud 0.924)
-- Desarrollo rural sostenible enfoque territorial sinopsis ↔ El enfoque territorial del desarrollo rural (similitud 0.92)
+- ¿Qué textos definen el enfoque territorial y cómo evolucionó de 2003 a 2019?
+- ¿Cómo se conecta el extensionismo con la gestión territorial en México?
+- ¿Qué metodología siguen las ADR del PESA y cómo se evaluó?
+- ¿Qué instrumentos crea la LDRS para la planeación territorial?
+- ¿Qué método uso para un diagnóstico participativo y luego un plan territorial?
+- ¿Qué dice la política vigente (Producción para el Bienestar 2026) sobre acompañamiento técnico?

@@ -1,0 +1,25 @@
+# IICA
+
+21 documentos en la biblioteca.
+
+- s/f · [Experiencias de los extensionistas de la Red de Alto Rendimiento en el desarrollo rural en México](../documentos/IICA-RAR.md) (IICA)
+- 2003 · [Desarrollo rural sostenible: enfoque territorial (sinopsis)](../documentos/IICA2003-SINOP.md) (IICA 2003)
+- 2003 · [El enfoque territorial del desarrollo rural](../documentos/IICA2003-ET.md) (IICA 2003)
+- 2005 · [Construyendo el desarrollo rural sustentable en los territorios de México](../documentos/IICA2005-MX.md) (IICA 2005)
+- 2006 · [Políticas para la prosperidad rural](../documentos/IICA2006-PROSP.md) (IICA 2006)
+- 2008 · [Gestión del desarrollo sostenible en territorios rurales: métodos para la planificación](../documentos/IICA2008-SEPUL.md) (IICA 2008)
+- 2009 · [Enfoques de desarrollo territorial y rural](../documentos/CIDES2009-ENF.md) (CIDES-UMSA; RIMISP; IICA 2009)
+- 2010 · [Extensión rural para el desarrollo de la agricultura y la seguridad alimentaria](../documentos/IICA2010-EXTSAN.md) (IICA 2010)
+- 2011 · [Análisis del extensionismo agrícola en México](../documentos/OCDE2011-EXT.md) (OCDE; SAGARPA; IICA 2011)
+- 2011 · [Seguimiento a la Estrategia de Desarrollo Territorial](../documentos/IICA2011-EDT.md) (IICA; INCA Rural; Red GTD 2011)
+- 2012 · [Extensionismo y gestión territorial para el desarrollo rural](../documentos/IICA2012-EXTGT.md) (IICA; INCA Rural; Red GTD 2012)
+- 2013 · [Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café](../documentos/IICA2013-CAFE.md) (IICA 2013)
+- 2013 · [Análisis de casos de gestión territorial y de capacidades para el desarrollo rural en México](../documentos/IICA2013-CASOS.md) (IICA; Red GTD 2013)
+- 2016 · [SiGET 1: Introducción al proceso de gestión del desarrollo de los territorios rurales](../documentos/IICA2016-SIGET1.md) (IICA 2016)
+- 2017 · [Desempeño, Visión y Estrategia (DVE) para los servicios de asistencia técnica y extensión rural con énfasis en agricultura familiar](../documentos/IICA2017-DVE.md) (IICA 2017)
+- 2017 · [Extensionismo territorial en un entorno de innovación y buenas prácticas](../documentos/IICA2017-EXTTER.md) (IICA 2017)
+- 2017 · [SiGET 4: Tareas estratégicas para la gestión del desarrollo de los territorios rurales](../documentos/IICA2017-SIGET4.md) (IICA 2017)
+- 2017 · [SiGET 5: Tareas operativas en la gestión social del desarrollo de los territorios rurales](../documentos/IICA2017-SIGET5.md) (IICA 2017)
+- 2018 · [Estrategias y mecanismos que facilitan el acercamiento entre la oferta y la demanda de servicios de apoyo a la agricultura familiar](../documentos/IICA2018-OFDEM.md) (IICA 2018)
+- 2021 · [Asistencia técnica y extensión rural 4.0](../documentos/IICA2021-ATER40.md) (IICA 2021)
+- 2026 · [Extensión rural digital: necesidades, desafíos y herramientas digitales en el MERCOSUR ampliado](../documentos/IICA2026-DIGITAL.md) (IICA 2026)

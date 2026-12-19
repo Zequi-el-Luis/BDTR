@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BDTR · Navegador del grafo DTR</title>
+<meta name="claude:search" content="Navegador interactivo de un grafo de conocimiento sobre desarrollo territorial rural, extensionismo y gestión territorial. Se busca un concepto o documento, se filtra por eje, institución o año, y se abre su ficha con relaciones y fragmentos de evidencia. Mapa de red con nodos de colores, listas de conceptos, tabla de documentos y rutas de lectura.">
+<style>
+:root{color-scheme:light;--bg:#f7f5ef;--panel:#fffdf8;--ink:#1f2a24;--mute:#5d6a62;--line:#d9d3c4;--acc:#2f6b4f;--acc2:#b5651d;--hl:#c2185b;
+--t-documento:#3b6ea5;--t-concepto:#2f8a57;--t-eje:#1f2a24;--t-institucion:#b5651d;--t-lugar:#8a6d3b;--t-ruta:#7b3fa0}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:12px 18px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--panel)}
+header h1{font-size:18px;margin:0}
+header .sub{color:var(--mute);font-size:13px}
+nav.tabs{display:flex;gap:4px;margin-left:auto}
+nav.tabs button{border:1px solid var(--line);background:transparent;padding:7px 12px;border-radius:6px;cursor:pointer;font:inherit}
+nav.tabs button[aria-selected=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+main{display:grid;grid-template-columns:280px minmax(0,1fr) 380px;height:calc(100vh - 58px)}
+@media(max-width:1100px){main{grid-template-columns:1fr;height:auto}#stage{height:70vh}}
+aside{background:var(--panel);overflow:auto;padding:14px;border-right:1px solid var(--line)}
+#detail{border-right:0;border-left:1px solid var(--line)}
+label.h{display:block;font-size:12px;font-weight:600;color:var(--mute);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04em}
+input[type=search],select{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.chk{display:flex;align-items:center;gap:6px;font-size:14px;margin:3px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}
+#results{list-style:none;padding:0;margin:8px 0;max-height:260px;overflow:auto}
+#results li,.list li{padding:6px 8px;border-radius:6px;cursor:pointer;display:flex;gap:6px;align-items:baseline}
+#results li:hover,.list li:hover,#results li:focus,.list li:focus{background:#eef3ee;outline:none}
+#stage{position:relative;overflow:hidden}
+canvas{display:block;width:100%;height:100%;cursor:grab}
+.view{display:none;height:100%;overflow:auto;padding:18px}
+.view.on{display:block}
+#mapview{padding:0}
+.legend{position:absolute;left:10px;bottom:10px;background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px}
+.legend span{margin-right:10px;white-space:nowrap}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
+.zoom button,.btn{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer;font:inherit}
+.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+#detail h2{font-size:18px;margin:4px 0 6px;line-height:1.25}
+.badge{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;color:#fff;margin-right:4px}
+.meta{font-size:13px;color:var(--mute)}
+.desc{background:#f3f0e6;border-left:3px solid var(--acc);padding:8px 10px;margin:10px 0;font-size:14px}
+.nb h3{font-size:13px;margin:14px 0 4px;color:var(--acc2);text-transform:uppercase;letter-spacing:.03em}
+.nb ul{list-style:none;margin:0;padding:0}
+.nb li{padding:5px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.nb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);cursor:pointer}
+.ev{display:block;font-size:12px;color:var(--mute);font-style:italic;margin-top:2px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{cursor:pointer;background:#f3f0e6;position:sticky;top:0}
+tr:hover td{background:#f7faf7;cursor:pointer}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.card h3{margin:0 0 4px}
+.card ol{margin:8px 0 0;padding-left:22px}
+.card li{margin:4px 0;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.pill{display:inline-block;background:#eef3ee;border-radius:12px;padding:2px 8px;margin:2px;font-size:13px;cursor:pointer}
+.hint{font-size:12px;color:var(--mute)}
+#pathbox{display:none;background:#fff3f7;border:1px solid #f0c0d0;border-radius:8px;padding:8px;margin-top:8px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>BDTR · Grafo de conocimiento del Desarrollo Territorial Rural</h1>
+  <div class="sub" id="stats"></div></div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-v="mapview">Mapa</button>
+    <button role="tab" aria-selected="false" data-v="conceptview">Conceptos</button>
+    <button role="tab" aria-selected="false" data-v="docview">Documentos</button>
+    <button role="tab" aria-selected="false" data-v="rutaview">Rutas de lectura</button>
+  </nav>
+</header>
+<main>
+  <aside id="filters">
+    <label class="h" for="q">Buscar</label>
+    <input id="q" type="search" placeholder="concepto, título, autor, palabra clave…" autocomplete="off">
+    <ul id="results" aria-label="Resultados"></ul>
+    <label class="h">Tipos de nodo</label>
+    <div id="types"></div>
+    <label class="h" for="fEje">Eje temático</label>
+    <select id="fEje"><option value="">Todos</option></select>
+    <label class="h" for="fFolder">Carpeta</label>
+    <select id="fFolder"><option value="">Todas</option></select>
+    <label class="h" for="fInst">Institución</label>
+    <select id="fInst"><option value="">Todas</option></select>
+    <label class="h" for="fYear">Publicados desde: <span id="yv"></span></label>
+    <input id="fYear" type="range" min="2000" max="2026" value="2000" style="width:100%">
+    <label class="h">Relaciones</label>
+    <div id="rels"></div>
+    <div class="row"><button class="btn" id="reset">Limpiar filtros</button></div>
+    <p class="hint">Clic en un nodo para ver su ficha. «Enfocar» muestra solo su vecindario. Comparte un nodo con el enlace de la barra de direcciones (#id).</p>
+  </aside>
+  <section id="stage">
+    <div class="view on" id="mapview">
+      <canvas id="cv" aria-label="Mapa del grafo"></canvas>
+      <div class="zoom"><button id="zin" aria-label="Acercar">＋</button><button id="zout" aria-label="Alejar">－</button><button id="zfit" aria-label="Encuadrar">⤢</button></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div class="view" id="conceptview"></div>
+    <div class="view" id="docview"></div>
+    <div class="view" id="rutaview"></div>
+  </section>
+  <aside id="detail"><p class="hint">Selecciona un nodo en el mapa, en la búsqueda o en las listas.</p>
+  <div id="pathbox"></div></aside>
+</main>
+<script>
+const DATA=/*__DATA__*/null;
+const TYPES={documento:"Documentos",concepto:"Conceptos",eje:"Ejes",institucion:"Instituciones",lugar:"Lugares",ruta:"Rutas"};
+const RELS={trata:"Documento trata concepto",similar_a:"Documentos similares",cita_o_dialoga_con:"Cita / dialoga con",publicado_por:"Publicado por",se_ubica_en:"Se ubica en",pertenece_a:"Concepto en eje",incluye_lectura:"Ruta de lectura",curada:"Relaciones conceptuales"};
+const css=getComputedStyle(document.documentElement);
+const COL=t=>css.getPropertyValue('--t-'+t).trim()||'#888';
+const N=DATA.nodes, TOPC=new Set(N.filter(n=>n.type==='concepto').sort((a,b)=>b.pagerank-a.pagerank).slice(0,10).map(n=>n.id)), byId=new Map(N.map(n=>[n.id,n]));
+const adj=new Map(N.map(n=>[n.id,[]]));
+DATA.links.forEach(l=>{l.cat=RELS[l.relation]?l.relation:'curada';adj.get(l.source).push([l.target,l]);adj.get(l.target).push([l.source,l]);});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+N.forEach(n=>{n._s=norm([n.label,n.clave,n.autores,n.institucion,n.description,(n.keywords||[]).join(' '),n.eje_label].join(' '));});
+
+// estado
+const st={types:new Set(['documento','concepto','eje','institucion','ruta']),rels:new Set(['trata','cita_o_dialoga_con','curada','pertenece_a','similar_a']),eje:'',folder:'',inst:'',year:2000,sel:null,focus:null,path:null};
+
+// ---------- controles
+const nd=(t)=>N.filter(n=>n.type===t).length;
+document.getElementById('stats').textContent=`${nd('documento')} documentos · ${nd('concepto')} conceptos · ${nd('eje')} ejes · ${nd('institucion')} instituciones · ${DATA.links.length} relaciones · generado ${DATA.generado}`;
+const tdiv=document.getElementById('types');
+Object.entries(TYPES).forEach(([t,l])=>{tdiv.insertAdjacentHTML('beforeend',`<label class="chk"><input type="checkbox" data-t="${t}" ${st.types.has(t)?'checked':''}><span class="dot" style="background:${COL(t)}"></span>${l} (${nd(t)})</label>`);});
+tdiv.addEventListener('change',e=>{const t=e.target.dataset.t;e.target.checked?st.types.add(t):st.types.delete(t);draw();});
+const rdiv=document.getElementById('rels');
+Object.entries(RELS).forEach(([r,l])=>{rdiv.insertAdjacentHTML('beforeend',`<label class="chk"><input type="checkbox" data-r="${r}" ${st.rels.has(r)?'checked':''}>${l}</label>`);});
+rdiv.addEventListener('change',e=>{const r=e.target.dataset.r;e.target.checked?st.rels.add(r):st.rels.delete(r);draw();});
+const fill=(id,vals)=>{const s=document.getElementById(id);vals.forEach(([v,l])=>s.insertAdjacentHTML('beforeend',`<option value="${esc(v)}">${esc(l)}</option>`));};
+fill('fEje',Object.entries(DATA.ejes));
+fill('fFolder',[...new Set(N.filter(n=>n.folder).map(n=>n.folder))].sort().map(f=>[f,f]));
+fill('fInst',N.filter(n=>n.type==='institucion').sort((a,b)=>a.label.localeCompare(b.label)).map(n=>[n.label,n.label]));
+['fEje','fFolder','fInst'].forEach(id=>document.getElementById(id).addEventListener('change',e=>{st[{fEje:'eje',fFolder:'folder',fInst:'inst'}[id]]=e.target.value;draw();renderLists();}));
+const yr=document.getElementById('fYear'),yv=document.getElementById('yv');yv.textContent=yr.value;
+yr.addEventListener('input',()=>{st.year=+yr.value;yv.textContent=yr.value;draw();renderLists();});
+document.getElementById('reset').onclick=()=>{st.eje=st.folder=st.inst='';st.year=2000;st.focus=null;st.path=null;yr.value=2000;yv.textContent=2000;['fEje','fFolder','fInst'].forEach(i=>document.getElementById(i).value='');document.getElementById('pathbox').style.display='none';draw();renderLists();};
+
+// ---------- filtros
+function docPass(n){
+  if(st.folder&&n.folder!==st.folder)return false;
+  if(st.inst&&!(n.institucion||'').split('; ').includes(st.inst))return false;
+  if(st.year>2000&&(!n.anio||+n.anio<st.year))return false;
+  if(st.eje&&!adj.get(n.id).some(([m])=>byId.get(m).eje===st.eje))return false;
+  return true;
+}
+function visible(n){
+  if(!st.types.has(n.type))return false;
+  if(st.focus&&!st.focus.has(n.id))return false;
+  if(n.type==='documento')return docPass(n);
+  if(n.type==='concepto'&&st.eje&&n.eje!==st.eje)return false;
+  if(n.type==='eje'&&st.eje&&n.id!=='eje:'+st.eje)return false;
+  return true;
+}
+
+// ---------- lienzo
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+let W=0,H=0,DPR=1,view={x:0,y:0,k:1};
+function size(){const r=cv.getBoundingClientRect();DPR=window.devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;draw();}
+function fit(){const V=N.filter(visible),xs=V.map(n=>n.x),ys=V.map(n=>n.y);if(!V.length)return;const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+  view.k=Math.min(W/(x1-x0+80),H/(y1-y0+80));view.x=W/2-view.k*(x0+x1)/2;view.y=H/2-view.k*(y0+y1)/2;draw();}
+const R=n=>n.type==='eje'?11:n.type==='concepto'?4+Math.sqrt(n.degree||1)*1.1:n.type==='documento'?3.5+Math.sqrt(n.degree||1)*.7:n.type==='ruta'?7:5;
+const sx=x=>x*view.k+view.x, sy=y=>y*view.k+view.y;
+function draw(){
+  if(!W)return;
+  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
+  const vis=new Set(N.filter(visible).map(n=>n.id));
+  const selN=st.sel?new Set([st.sel,...adj.get(st.sel).map(([m])=>m)]):null;
+  const pathE=st.path?new Set(st.path.slice(1).map((p,i)=>[st.path[i],p].sort().join('|'))):null;
+  for(const l of DATA.links){
+    if(!st.rels.has(l.cat)||!vis.has(l.source)||!vis.has(l.target))continue;
+    const a=byId.get(l.source),b=byId.get(l.target);
+    const onSel=st.sel&&(l.source===st.sel||l.target===st.sel), onPath=pathE&&pathE.has([l.source,l.target].sort().join('|'));
+    ctx.strokeStyle=onPath?css.getPropertyValue('--hl'):onSel?'rgba(47,107,79,.75)':l.cat==='similar_a'?'rgba(59,110,165,.18)':l.cat==='cita_o_dialoga_con'?'rgba(181,101,29,.35)':l.cat==='curada'?'rgba(31,42,36,.35)':'rgba(120,120,110,.12)';
+    ctx.lineWidth=onPath?3:onSel?1.6:l.cat==='curada'?1.1:.7;
+    if(l.cat==='similar_a')ctx.setLineDash([3,3]);else ctx.setLineDash([]);
+    ctx.beginPath();ctx.moveTo(sx(a.x),sy(a.y));ctx.lineTo(sx(b.x),sy(b.y));ctx.stroke();
+  }
+  ctx.setLineDash([]);
+  const showLab=view.k>2;
+  for(const n of N){
+    if(!vis.has(n.id))continue;
+    const dim=selN&&!selN.has(n.id)&&!(st.path&&st.path.includes(n.id));
+    ctx.globalAlpha=dim?.25:1;
+    ctx.fillStyle=COL(n.type);ctx.beginPath();
+    const r=R(n)*Math.max(.7,Math.min(view.k,2.2));
+    if(n.type==='concepto'){ctx.rect(sx(n.x)-r,sy(n.y)-r,2*r,2*r);}else ctx.arc(sx(n.x),sy(n.y),r,0,7);
+    ctx.fill();
+    if(n.id===st.sel){ctx.lineWidth=3;ctx.strokeStyle=css.getPropertyValue('--hl');ctx.stroke();}
+    if(n.type==='eje'||n.id===st.sel||(selN&&selN.has(n.id))||(showLab&&(n.type!=='documento'||view.k>2.4))||(n.type==='concepto'&&TOPC.has(n.id))){
+      ctx.font=(n.type==='eje'?'600 13px ':'12px ')+'system-ui,sans-serif';ctx.fillStyle='#1f2a24';
+      const t=n.label.length>48?n.label.slice(0,46)+'…':n.label;
+      ctx.lineWidth=3;ctx.strokeStyle='rgba(247,245,239,.9)';ctx.strokeText(t,sx(n.x)+r+3,sy(n.y)+4);ctx.fillText(t,sx(n.x)+r+3,sy(n.y)+4);
+    }
+  }
+  ctx.globalAlpha=1;
+}
+function pick(px,py){let best=null,bd=1e9;for(const n of N){if(!visible(n))continue;const d=(sx(n.x)-px)**2+(sy(n.y)-py)**2,r=R(n)*Math.max(.7,Math.min(view.k,2.2))+4;if(d<r*r&&d<bd){bd=d;best=n;}}return best;}
+let drag=null;
+cv.addEventListener('mousedown',e=>{drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y,moved:false};});
+window.addEventListener('mousemove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>3)drag.moved=true;view.x=drag.vx+dx;view.y=drag.vy+dy;draw();});
+window.addEventListener('mouseup',e=>{if(drag&&!drag.moved){const r=cv.getBoundingClientRect();const n=pick(e.clientX-r.left,e.clientY-r.top);if(n)select(n.id);else{st.sel=null;draw();}}drag=null;});
+cv.addEventListener('wheel',e=>{e.preventDefault();const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top,f=e.deltaY<0?1.15:1/1.15;view.x=mx-(mx-view.x)*f;view.y=my-(my-view.y)*f;view.k*=f;draw();},{passive:false});
+const zoomBy=f=>{view.x=W/2-(W/2-view.x)*f;view.y=H/2-(H/2-view.y)*f;view.k*=f;draw();};
+document.getElementById('zin').onclick=()=>zoomBy(1.3);document.getElementById('zout').onclick=()=>zoomBy(1/1.3);document.getElementById('zfit').onclick=fit;
+document.getElementById('legend').innerHTML=Object.entries(TYPES).map(([t,l])=>`<span><span class="dot" style="background:${COL(t)}"></span> ${l}</span>`).join('')+'<br><span>■ concepto · ● documento · línea punteada = similitud · naranja = cita</span>';
+window.addEventListener('resize',size);
+
+// ---------- búsqueda
+const q=document.getElementById('q'),res=document.getElementById('results');
+q.addEventListener('input',()=>{const s=norm(q.value).trim();res.innerHTML='';if(s.length<2)return;
+  const terms=s.split(/\s+/);
+  const hits=N.filter(n=>terms.every(t=>n._s.includes(t))).map(n=>[n,(norm(n.label).includes(s)?3:0)+(n.type==='concepto'?1:0)+(n.pagerank||0)*50]).sort((a,b)=>b[1]-a[1]).slice(0,40);
+  res.innerHTML=hits.map(([n])=>`<li tabindex="0" data-id="${esc(n.id)}"><span class="dot" style="background:${COL(n.type)}"></span><span>${esc(n.label)} <span class="hint">${esc(n.type==='documento'?(n.institucion||'')+' '+(n.anio||''):TYPES[n.type])}</span></span></li>`).join('')||'<li class="hint">Sin resultados</li>';});
+const listClick=e=>{const li=e.target.closest('[data-id]');if(li)select(li.dataset.id,true);};
+res.addEventListener('click',listClick);res.addEventListener('keydown',e=>{if(e.key==='Enter')listClick(e);});
+
+// ---------- ficha
+function bfs(a,b){const prev=new Map([[a,null]]),Q=[a];while(Q.length){const u=Q.shift();if(u===b)break;for(const [v,l] of adj.get(u)){if(l.cat==='similar_a'&&!st.rels.has('similar_a'))continue;if(!prev.has(v)){prev.set(v,u);Q.push(v);}}}
+  if(!prev.has(b))return null;const p=[];for(let u=b;u!==null;u=prev.get(u))p.unshift(u);return p;}
+let pathStart=null;
+function select(id,center){
+  const n=byId.get(id);if(!n)return;st.sel=id;history.replaceState(null,'','#'+encodeURIComponent(id));
+  if(center&&n.x!=null){view.x=W/2-n.x*view.k;view.y=H/2-n.y*view.k;}
+  showTab('mapview',false);draw();
+  const d=document.getElementById('detail');
+  let h=`<span class="badge" style="background:${COL(n.type)}">${esc(TYPES[n.type]||n.type)}</span>`;
+  if(n.community_label)h+=`<span class="meta">Comunidad: ${esc(n.community_label)}</span>`;
+  h+=`<h2>${esc(n.label)}</h2>`;
+  if(n.type==='documento'){
+    h+=`<div class="meta">${esc(n.institucion)} · ${esc(n.anio||'s/f')}${n.autores?' · '+esc(n.autores):''}<br>${esc(n.tipo_doc)} · ${esc(n.escala)} · ${esc(n.pais)} · <code>${esc(n.clave)}</code></div>`;
+    if(!n.texto_ok)h+=`<div class="desc" style="border-color:#c2185b">PDF escaneado: aplica OCR para integrarlo.</div>`;
+  }
+  if(n.type==='concepto')h+=`<div class="meta">Eje: ${esc(n.eje_label)} · tratado a fondo por ${n.df} documentos</div>`;
+  if(n.description)h+=`<div class="desc">${esc(n.description)}</div>`;
+  if(n.keywords&&n.keywords.length)h+=`<div>${n.keywords.map(k=>`<span class="pill" data-q="${esc(k)}">${esc(k)}</span>`).join('')}</div>`;
+  h+=`<div class="row"><button class="btn pri" id="bFocus">Enfocar vecindario</button><button class="btn" id="bPath">${pathStart?'Ruta hasta aquí':'Ruta desde aquí'}</button>`;
+  if(n.url)h+=`<a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">Texto completo</a>`;
+  h+=`</div><div id="pathbox"></div><div class="nb">`;
+  const groups={};
+  for(const [m,l] of adj.get(id)){const k=l.relation;(groups[k]=groups[k]||[]).push([byId.get(m),l]);}
+  const order=['pertenece_a','trata','cita_o_dialoga_con','similar_a','publicado_por','se_ubica_en','incluye_lectura'];
+  Object.keys(groups).sort((a,b)=>((order.indexOf(a)+99)%99)-((order.indexOf(b)+99)%99)).forEach(k=>{
+    const arr=groups[k].sort((a,b)=>(b[1].paso?-b[1].paso:b[1].weight||0)-(a[1].paso?-a[1].paso:a[1].weight||0));
+    const title=k==='trata'?(n.type==='documento'?'Conceptos que trata':'Documentos que lo tratan'):k==='cita_o_dialoga_con'?'Cita / dialoga con':k.replace(/_/g,' ');
+    h+=`<h3>${esc(title)} (${arr.length})</h3><ul>`;
+    arr.slice(0,60).forEach(([m,l])=>{
+      let extra='';
+      if(l.mentions)extra+=` <span class="hint">${l.mentions} menc.</span>`;
+      if(l.relation==='similar_a')extra+=` <span class="hint">sim. ${l.weight}</span>`;
+      if(l.direction){extra+=l.direction.startsWith(id+'>')?' <span class="hint">→</span>':' <span class="hint">←</span>';}
+      if(l.paso)extra=` <span class="hint">paso ${l.paso}</span>`;
+      h+=`<li><a data-id="${esc(m.id)}">${esc(m.label)}</a>${m.type==='documento'?` <span class="hint">${esc(m.anio||'')}</span>`:''}${extra}${l.evidence?`<span class="ev">${esc(l.evidence)}</span>`:''}</li>`;});
+    h+='</ul>';});
+  h+='</div>';d.innerHTML=h;
+  d.querySelectorAll('a[data-id]').forEach(a=>a.onclick=()=>select(a.dataset.id,true));
+  d.querySelectorAll('.pill').forEach(p=>p.onclick=()=>{q.value=p.dataset.q;q.dispatchEvent(new Event('input'));});
+  document.getElementById('bFocus').onclick=()=>{const f=new Set([id]);adj.get(id).forEach(([m])=>{f.add(m);adj.get(m).forEach(([k,l])=>{if(l.cat==='curada'||byId.get(m).type!=='documento')f.add(k);});});st.focus=f;draw();};
+  document.getElementById('bPath').onclick=()=>{
+    if(!pathStart){pathStart=id;document.getElementById('pathbox').style.display='block';document.getElementById('pathbox').textContent='Ahora selecciona el nodo destino y pulsa «Ruta hasta aquí».';return;}
+    const p=bfs(pathStart,id);pathStart=null;st.path=p;draw();const pb=document.getElementById('pathbox');pb.style.display='block';
+    pb.innerHTML=p?'<b>Camino más corto:</b><br>'+p.map(x=>`<a data-id="${esc(x)}" style="cursor:pointer;text-decoration:underline">${esc(byId.get(x).label)}</a>`).join(' → '):'No hay camino con los filtros actuales.';
+    pb.querySelectorAll('a').forEach(a=>a.onclick=()=>select(a.dataset.id,true));};
+}
+
+// ---------- vistas de lista
+function showTab(v,scroll=true){document.querySelectorAll('nav.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id===v));if(v==='mapview')size();}
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.v));
+let sortKey='anio',sortDir=1;
+function renderLists(){
+  // conceptos por eje
+  let h='<div class="grid">';
+  Object.entries(DATA.ejes).forEach(([k,l])=>{if(st.eje&&st.eje!==k)return;
+    const cs=N.filter(n=>n.type==='concepto'&&n.eje===k).sort((a,b)=>b.pagerank-a.pagerank);
+    h+=`<div class="card"><h3><a data-id="eje:${k}" style="cursor:pointer">${esc(l)}</a></h3><ul class="list" style="list-style:none;padding:0;margin:0">`+
+      cs.map(c=>`<li tabindex="0" data-id="${esc(c.id)}"><span class="dot" style="background:${COL('concepto')}"></span><span><b>${esc(c.label)}</b> <span class="hint">${adj.get(c.id).filter(([m])=>m.startsWith('d:')).length} docs</span><br><span class="hint">${esc(c.description)}</span></span></li>`).join('')+'</ul></div>';});
+  document.getElementById('conceptview').innerHTML=h+'</div>';
+  // documentos
+  const ds=N.filter(n=>n.type==='documento'&&docPass(n)).sort((a,b)=>String(a[sortKey]||'').localeCompare(String(b[sortKey]||''),'es',{numeric:true})*sortDir);
+  const cols=[['anio','Año'],['label','Título'],['institucion','Institución'],['tipo_doc','Tipo'],['pais','Ámbito'],['folder','Carpeta']];
+  document.getElementById('docview').innerHTML=`<p class="hint">${ds.length} documentos con los filtros actuales. Clic en un encabezado para ordenar.</p><table><thead><tr>${cols.map(([k,l])=>`<th data-k="${k}">${l}${sortKey===k?(sortDir>0?' ▲':' ▼'):''}</th>`).join('')}</tr></thead><tbody>`+
+    ds.map(n=>`<tr data-id="${esc(n.id)}">${cols.map(([k])=>`<td>${esc(n[k]||'')}</td>`).join('')}</tr>`).join('')+'</tbody></table>';
+  document.querySelectorAll('#docview th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortDir=sortKey===k?-sortDir:1;sortKey=k;renderLists();});
+  // rutas
+  document.getElementById('rutaview').innerHTML='<div class="grid">'+N.filter(n=>n.type==='ruta').map(r=>`<div class="card"><h3>${esc(r.label)}</h3><div class="hint">${esc(r.description)}</div><ol>`+
+    (r.orden||[]).map(c=>{const d=byId.get('d:'+c);return d?`<li data-id="${esc(d.id)}" tabindex="0"><b>${esc(d.label)}</b> <span class="hint">${esc(d.institucion)} ${esc(d.anio||'')}</span></li>`:'';}).join('')+'</ol></div>').join('')+'</div>';
+  document.querySelectorAll('.view:not(#mapview)').forEach(v=>{v.onclick=listClick;v.onkeydown=e=>{if(e.key==='Enter')listClick(e);};});
+}
+renderLists();
+requestAnimationFrame(()=>{size();fit();const h=decodeURIComponent(location.hash.slice(1));if(byId.has(h))select(h,true);});
+</script>
+</body>
+</html>
