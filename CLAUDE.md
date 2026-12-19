@@ -25,4 +25,4 @@ Si la sesión no tiene el repositorio, los mismos archivos están en la carpeta 
 
 ## Graphify
 
-Graphify indexa código y, en el plan gratuito, solo el README. El grafo se refleja en `bdtr/mapa_dtr.py` (cada nodo es una función, cada relación una llamada): usa `graphify_find`, `graphify_callers`, `graphify_node` e `graphify_impact` con nombres `concepto_<clave>`, `doc_<CLAVE>`, `eje_<clave>`.
+Graphify indexa código y, en el plan gratuito, solo el README. El grafo se refleja en `bdtr/mapa_dtr.py` (cada nodo es una función, cada relación una llamada): usa `graphify_find`, `graphify_callers`, `graphify_node` e `graphify_impact` con nombres `concepto_<clave>`, `doc_<clave en minúsculas, guiones como _>` (p. ej. `doc_iica2003_et`), `eje_<clave>`.

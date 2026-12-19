@@ -71,11 +71,11 @@ Graphify indexa el código del repositorio (y, en el plan gratuito, solo el READ
 
 - `graphify_find("concepto_enfoque_territorial")` → definición del concepto y documentos principales.
 - `graphify_callers("concepto_adr")` → documentos y conceptos que apuntan a las ADR.
-- `graphify_node("doc_IICA2003_ET")` → ficha del documento y los conceptos que trata.
+- `graphify_node("doc_iica2003_et")` → ficha del documento y los conceptos que trata.
 - `graphify_impact("concepto_extensionismo")` → todo lo que depende del extensionismo en la biblioteca.
 - `query_graph("¿cómo se relaciona la LDRS con la planeación territorial?")`.
 
-Nombres: `eje_<clave>`, `concepto_<clave>`, `doc_<CLAVE>` (guiones como `_`), `institucion_<slug>`, `ruta_<nombre>`.
+Nombres: `eje_<clave>`, `concepto_<clave>`, `doc_<clave en minúsculas>` (guiones como `_`, p. ej. `doc_iica2003_et`), `institucion_<slug>`, `ruta_<nombre>`.
 
 ## Actualizar la biblioteca
 
