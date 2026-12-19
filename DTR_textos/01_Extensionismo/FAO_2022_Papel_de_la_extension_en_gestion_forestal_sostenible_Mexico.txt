@@ -1,0 +1,412 @@
+       El papel de la extensión en procesos de gestión forestal sostenible en México
+
+          Maribel López Camacho 1, María Isabel Palacios Rangel 2, Jorge Aguilar Ávila 2
+1Universidad Autónoma Chapingo. Centro de Investigaciones Económico, Social y Tecnológico de la Agroindustria y la
+
+Agricultura Mundial (CIESTAAM), mar_calo23@hotmail.com. Doctora en Ciencias en Problemas Económico Agroindustriales.
+2Universidad Autónoma Chapingo. marisapalacio6@gmail.com; jaguilar@ciestaam.edu.mx, Profesor-Investigador de
+
+CIESTAAM.
+
+
+Resumen
+
+La extensión silvícola a nivel internacional se ha desarrollado en r espuesta a las necesidades de medios efectivos para la
+difusión de tecnologías e innovaciones forestales algunas veces orientadas hacia productores silvícolas y otras a comunidades
+rurales, a través de programas de extensión. Éstos se han desarrollado como parte de estrategias que promueven la gestión
+forestal respetando los diferentes modelos de extensión en que se inscriben. En México, el gobierno es el encargado de
+promover el extensionismo forestal, cuyo centro son los poseedores de recursos forestales. Sin embargo, sus estrategias de
+promoción del cambio han sido insuficientes, ya que no han logrado una transformación sostenible del sector, y su propuesta
+tecnológica no ha sido adoptada por la mayoría de los silvicultores. En este trabajo se analiza la trayectoria que han seguido
+los servicios de extensión forestal en México, a partir de los diferentes enfoques que han prevalecido en el ámbito forestal
+nacional, para cumplir con los objetivos de desarrollo sostenible (ODS) y la agenda 2030. La informació n se obtuvo a través
+de entrevistas semiestructuradas con actores clave y extensionistas forestales. Los resultados muestran que el enfoque de
+extensión mixto (público-privado) basado en la extensión receptiva con un enfoque participativo, ha tenido mejore s
+resultados en la gestión forestal de los bosques; no obstante, el sistema de financiamiento basado en subsidios ha sido
+insuficiente para lograr el fortalecimiento y la participación de los productores forestales, en la gestión y conservación de los
+recursos forestales. Se concluye que para cumplir con los ODS y la agenda 2030, en el país se requiere impulsar un enfoque
+de extensión basado en un diálogo más flexible entre productores y técnicos, para lo cual el gobierno debe desarrollar políticas
+de promoción de créditos que sustenten el cambio tecnológico en el sector.
+
+Palabras clave: gestión forestal sostenible, mecanismos financieros, desarrollo económico, políticas e innovación.
+
+
+
+Introducción, alcance y objetivos principales.
+
+La Extensión Forestal a nivel internacional, se ha desarrollado en respuesta a las necesidades de medios
+efectivos para la difusión de tecnologías e innovaciones forestales en comunidades rurales, con la finalidad de
+promover la Ordenación Forestal Sostenible y los Objetivos de Desarrollo Sostenible (ODS) a nivel internacional
+(Samari et al., 2012), a través de trabajos de extensión implementados en su mayoría por los gobiernos (Low et
+al., 2010), quienes han abordado diferentes modelos de extensión basados en incentiv os, reducción de
+impuestos, financiación compartida o transferencista (Kandzior y Rivas, 2016; Kilgore et al., 2007, Greene et al.,
+2014).
+
+Por consiguiente, establecer un Modelo de Extensión Forestal que involucre una gama de aspectos biofísicos,
+socioeconómicos y políticos, es crucial para tener éxito en la OFS y por consiguiente en los ODS y la agenda 2030,
+así como ayudar en la toma de decisiones en la gestión del sector silvícola (Samari et al., 2012). Sin embargo,
+hay pocos modelos establecidos para llevar a cabo un compromiso tan holístico que se ajuste al comportamiento
+destructivo de las comunidades forestales y la presión que éstas ejercen sobre los bosques; ya que se ha culpado
+a los modelos de extensión por utilizar métodos inadecuados e inapropiados para cumplir con los objetivos de
+la OFS (Lawrence et al., 2020). Los que nos lleva a plantear la pregunta ¿cuál es el modelo de extensión forestal
+más eficiente para garantizar el cumplimiento de los objetivos de la OFS?
+
+México es un país con una importante tradición en extensión agrícola (Cadena-Iñiguez et al., 2015; Landini et
+al., 2017; Santos et al., 2018), sin embargo, no cuenta con un servicio de extensión homólogo para el sector
+
+
+                                                               1
+forestal, que permita contrastar las experiencias y metodologías de programas de extensión forestal. Ya que los
+objetivos de los programas forestales hasta ahora estaban definidos por los Servicios Forestales, aunque
+actualmente se está dando más atención al desarrollo forestal ligado a las necesidades de las comunidades
+locales, es decir, se están brindando Servicios de Extensión Forestal.
+
+Ya que los objetivos de los programas forestales hasta ahora estaban definidos por los Servicios Forestales,
+aunque actualmente se está dando más atención al desarrollo forestal ligado a las necesidades de las
+comunidades locales, es decir, se están brindando Servicios de Extensión Forestal (CONAFOR, 2020a). Por lo
+cual, es de interés comprender cómo ha sido el proceso de cambio de la extensión forestal en México.
+
+Por lo anterior, el objetivo de esta investigación fue analizar la trayectoria que han seguido los servicios de
+extensión forestal en México, a partir de los diferentes enfoques que han prevalecido en el ámbito forestal
+nacional, para cumplir con los objetivos de desarrollo sostenible (ODS) y la agenda 2030.
+
+
+
+Metodología/enfoque
+
+La investigación tiene un enfoque cualitativo con un alcance exploratorio para comprender los enfoques de
+extensión desde la perspectiva de los extensionistas y de las organizaciones gubernamentales que se encargan
+de ejecutarlos.
+
+La información para este estudio se obtuvo a partir de una revisión sistemática de los principales programas de
+apoyo al sector forestal impulsados por la Comisión Nacional Forestal (CONAFOR) del gobierno de México y a
+través de foros de discusión bajo el contexto de la Asistencia Técnica (AT) en el sector silvícola, que se dividió en
+tres partes:
+
+a.      Del 30 septiembre al 13 de octubre se abrió el primer foro de discusión sobre las deficiencias,
+características y logros de la asistencia técnica
+
+b.      Del 14 al 27 de octubre se abrió el segundo foro de discusión para recopilar opiniones y propuestas
+sobre retos, desafíos y perspectivas de la AT en silvicultura para la formulación de planes y programas
+encaminados a mitigar los efectos del cambio climático, dentro de un enfoque de restauración ambiental
+
+c.     Del 28 de octubre al 15 de noviembre se abrió el tercer foro de discusión par a generar estrategias de
+AT en el sector silvícola dirigidas a la consecución de los Objetivos de Desarrollo Sostenible (ODS) y el
+cumplimiento a los compromisos de la Agenda 2030
+
+La información proporcionada se sistematizó y analizó mediante la técnica estándar de la Teoría Fundamentada
+en los datos (propuesta por Glaser y Strauss 1999) basada en tres pilares (Gaete , 2014; Hall et al., 2013):
+muestreo teórico (saturación teórica), comparación constante (generar categorías y sus respectivas
+propiedades) y generación de teorías a partir de los datos obtenidos (substantivas y formales) (Coonery, 2010;
+Escalante, 2011; Licqurish y Seibold, 2011).
+
+
+
+Resultados
+
+Enfoques de Extensión silvícola en México
+Para México, se han identificado en este proceso tres campos de acción: el sector forestal maderable, para la
+conservación y proyectos agrosilvopastoriles, que se llevan a cabo a través de un enfoque de asistencia híbrido
+(público-privado) asistencialista.
+
+
+
+                                                         2
+                 1. Sector forestal maderable: De acuerdo con (SEMARNAT, 2020), México produce una tercera parte de los
+                    productos maderables que consume, el resto se satisface con madera extraída ilegalmente o con
+                    importaciones, ya que la balanza comercial mostró en 2017 un déficit promedio de 5,944 millones de pesos,
+                    debido a que la producción maderable es poco diversificada y de bajo valor agregado, lo que se traduce en
+                    una pérdida neta de empleos del 17.4% para el sector forestal (INEGI, 2020). La producción forestal
+                    maderable para el mismo año fue de 9,012,035 m3 de madera en rollo, mientras que la producción no
+                    maderable fue de 196,727 toneladas para el miso año (SEMARNAT, 2020). Es decir, a pesar de que las
+                    actividades se han centrado en el aprovechamiento maderable, es el sector no maderable el que ha
+                    mostrado un aumento en la producción, por lo tanto, el desafío radica en transitar hacia un paradigma de
+                    gestión integral de los ecosistemas y recursos forestales incorporando la acción colectiva del manejo
+                    forestal comunitario para promover el aprovechamiento sostenible de los ecosistemas forestales
+                    (CONAFOR, 2020).
+
+                 2. Sector forestal para la conservación: En los últimos años, ha habido una consideración significativa de los
+                    servicios ecosistémicos, servicios que generan los bosques y su organización y administración, por lo que
+                    son valorados por el mercado o el estado, como recursos para los gestores de estos bosques; en dicho
+                    proceso, el manejo forestal ha sido importante, ya que la complejidad del desarrollo forestal incide
+                    directamente en la extensión forestal, específicamente en el proceso de intercambio (Kandzior y Rivas,
+                    2016). Por otra parte, la conservación de los bosques depende de cuán efectivos sean los servicios de
+                    extensión, los desafíos que enfrenta dicho servicio deben ser considerados seriamente y el financiamiento
+                    del programa de extensión forestal debe ser tal que tenga voluntad política al brindar mejores materiales y
+                    servicio, proporcionando apoyos a los agentes de extensión (Ayanwuyi et al., 2013). Además, se presenta
+                    una relación positiva entre la cantidad de tierra forestal que se posee y la inscripción de los propietarios al
+                    programa de apoyo a la conservación (Kaetzel et al., 2009).
+
+                 3. Sector agriosilvopastoril: En México, los procesos de deforestación de mayor impacto en términos de la
+                    pérdida de extensión de superficie forestal son aquellos que involucran actividades agropecuarias
+                    comerciales altamente rentables, como el cultivo de aguacate, la palma de aceite, la soya y la producción
+                    de carne, así como actividades de subsistencia (roza, tumba y quema, ganadería extensiva y cultivo de maíz
+                    y frijol) (CONAFOR, 2020). Por lo cual, en México se están promoviendo proyectos agr osilvopastoriles
+                    considerando el conocimiento forestal tradicional, a través de acciones de capacitación, divulgación y
+                    transferencia de conocimientos en tecnología forestal, dirigido tanto al sector académico como al sector
+                    productivo forestal (CONAFOR, 2020).
+
+
+                 Impacto y perspectivas del extensionismo en los sistemas productivos silvícolas
+                 Este estudio contribuye a la identificación de posibles obstáculos para conseguir una silvicultura sostenible y
+                 visualizar las oportunidades (Cuadro 1) de mejoras en el aprendizaje a través de los servicios de extensión
+                 silvícola. También destaca la importancia de la articulación de los programas gubernamentales con los sistemas
+                 de innovación en el sector forestal para promover la conservación y el manejo forestal sostenible.
+
+                          Cuadro 1: Principales retos y perspectivas de los servicios de extensión de acuerdo con los extensionistas.
+
+                                       Retos                                                 Perspectivas
+                   Realizar un diagnóstico base de acuerdo con las        Comunicación bidireccional
+                   necesidades de los usuarios
+                   Acción colectiva intergubernamental                    Fortalecer las capacidades
+                                                                          técnicas-administrativas-gerenciales de los
+                                                                          propietarios de tierras forestales
+                   Desigualdad organizativa, de ingresos y de             Convertir a los propietarios en agentes capaces
+capital humano                                                            de autogestionar sus recursos forestales de
+                                                                          manera productiva, integral y sostenible
+
+
+
+
+                                                                            3
+  Desvinculación entre silvicultores, industria      Promover el manejo forestal comunitario sostenible
+  forestal y mercado
+
+  Trasferencia de tecnología que no responde a       Mantener capacitación de extensionistas actualizada
+  las necesidades
+  Asistencia técnica heterogénea en todo             Incorporar extensionistas con experiencia para
+  el territorio                                      vincular proyectos a nivel regional
+  Renovar la estrategia de gestión territorial       Promover innovación, desarrollo y transferencia de
+                                                     tecnología en la cadena productiva para generar valor
+                                                     agregado
+  Desarrollo ineficiente de procesos de              Promover la inversión pública y privada en el sector
+  planeación, programación, presupuestación,         forestal adecuados a los ciclos y riesgo de la producción
+  monitoreo y evaluación del desempeño               forestal
+
+En México, el programa anual de trabajo 2020 (CONAFOR, 2020a), propone desarrollar e implementar una
+estrategia de innovación con identidad en el territorio, desarrollo tecnológico y transferencia de tecnología que
+atienda las necesidades del sector forestal; incorporando componentes de mejora intrainstitucionales a partir
+del uso de tecnologías que apoyen la adecuada difusión de estos, y de esta manera, incrementar la
+competitividad y el bienestar social. Asimismo, propone fortalecer la investigación y la transferencia de las
+tecnologías generadas a través de los centros públicos de enseñanza e investigación.
+
+Los factores contextuales de los servicios de extensión influyen en cómo se deben organizar los servicios de
+extensión silvícola para generar procesos de innovación sostenibles y así alcanzar los niveles de desempeño
+esperados (Aguilar y Kelly, 2019; Birner et, al., 2009). Ya que está surgiendo una gama más diversa de servicios
+y proveedores, en paralelo con el enfoque pluralista en los servicios de asesoramiento agrícola (Birner et al.,
+2009; Faure et al., 2012), que ha evolucionado hacia un enfoque más holístico del conocimiento, y se ha
+revitalizado en los últimos años con un cambio del sistema de información al de innovación.
+
+Sin embargo, no existe una síntesis comparable del cambio en la extensión forestal y los procesos de
+conocimiento (Lawrence, 2020, McBride, 2019, Cadena, 2015), por lo que se estructuró el proceso de cambio
+de extensión silvícola, tomando como referencia el marco conceptual para el diseño y análisis de los servicios de
+asesoría agrícola propuesto por Birner (2009), en el cual se consideran los factores contextuales que influyen en
+cómo se deben organizar los servicios de extensión silvícola para generar procesos de innovación sostenibles y
+así alcanzar los niveles de desempeño esperados (Fig. 1).
+
+
+
+
+                         Fig. 1: Proceso de cambio de la extensión silvícola en México.
+
+El proceso de cambio desde el marco contextual de los servicios de extensión actuales muestran que la
+gobernanza se basa en el sistema político y en la estrategia de desarrollo vigentes; la capacidad de proveedores
+se divide en públicos, privados y en ONG´s; el sistema de producción y acceso al mercado se define por el
+
+
+
+                                                       4
+potencial forestal ya sea maderable o no maderable, de conservación, agroforestal y acceso a mercados; y los
+aspectos comunitarios obedecen a la distribución y tenencia de la tierra, nivel de educación, roll de género y
+capacidad de cooperación. Sin embargo, se ha demostrado que esta contextualización resulta insuficiente para
+implementar con éxito los programas gubernamentales de extensión.
+
+Por lo tanto, se requiere realizar un ajuste de estos elementos, para tener un sistema de extensión forestal con
+componentes deseados que nos permitan transitar hacia un modelo de extensión participativo. Dichos ajustes
+promueven una gobernanza que considere un modelo de extensión mixto, con financiamiento, descentralizado
+y con asociaciones o vínculos con la academia e institutos de investigación; cabe destacar que estos elementos
+ya se visualizan en las reglas de operación de PRONAFOR 2020-2024.
+
+En cuanto a la Capacidad de los extensionistas, es necesario tomar en cuenta el número de extensionistas, el
+nivel de formación, sus habilidades, si recibe capacitación continua, infraestructura y recursos financieros
+suficientes. Por otra parte, la administración debe ajustar sus procedimientos en seguimientos y evaluaciones.
+Por último, el método de asesoría se debe ajustar al tipo de cliente, especificación del contenido, metas por
+tiempo, tecnologías utilizadas y orientación para la educación de adultos.
+
+Dichos ajustes nos permiten cumplir con las perspectivas en cuanto a la calidad de los servicios de extensión
+forestal que satisfagan las necesidades de los usuarios, y promuevan la retroalimentación, focalización,
+pertinencia, relevancia, eficacia y eficiencia de éstos. En cuanto a los propietarios forestales se espera que
+mejore su capacidad de toma de decisiones, adopción de innovaciones y cambios en las prácticas de gestión y
+marketing.
+
+Finalmente se esperan cabios en los impactos que tengan que ver con rendimientos, productividad, ingreso,
+empleo, innovaciones, efectos distributivos, empoderamiento, inclusión de género y fortalecimiento d e la
+cadena de valor.
+
+
+
+Debate
+
+Con referencia a los enfoques de extensión implementados en el sector forestal de México, Kilgore et al., (2008)
+mencionan que los programas de asesoría técnica favorecen por lo general a los propietarios de tierras bien
+informados y que, en consecuencia los beneficios sociales no se maximizan en el orden en que in gresan las
+solicitudes de participación de cada programa (Holzmueller et al., 2013). Lo anterior se refleja en la capacidad
+de los propietarios para participar en los programas, ya que Butler et al., (2014) y Kittredge et al., (2008)
+demostraron que hay una fuerte correlación negativa (r=-0.89) entre la proporción de bosques perdidos por
+conversión de tierras y la proporción de bosques aprovechados, mostrando diferencias significativas entre el
+tamaño de la propiedad por región y la densidad de población.
+
+Para el caso agrosilvopastoril, las experiencias basadas en este enfoque son limitadas, debido a que otros países
+                                                                                                                    source
+
+
+
+
+abordan el sector forestal, agrícola y ganadero de manera independiente, ya que la combinación de estos
+sectores muchas veces no es competitiva. Aunque, Saquib y Tachibana (2014) mencionan que los vínculos entre
+la extensión agrícola y la extensión forestal son débiles, lo que implica importantes retos para transformar los
+medios de vida de los habitantes de estas zonas rurales.
+
+Por lo tanto, los resultados muestran que el enfoque de extensión mixto (público-privado) basado en la
+extensión receptiva con un enfoque participativo, ha tenido mejores resultados en la gestión forestal de los
+bosques; no obstante, el sistema de financiamiento basado en subsidios ha sido insuficiente para lograr el
+fortalecimiento y la participación de los productores forestales, en la gestión y conservación de los recursos
+forestales.
+
+
+
+
+                                                       5
+Lo anterior concuerda con Kilgore et al., (2007), quienes encontraron que los programas de incentivos
+financieros (federal, estatal y privado) tienen una influencia limitada en las decisiones de los propietarios de
+bosques con respecto al manejo de sus tierras, en comparación con los programas que están relacionados con
+los impuestos preferenciales sobre la propiedad y el tratamiento de las ganancias de capital de los ingresos
+derivados de la madera. Además, estos instrumentos han generado escasa conciencia entre los terratenientes
+(Lawrance, 2020; Sun et al,. 2009).
+
+En cuanto al marco propuesto del proceso de cambio de extensión silvícola que se propuso, otros autores
+coinciden en algunos elementos como: normativo, propietarios de bosques, proveedores y herramientas, para
+la implementación de gestión forestal sostenible y apoyo a las decisiones de los propietarios forestales
+(Lawrence, 2020; Huff, 2017, Meijer, 2015).
+
+
+
+Conclusiones/implicaciones más amplias de los resultados
+
+Se concluye que para cumplir con los ODS y la agenda 2030, en el país se requiere impulsar un enfoque de extensión basado
+en un diálogo más flexible entre productores y técnicos, para lo cual el gobierno debe desarrollar políticas de promoción de
+créditos que sustenten el cambio tecnológico en el sector, programas de extensión orientados a la investigación acción
+participativa y educación para adultos. Además, el enfoque de extensión más eficiente será aquel que considere las
+necesidades y características del entorno del beneficiario, en combinación con un financiamiento que conlleve parte de
+subsidio, inversión privada y crédito.
+
+
+Bibliografía
+
+Aguilar XF, Kelly CM, 2019. US family forest management coupling natural and human systems: role of markets
+      and public policy instruments. Landscape and Urban Planning, 188, 43–53.
+      https://doi.org/10.1016/j.landurbplan.2019.01.004
+
+Ayanwuyi E, Development R, State O, 2013. Analysis of Extension Services in Forest Conservation in Ogun
+    State, Nigeria. Civil and Environmental Research, 3(10), 1–7.
+Birner R, Davis K, Pender J, Nkonya E, Anandajayasekeram P, Ekboir J, Mbabu A, Spielman DJ, Horna D, Benin S,
+     Cohen M, 2009. From Best Practice to Best Fit: A Framework for Designing and Analyzing Pluralistic
+     Agricultural Advisory Services Worldwide. The Journal of Agricultural Education and Extension, 15(4),
+     341–355. https://doi.org/10.1080/13892240903309595
+Cadena-Iñiguez P, Camas-Gómez R, Rodríguez-Hernández F, Berdugo-Rejón J, Ayala-Sánchez A, Zambada-
+    Martínez A, Morales-Guerra M, Espinoza-Paz N, López-Báez W, 2015. Contribuciones del INIFAP al
+    extensionismo en México y la gestión de la innovación. Revista Mexicana de Ciencias Agrícolas, 6(4),
+    883–895. http://www.scielo.org.mx/pdf/remexca/v6n4/v6n4a17.pdf
+CONAFOR, 2020. Programa anual de trabajo 2020 (pp. 1–26), Comisión Nacional Forestal. Disponible en
+    https://www.conafor.gob.mx/transparencia/docs/PAT_2020_CONAFOR.pdf [consultado 25.05.2021].
+
+CONAFOR, 2020a. Programa anual de trabajo 2020 (pp. 1–26). Comisión Nacional Forestal. Disponible en
+    https://www.conafor.gob.mx/transparencia/docs/PAT_2020_CONAFOR.pdf [consultado 25.05.2021].
+Coonery A, 2010. Choosing between Glaser and Strauss: an example. Nurse Researcher, 17(4), 18–28.
+    https://doi.org/10.7748/nr2010.07.17.4.18.c7921
+Escalante GE. 2011. Revisitando la crítica a la teoría fundamentada (grounded theory). Poliantea, 9, 59–77.
+Faure G, Desjeux Y, Gasselin P, 2012. New challenges in agricultural advisory services from a research
+     perspective: A literature review, synthesis and research agenda. Journal of Agricultural Education and
+
+
+
+                                                             6
+      Extension, 18(5), 461–492. https://doi.org/https://doi.org/10.1080/1389224X.2012.707063
+Gaete QR, 2014. Reflexiones sobre las bases y procedimientos de la Teoría Fundamentada. Ciencia, Docencia y
+     Tecnología, 25(48), 149–172.
+Glaser BG, Strauss AL, 1999. The discovery of grounded theory: strategies for qualitative research. In
+     AldineTransaction (Vol. 66). Aldine de Gruyter. https://doi.org/https://doi.org/10.4324/9780203793206
+Greene LJ, Butler JB, Catanzaro FP, Hewes JH, Kilgore MA, Kittredge BD, Ma Z, Tyrrell LM, 2014. Family forest
+    owners and federal taxes. Forest Policy and Economics, 38, 219–226.
+    http://dx.doi.org/10.1016/j.forpol.2013.10.001
+Hall GH, Griffiths D, McKenna L. 2013. Fro Darwin to constructivism: the evoluction of grondend theory. Nurse
+      Researcher, 20(3), 17–21. https://doi.org/10.7748/nr2013.01.20.3.17.c9492
+
+Holzmueller EJ, Groninger JW, Martinek MA, 2013. Forest management planning on private lands: a case study
+     of the spatial analysis project in the north central United States. Journal of Environmental Assessment
+     Policy and Management, 15(1), 1–14. https://doi.org/10.1142/S146433321350004X
+Huff E, Leahy J, Kittredge D, Noblet C, Weiskittel A, 2017. Psychological distance of timber harvesting for
+      private woodland owners. Forest Policy and Economics, 81, 48–56.
+      https://doi.org/10.1016/j.forpol.2017.04.007
+INEGI, 2020. Banco de información económica. Disponible en
+      https://www.inegi.org.mx/sistemas/bie/default.aspx [consultado 25.05.2021].
+
+Kaetzel BR, Hodges DG, Houston D, Fly JM, 2009. Predicting the probability of landowner participation in
+     conservation assistance programs: a case study of the northern Cumberland Plateau of Tennessee.
+     Southern Journal of Applied Forestry, 33(1), 5–8. https://doi.org/10.1093/sjaf/33.1.5
+Kandzior A, Rivas E, 2016. Forestry Extension as a Work Approach for Forestry Programs and Projects. In
+     Tropical Forestry Handbook (pp. 3361–3386). Springer-Verlag. https://doi.org/10.1007/978-3-642-
+     54601-3
+Kilgore AM, Greene LJ, Jacobson GM, Straka GT, Daniels ES, 2007. The influence of financial incentive programs
+      in promoting sustainable forestry on the nation’s family forests. Journal of Forestry, 105(4), 184–191.
+      https://doi.org/10.1093/jof/105.4.184
+Kilgore AM, Snyder S, Taff S, Schertz J, 2008. Family forest stewardship: do owners need a financial incentive?
+      Journal of Forestry, 106(7), 357–362. https://doi.org/10.1093/jof/106.7.357
+
+Kittredge DB, D’Amato AW, Catanzaro P, Fish J, Butler B, 2008. Estimating ownerships and parcels of
+      nonindustrial private forestland in Massachusetts. Northern Journal of Applied Forestry, 25(2), 93–98.
+      https://doi.org/10.1093/njaf/25.2.93
+Landini F, Brites W, Mathot, Rebolé MI, 2017. Towards a new paradigm for rural extensionists’ in-service
+     training. Journal of Rural Studies, 51, 158–167. https://doi.org/10.1016/j.jrurstud.2017.02.010
+Lawrence A, Deuffic P, Hujala T, Nichiforel L, Feliciano D, Jodlowski K, Lind T, Marchal D, Talkkari A, Teder M,
+     Vilkriste L, Wilhelmsson E, 2020. Extension, advice and knowledge systems for private forestry:
+     understanding diversity and change across Europe. Land Use Policy, 94, 1–14.
+     https://doi.org/10.1016/j.landusepol.2020.104522
+Licqurish S, Seibold C, 2011. Applying a contemporary grounded theory methodology. Nurse Researcher, 18(4),
+     11–16. https://doi.org/10.7748/nr2011.07.18.4.11.c8630
+Low K, McInnis T, Di Michele N, Burns K, Mahendrarajah S. 2010. Models for a sustainable forest plantation
+     industry: a review of policy alternatives. Common- Wealth of Australia.
+McBride FM, Duveneck JM, Lambert FK, Theoharides AK, Thompson RJ, 2019. Perspectives of resource
+
+
+
+                                                        7
+     management professionals on the future of New England’s landscape: Challenges, barriers, and
+     opportunities. Landscape and Urban Planning, 188, 30–42.
+     https://doi.org/10.1016/j.landurbplan.2018.10.019
+Meijer SS, Catacutan D, Ajayi CO, Sileshi WG, Nieuwenhuis M, 2015i. The role of knowledge, attitudes and
+     perceptions in the uptake of agricultural and agroforestry innovations among smallholder farmers in sub-
+     Saharan Africa. International Journal of Agricultural Sustainability, 13(1), 40–54.
+     https://doi.org/10.1080/14735903.2014.912493
+Samari D, Azadi H, Zarafshani K, Hosseininia G, Witlox F, 2012. Determining appropriate forestry extension
+    model: Application of AHP in the Zagros area, Iran. Forest Policy and Economics, 15, 91 –97.
+    https://doi.org/10.1016/j.forpol.2011.10.006
+
+Santos CV, Álvarez MA, Francisco CC, 2018. Problems of rural extension courses in Mexico. Revista de
+     Geografía Agrícola, 62, 139–168. https://doi.org/10.5154/r.rga.2018.62.07
+Saquib R, Tachibana S, 2014. Contribution of agricultural and forestry extension services to inclusive extension
+     system in North-West Pakistan: a case study of Mansehra and Swat districts of Khyber Pakhtunkhwa
+     Province. Journal of Agricultural Extension and Rural Development, 6(6), 175–187.
+     https://doi.org/10.5897/JAERD2014.0580
+SEMARNAT, 2020. Anuario Estadístico de la Producción Forestal. Dis´ponible en:
+    http://dgeiawf.semarnat.gob.mx:8080/approot/dgeia_mce/html/01_ambiental/forestales.html
+    [consultado 28.05.2021].
+Sun X, Sun C, Munn AI, Hussain A, 2009. Knowlledge of three regeneration programs and application behavior
+     among Mississippi nonindustrial private forest landowners: a two-step sample selection approach.
+     Journal of Forest Economics, 15(3), 187–204. https://doi.org/https://doi.org/10.1016/j.jfe.2008.05.001
+
+
+
+
+                                                       8
+

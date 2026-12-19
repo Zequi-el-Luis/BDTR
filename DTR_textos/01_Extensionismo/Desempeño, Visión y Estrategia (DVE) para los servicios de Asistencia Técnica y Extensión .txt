@@ -1,0 +1,1812 @@
+Desempeño, Visión y Estrategia (DVE)
+para los servicios de Asistencia Técnica
+  y Extensión Rural con énfasis en la
+          agricultura familiar
+
+
+
+
+                                           1
+         Instituto Interamericano de Cooperación para la Agricultura (IICA), 2017
+
+
+
+
+Desempeño, Visión y Estrategia (DVE) para los servicios de Asistencia Técnica y Extensión
+  Rural con énfasis en la agricultura familiar por IICA se encuentra bajo una Licencia
+                                   Creative Commons
+            Reconocimiento-Compartir igual 3.0 IGO (CC-BY-SA 3.0 IGO)
+                 (http://creativecommons.org/licenses/by-sa/3.0/igo/)
+                      Creado a partir de la obra en www.iica.int.
+
+El Instituto promueve el uso justo de este documento. Se solicita que sea citado
+apropiadamente cuando corresponda.
+
+Esta publicación está disponible en formato electrónico (PDF) en el sitio Web institucional
+en http://www.iica.int
+
+Coordinación editorial: Alberto Adib
+Corrección de estilo: Liliana D’Attoma
+Diagramación: Bookdesign.cl
+Diseño de portada: Bookdesign.cl
+Publicación en formato digital
+
+Foto portada: técnicos de la Dirección de Extensión Agraria realizaron un día de campo
+con productores a ser beneficiados con el proyecto PRODERS, Ministerio de Agricultura y
+Ganadería, Paraguay.
+
+
+
+   Zarza, Luis
+   Desempeño, Visión y Estrategia para los servicios de Asistencia Técnica y Extensión Rural con
+   énfasis en la agricultura familiar – DveAter / Instituto Interamericano de Cooperación para la
+   Agricultura. – Chile : IICA, 2017.
+   00 p.; 00 cm x 00 cm
+
+   ISBN: 978-92-9248-725-6
+
+   1. Asistencia técnica 2. Extensión agrícola 3. Explotación agrícola familiar 4. Innovación
+   5. Servicios públicos 6. Cambio organizacional 7. Creación de capacidad 8. Gestión del
+   conocimiento 9. Sector privado 10. Investigación agraria 11. Tecnologías para la información y
+   la comunicación (TIC) I. IICA II. Título
+
+
+
+   		 AGRIS		                                          DEWEY
+   		  E20                                             307.72
+   				
+
+
+
+                                          Santiago, Chile
+                                               2017
+                                 Presentación
+
+
+Hace 75 años, ante la necesidad de impulsar la investigación científica para hacer más pro-
+ductiva la agricultura de América Latina y el Caribe se creó el Instituto Interamericano de
+Ciencias Agrícolas, actualmente Instituto Interamericano de Cooperación para la Agricul-
+tura (IICA), cuya misión es estimular, promover y apoyar los esfuerzos de los Estados Miem-
+bros para lograr su desarrollo agrícola y el bienestar rural por medio de la cooperación
+técnica internacional de excelencia.
+Con una orientación a la entrega de resultados, en su Plan de Mediano Plazo 2014-2018
+el Instituto concentra sus esfuerzos de cooperación técnica en el logro de once contribu-
+ciones. Entre ellas, se menciona la “implementación, a través de instituciones públicas y
+privadas, de procesos de innovación tecnológica, institucional y comercial orientados a
+incrementar la productividad y la competitividad de la agricultura, así como la producción
+de alimentos básicos de alta calidad nutricional”.
+La innovación, entendida desde una perspectiva integral, incluye procesos de investiga-
+ción, extensión rural, gestión del conocimiento y articulación entre actores presentes en
+el territorio y requiere de una permanente revisión de los marcos institucionales y de la
+gestión institucional, principalmente la de carácter público, para garantizar que la oferta
+de los servicios prestados responda a las demandas de su público objetivo, notablemente,
+los agricultores familiares.
+En los últimos años, la Agricultura Familiar se ha posicionado en el hemisferio por su im-
+portancia en la producción de alimentos básicos. Para el IICA la Agricultura Familiar es un
+tema estratégico contemplado en su Plan de Mediano Plazo 2014-2018. Desde el año 2014
+ejecuta el Proyecto Insignia “Productividad y Sustentabilidad de la Agricultura Familiar
+para la Seguridad Alimentaria y la Economía Rural”, con el cual busca fortalecer los marcos
+y capacidades institucionales de sus estados miembros en el apoyo al desarrollo rural, con
+énfasis en esta categoría socio-productiva.
+Con miras a mejorar la institucionalidad vinculada a los servicios de extensión rural en los
+países miembros, el IICA pone a disposición un instrumento de autoevaluación que se pro-
+pone apoyar a las instituciones dedicadas a la extensión rural, en la reflexión en torno al
+alcance y la calidad de los servicios que brindan en sus países.
+Lo anterior, entendiendo que los servicios públicos de asistencia técnica y extensión rural,
+en especial aquellos dirigidos a la Agricultura Familiar, deben estar en permanente análisis
+y mejoramiento para incorporar nuevos enfoques, metodologías, procedimientos, esque-
+mas de trabajo, tecnologías y procesos acordes a las realidades que atienden.
+Se presenta así este documento denominado “Desempeño, Visión y Estrategia para la
+Asistencia técnica y Extensión rural: un instrumento de apoyo al desarrollo institucional
+– DveAter”, que busca propiciar una autoevaluación desde las propias instituciones sobre
+la labor que realizan para delinear una visión estratégica y una estrategia de trabajo que
+permita fortalecer los servicios que brindan a la agricultura familiar.
+
+
+                                                                       Salvador Fernández
+                                                    Director de Cooperación Técnica del IICA
+
+                                                                                               3
+                                                   SUMARIO
+
+
+        Antecedentes y justificación                                                                     6
+        Desarrollo del instrumento                                                                       7
+        Aplicación del instrumento                                                                       8
+
+
+        Componente I: marco político e institucional                                                    11
+        Componente II: Capacidad técnica y operacional                                                  21
+        Componente III: procesos y prácticas.                                                           31
+        Componente IV: vinculación y gestión de conocimientos                                           39
+        Componente V: Percepción de los usuarios                                                        46
+
+
+
+
+4   Desempeño, Visión y Estrategia (DVE)
+    para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+Visión institucional del DVE:
+
+A partir de la década de los noventa hasta inicio de los 2000, en consonancia con los programas de
+ajuste estructural y reforma del Estado, los sistemas nacionales de asistencia técnica y extensión rural
+(ATER) fueron desmontados en América Latina. Las críticas a la centralización, a la concentración y a la
+ineficiencia de las acciones estatales, asociadas a la idea creciente de privatización de servicios públi-
+cos, hicieron que dichos sistemas fueran sustituidos por nuevos modelos institucionales1.
+En los últimos años, el debate y la necesidad de restablecerlos en los países entraron en la agenda de
+los gobiernos, acompañando las crecientes necesidades emanadas de las organizaciones de los agri-
+cultores familiares.
+Al respecto, el IICA Uruguay señala “La agricultura familiar ha pasado a ser protagonista de las políticas
+públicas de desarrollo rural de la región y esto requiere re-crear la extensión. En primer lugar, considerar la
+inclusión social, incorporando lo social y lo territorial. En segundo lugar, adoptar nuevas herramientas para
+la gestión del conocimiento y la innovación, con una perspectiva de construcción participativa del conoci-
+miento. El uso de TICs es estratégico, tanto para los beneficiarios de los programas de extensión, como para
+los extensionistas. Finalmente, recuperar los sistemas de extensión de los países, para rediseñarlos a partir
+de los nuevos desafíos que deben enfrentar”2.
+Lo que se verifica en varios países en América Latina es la emergencia de diferentes formatos institucio-
+nales públicos y privados marcados por un alto grado de diversidad y experimentalismo, que preten-
+den responder este desafío de ampliar la capacidad de los agricultores familiares y de sus organizacio-
+nes para gestionar con más eficiencia sus unidades productivas.
+En vista de este panorama, y con el objetivo de contribuir al fortalecimiento institucional de los siste-
+mas de extensión rural en los países para atender prioritariamente los agricultores familiares, el IICA
+por medio del Proyecto Insignia “Productividad y Sustentabilidad de la Agricultura Familiar para la Se-
+guridad Alimentaria y la Economía Rural”−PIAF− se propone apoyar el remozamiento de la institucio-
+nalidad de asistencia técnica y extensión rural en los países como un elemento imprescindible para
+mejorar el alcance y la calidad de este imprescindible servicio a los productores rurales.
+
+
+
+
+1
+    BERDEGUÉ J. 2002. Las reformas de los sistemas de extensión en América Latina a partir de la década de los 80. Rimisp, Santiago, Chile.
+    MCMAHON, Matthew A; David NIELSON D. 2001. La modernización de los sistemas públicos de extensión agrícola en América Latina.
+    Banco Mundial. Washington D.C., EE.UU.
+2
+    La Extensión Rural en el Cono Sur: Nuevos desafíos frente a la Sociedad del Conocimiento. Revist@ IICA. N° 2. Octubre de 2009. Oficina
+    del IICA en Uruguay.
+
+                                                                                                                                              5
+        Desarrollo del instrumento
+
+        El desarrollo del presente instrumento se realizó a partir de la experiencia del IICA, que en 2009 puso
+        a disposición de los países un instrumento metodológico innovador para contribuir con el fortaleci-
+        miento de la institucionalidad de los servicios de Sanidad Agropecuaria e Innocuidad de los Alimen-
+        tos (SAIA) oficiales: la metodología “Desempeño, Visión y Estrategia (DVE)” 3. Y, más recientemente,
+        una adaptación del método para la Innovación Tecnológica 4. Es precisamente, a partir de estos, que
+        el PIAF del IICA se propone, mediante su debida adecuación, con la participación del consultor espe-
+        cialista en el tema de extensión rural, Ing. Luis Zarza 5, la construcción de un nuevo instrumento, para
+        su aplicación en los servicios de Asistencia Técnica y Extensión Rural, el instrumento DveAter, que
+        sirva de base para delinear el fortalecimiento de las instituciones nacionales de asistencia técnica y
+        extensión rural en los países.
+        Este instrumento tiene como finalidad determinar el nivel actual de desempeño, alcanzar una visión
+        compartida, establecer prioridades y facilitar la planificación estratégica de las instituciones respon-
+        sables de la Asistencia Técnica y Extensión Rural. A tal efecto, se ha desarrollado una serie de cinco
+        componentes fundamentales, a saber:
+
+
+
+
+    3
+        Ricardo Molins, Ana Marisa Cordero, Kevin Walker, Víctor Arrúa. Desempeño, Visión y Estrategia (DVE) para servicios veterinarios naciona-
+        les. 2008. IICA. San José, Costa Rica.
+    4
+        IICA. Instrumento de Desarrollo Institucional para Instituciones Nacionales de Investigación Agropecuaria (INIAS).
+    5
+        Ingeniero Agrónomo, Master en Extensión Rural (UFSM, Brasil). Profesional local por 11 años en la Oficina del IICA en Paraguay.
+
+6        Desempeño, Visión y Estrategia (DVE)
+         para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+  Componentes fundamentales
+
+                             I. MARCO POLÍTICO E INSTITUCIONAL
+               Para la orientación de los servicios y la organización de las instituciones.
+
+
+                           II. CAPACIDAD TÉCNICA Y OPERACIONAL
+                     Con que cuentan las instituciones para brindar sus servicios,
+                     con idoneidad y eficiencia, a los productores agropecuarios,
+                       en especial los pertenecientes a la agricultura. familiar.
+
+
+                                    III. PROCESOS Y PRÁCTICA
+                   Utilizada por las instituciones para la organización, priorización,
+                     realización de los servicios de asistencia técnica y extensión
+                         rural y su correspondiente seguimiento y evaluación
+
+
+                     IV. VINCULACIÓN Y GESTIÓN DEL CONOCIMIENTO
+                    Para la actualización permanente del personal profesional y
+                productores, el aprovechamiento de las tecnologías de información
+                y comunicación (TICs) y la vinculación e interacción con instituciones
+                         de investigación agropecuaria y del sector privado
+
+
+                               V. PERCEPCIÓN DE LOS USUARIOS
+                    En relación con la organización de los equipos técnicos de la
+                  institución y sobre la contribución de los servicios de extensión
+                    en el mejoramiento de las diversas capacidades productivas,
+             organizacionales, de mercadeo y otros, de los productores en los territorios.
+                     para la retroalimentación de los procesos de planificación,
+                     programación y ejecución de los servicios institucionales.
+
+
+Para cada uno de los citados componentes se han desarrollado una serie de Competencias Críticas, y a
+cada una de ellas se le proporcionan niveles cualitativos de avance, de menor a mayor, representados
+gráficamente.
+
+
+
+
+                                                                                                       7
+    APLICACIÓN DEL INSTRUMENTO
+    Aplicación presencial
+
+    El instrumento será completado por miembros seleccionados al azar del estamento de profesionales
+    de campo y responsables de agencias o centros localizados en los territorios, los directores o jefes de
+    direcciones/departamentos del nivel central y, eventualmente, el director o presidente de la institución
+    y, además, un conjunto de usuarios del servicio, de las mismas agencias en las se procedió al levanta-
+    miento de datos. Previo al proceso de llenado del instrumento, se deberá proceder a una completa ex-
+    plicación de su contenido. Cabe señalar que el instrumento será completado desde el componente I al IV
+    por los técnicos y directivos de las instituciones de ATER, en tanto que el componente V exclusivamente
+    por los productores usuarios del servicio.
+    La representación gráfica del nivel de avance acumulativo de cada Competencia Crítica, se presenta
+    una figura circular junto a la descripción escrita de cada nivel. Además, con el ánimo de enriquecer la
+    participación de cada uno de los consultados se ha establecido al final de cada competencia un espacio
+    para ampliar, clarificar o complementar la descripción seleccionada.
+    Concluido el proceso de levantamiento de datos se procederá a su tabulación, con lo que se logrará
+    caracterizar el grado de avance o desempeño de cada uno de los componentes fundamentales y de sus
+    correspondientes competencias críticas. Los datos tabulados deberán ser analizados en un Taller y cons-
+    truir una matriz donde, por competencia crítica de cada componente, se identifiquen las estrategias a
+    seguir y las correspondientes acciones a realizar para el logro del mejoramiento de los estándares de
+    desempeño institucional, pudiendo aplicarse el siguiente modelo.
+
+
+                  Modelo de matriz de estrategias para el mejoramiento institucional
+     Componente/Competencia            Situación         Estrategia     Actividades a       Fecha de
+                                                                                                          Responsables
+     Crítica. Opción seleccionada       a lograr          a seguir         realizar           logro
+     COMPONENTE I
+     Competencia crítica 1
+     Competencia críitica 2
+     Competencia críitica 3
+     3.1
+     3.2
+     COMPONENTE II
+     Competencia critica 1
+
+
+
+    Los indicadores obtenidos para cada una de las competencias críticas, de cada componente funda-
+    mental, permitirán reconocer o identificar sus debilidades y limitaciones y, además, establecer el nivel
+    de desempeño institucional.
+    Y, finalmente, en conjunto con los principales actores institucionales, a partir de dichos indicadores
+    proceder a la formulación de una matriz estratégica para el mejoramiento del desempeño de las insti-
+    tuciones de asistencia técnica y extensión rural, estableciendo prioridades e identificando acciones a
+    desarrollar para su consecución.
+
+
+8     Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+Aplicación digital
+
+El IICA desarrolló una herramienta digital que posibilita la aplicación de este instrumento on line. Esta
+alternativa torna el instrumento flexible y posibilita construir diferentes tipos de encuestas y consultas,
+dependiendo de las características propias de la institución en cada país, su ubicación o dispersión, o del
+tipo de participante de la investigación (extensionistas profesionales de campo, responsables de agen-
+cias o centros localizados en los territorios, directores o jefes de direcciones/ departamentos del nivel
+central). En este formato los participantes recibirán por correo el link y las instrucciones para acceder a
+la encuesta.
+Al final, los resultados serán computados automáticamente en forma de informes con las tabulaciones
+y el avance o desempeño de cada uno de los componentes fundamentales y de sus correspondientes
+competencias críticas.
+Vale aclarar que el Componente V no está incluido para consultas on line, por estar destinado a la aplica-
+ción presencial con los usuarios de los servicios de extensión rural (agricultores).
+Para acceder al servicio digital y obtener las orientaciones para su aplicación, será necesario comuni-
+carse con las Oficinas de IICA en los países o la Dirección de Cooperación Técnica en la Sede Central del
+Instituto.
+
+
+
+
+                                                                                                              9
+                Componente I: Marco político e institucional
+
+
+
+     Competencias críticas
+     1.     Políticas públicas de Asistencia Técnica y Extensión Rural
+
+     2.     Políticas públicas para sistemas nacionales de Asistencia Técnica y Extensión Rural
+
+     3.     Marco institucional
+            3.1.    Marco legal normativo
+            3.2.    Mandato y población objetivo
+            3.3.    Independencia legal y presupuesto
+            3.4.    Estructura organizacional
+            3.5.    Estabilidad organizacional
+            3.6.    Planificación institucional
+
+     4.     Vinculación con otras instituciones
+
+
+
+
+10        Desempeño, Visión y Estrategia (DVE)
+          para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1. Políticas públicas de Asistencia Técnica y Extensión Rural
+
+
+         Nos referimos a la existencia de una política que articula todos los esfuer-
+         zos institucionales en torno al fomento y fortalecimiento de los servicios
+         de Asistencia Técnica y Extensión Rural, tanto pública como privada, la cual
+         es ejecutada a partir de metas y objetivos concretos en el corto y mediano
+         plazo. Esta política evidencia el interés del Estado por fortalecer los servicios
+         de asistencia técnica y extensión rural.
+
+
+
+
+                  a) No existe una política pública que tenga como objetivo fomentar y fortale-
+   ___               cer el accionar de los servicios de Asistencia Técnica y Extensión Rural para el
+                     apoyo al desarrollo agrario y rural, principalmente de la Agricultura Familiar.
+
+                  b) Existe una política pública que tiene como objetivo fomentar y fortalecer
+                     el accionar de los servicios de Asistencia Técnica y Extensión Rural para el
+   ___               apoyo al desarrollo agrario, principalmente de la Agricultura Familiar, pero
+                     su implementación se ha visto limitada por la carencia de recursos técnicos
+                     y financieros.
+
+                  c) Igual que el anterior, pero su implementación se ha visto limitada por la
+   ___               carencia de recursos técnicos, o financieros.
+                  d) Está vigente una política pública para el fomento y fortalecimiento de los
+                     servicios de Asistencia Técnica y Extensión Rural, para el apoyo al desarrollo
+   ___               agrario, principalmente de la Agricultura Familiar, dotada de los recursos
+                     técnicos y financieros suficientes y que está siendo implementada adecua-
+                     damente.
+
+
+
+
+    Comentarios:
+
+
+
+
+                                                     Componente I: Marco político e institucional       11
+     2. Políticas públicas para sistemas nacionales de Asistencia
+        Técnica y Extensión Rural
+
+                       Nos referimos a la existencia de políticas que tengan como objetivo pro-
+                       mover el desarrollo y buen funcionamiento de los Servicios de Extensión y
+                       Transferencia de Tecnología (SETTA)6 , con el fortalecimiento de los vínculos
+                       entre las instituciones que brindan el servicio.
+
+
+
+
+                                  a) No existe una política pública específica para el fomento y desarrollo de los
+               ___                   SETTA.
+                                  b) Existe una política pública específica para el fomento y desarrollo de los SETTA,
+               ___                   pero no está implementada.
+                                  c) Existe una política pública específica para el fomento y desarrollo de los SETTA
+                                     para el apoyo al desarrollo del sector agrario, principalmente de la Agricultura
+               ___                   Familiar, pero su implementación se ha visto limitada por la carencia de recursos
+                                     técnicos, o financieros.
+                                  d) Se ha formulado, implementado y administrado eficientemente una política pú-
+               ___                    blica que cuenta con recursos suficientes para fomentar y desarrollar los SETTA,
+                                      involucrando a instituciones públicas y privadas dedicadas a este quehacer.
+
+
+
+
+                 Comentarios:
+
+
+
+
+     6
+         SETTA se concibe como el conjunto de entidades que actúan en un país en la realización del trabajos de asistencia técnica
+         y extensión rural.
+
+12       Desempeño, Visión y Estrategia (DVE)
+         para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3. Marco institucional
+
+
+          Nos referimos a la manifestación de la política en resoluciones concretas;
+          estas pueden estar expresas a nivel de la Constitución Nacional, leyes, de-
+          cretos o reglamentos.
+
+
+
+
+   3.1. Marco legal normativo
+                   a) No existe ningún marco normativo para la regulación y fomento de la institución
+    ___               que brinda asistencia técnica y extensión rural al sector agropecuario y, en espe-
+                      cial, a la agricultura familiar del país.
+
+                   b) Existe un marco normativo para la regulación y fomento de la institución que
+    ___               brinda asistencia técnica y extensión rural, el cual se ve reflejado a nivel de regla-
+                      mentos o decretos.
+
+                   c) Existe un marco normativo para la regulación y fomento de la institución que
+    ___               brinda asistencia técnica y extensión rural, el cual se ve reflejado a nivel de leyes
+                      concretas.
+                   d) Existe un marco normativo para la regulación y fomento de la institución que
+    ___               brinda asistencia técnica y extensión rural, el cual ha sido implementado y se ve
+                      reflejado a nivel de leyes pertinentes y actuales.
+
+
+
+
+     Comentarios:
+
+
+
+
+                                                     Componente I: Marco político e institucional              13
+     3.2. Mandato y población objetivo
+
+                                  a) No existe ningún mandato que defina el quehacer básico de la institución.
+               ___                   No hay un enfoque de población objetivo definido.
+
+                                  b) Existe un mandato que define el quehacer básico de la institución, sin em-
+               ___                   bargo, se realizan otras funciones no definidas. El mandato establece a su
+                                     vez una población objetivo sin carácter exclusivo.
+                                  c) Existe un mandato que define el quehacer básico de la institución, pero no
+               ___                   incluye algunos servicios actuales. La población objetivo establecida en el
+                                     mandato original ha sido ampliada según las demandas del nuevo entorno.
+                                  d) Existe un mandato que define el quehacer básico de la institución, La pobla-
+               ___                   ción objetivo está claramente definida (por ej.: agricultura familiar).
+
+
+
+
+                 Comentarios:
+
+
+
+
+14    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3.3. Independencia legal y presupuesto
+
+                a) La institución de asistencia técnica y extensión rural depende legal y presu-
+     ___           puestariamente de otra entidad del Estado.
+
+                b) La institución de asistencia técnica y extensión rural tiene cierta independen-
+     ___           cia legal, pero depende presupuestariamente de otra entidad del Estado.
+                c) La institución de asistencia técnica y extensión rural tiene cierta independen-
+     ___           cia presupuestaria, pero depende legalmente de otra entidad del Estado.
+                d) La institución de asistencia técnica y extensión rural posee independencia
+     ___           presupuestaria y jurídica necesaria para el desempeño de sus funciones.
+
+
+
+
+      Comentarios:
+
+
+
+
+                                             Componente I: Marco político e institucional            15
+     3.4. Estructura organizacional
+
+                                 a) La institución cuenta con un modelo de gestión mal estructurado y cen-
+              ___                   tralizado.
+                                 b) La institución cuenta con un modelo de gestión estructurado y centralizado,
+              ___                   pero que en la práctica opera con ineficiencia en la prestación de servicios de
+                                    extensión.
+                                 c) La institución cuenta con un modelo de gestión estructurado en componen-
+              ___                   tes estratégicos, descentralizado, pero que en la práctica opera con ineficien-
+                                    cia en la prestación de servicios de extensión.
+                                 d) La institución cuenta con un modelo de gestión estructurado en componen-
+              ___                   tes estratégicos, descentralizado y opera con eficiencia en la prestación de
+                                    servicios de extensión.
+
+
+
+
+                Comentarios:
+
+
+
+
+16    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3.5. Estabilidad organizacional
+
+                 a) La institución de asistencia técnica y extensión rural es reorganizada, con
+      ___           frecuencia, en todos los niveles.
+                 b) La institución de asistencia técnica y extensión rural es reorganizada, con
+      ___           frecuencia, en algunos niveles.
+                 c) La institución de asistencia técnica y extensión rural es reorganizada a nivel
+      ___           directivo cuando se producen cambios políticos.
+                 d) La institución de asistencia técnica y extensión rural es estable a nivel téc-
+      ___           nico y directivo, es decir, mantiene sus funciones por periodos que van más
+                    allá de una administración.
+
+
+
+
+       Comentarios:
+
+
+
+
+                                             Componente I: Marco político e institucional            17
+     3.6. Planificación institucional
+
+                                 a) La institución no cuenta con un Plan Estratégico plurianual ni Planes Opera-
+              ___                   tivos Anuales, solo cuenta con una misión y visión.
+
+                                 b) La institución cuenta con un Plan Estratégico plurianual (contemplando
+                                    misión, visión y objetivos estratégicos) y Planes Operativos Anuales, pero
+              ___                   no está acorde a las demandas de los productores, en especial de la agri-
+                                    cultura familiar.
+                                 c) La institución cuenta con un Plan Estratégico plurianual (contemplando mi-
+                                    sión, visión y objetivos estratégicos) y Planes Operativos Anuales, acorde a
+              ___                   las demandas de los productores, en especial de la agricultura familiar y un
+                                    modelo de gestión estructurado para atender la demanda, pero que en la
+                                    práctica opera parcialmente.
+                                 d) La institución cuenta con un Plan Estratégico plurianual (contemplando
+                                    misión, visión y objetivos estratégicos) y Planes Operativos Anuales, acorde
+              ___                   a las demandas de los productores, en especial de la agricultura familiar y
+                                    un modelo de gestión estructurado para atender la demanda, que opera
+                                    plenamente.
+
+
+
+
+                Comentarios:
+
+
+
+
+18    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+4. Vinculación con otras instituciones
+
+
+          Nos referimos al espacio formal e informal en el cual la institución lleva a
+          cabo procesos de alianzas con otras instituciones públicas/privadas nacio-
+          nales y/o internacionales para cumplir sus objetivos.
+
+
+
+
+                    a) La institución carece de un programa de alianzas con otras instituciones públi-
+    ___                cas/ privadas nacionales y/o internacionales.
+                    b) La institución cuenta con un programa de alianzas con otras instituciones pú-
+    ___                blicas/privadas nacionales y/o internacionales, pero no está implementado ni
+                       técnica ni financieramente.
+                    c) La institución cuenta con un programa de alianzas con otras instituciones pú-
+    ___                blicas/privadas nacionales y/o internacionales actualizadas y financiadas, pero
+                       son implementados parcialmente.
+                    d) La institución cuenta con programas de alianzas con otras instituciones públi-
+    ___                cas/privadas nacionales y/o internacionales financiados y plenamente imple-
+                       mentados.
+
+
+
+
+     Comentarios:
+
+
+
+
+                                                                                                         19
+           Componente II. Capacidad técnica y operacional
+
+
+
+     Competencias críticas
+     1.     Recursos humanos
+            1.1. Política de personas
+            1.2. Reclutamiento
+            1.3. Retención del staff
+            1.4. Formación, nivel académico
+            1.5. Nivel de calificación del personal profesional
+            1.6. Relación numérica entre personal técnico y personal administrativo
+            1.7. Clima laboral
+
+     2.     Actualización y capacitación
+
+     3.     Sostenibilidad
+            3.1. Asignación de los recursos presupuestarios
+            3.2. Estabilidad de los servicios
+
+     4.     Instalaciones, equipos y medios de movilidad
+            4.1. Disponibilidad de instalaciones
+            4.2. Disponiblidad de equipos y medios de movilidad
+
+
+
+
+20        Desempeño, Visión y Estrategia (DVE)
+          para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1. Recursos Humanos
+
+
+       Nos referimos a la existencia de una Política de Personas que busque pro-
+       mover el desarrollo de las personas y de la organización mediante proce-
+       dimientos de reclutamiento, selección, promoción, remuneraciones, ca-
+       pacitación y desvinculación. De la misma manera genere climas laborales
+       sustentados en formas de comunicación directa, relaciones humanas armó-
+       nicas, mejoramiento de la calidad de vida del personal, de sus condiciones
+       de trabajo y el desarrollo de acciones sistemáticas de prevención de riesgos.
+
+
+
+
+     1.1.    Política de personas
+
+                     a) No existe una política de personas que tenga como objetivo promover el
+      ___               desarrollo de las personas y de la organización.
+                     b) No existe una política de personas, pero se implementan algunas acciones
+      ___               que buscan promover el desarrollo de las personas y de la organización.
+                     c) Existe una política de personas que tenga como objetivo promover el de-
+      ___               sarrollo de las personas y de la organización, pero su implementación se ha
+                        visto limitada por la carencia de recursos técnicos y/o financieros.
+                     d) Está vigente una política de personas que tenga como objetivo promover
+                        el desarrollo de las personas y de la organización, dotada de los recursos
+      ___               técnicos y financieros suficientes y que está siendo implementada adecua-
+                        damente.
+
+
+
+
+       Comentarios:
+
+
+
+
+                                           Componente II: Capacidad técnica y operacional             21
+     1.2. Reclutamiento
+
+                                 a) El empleador realiza contrataciones del nuevo personal de manera directa.
+              ___                   Ninguno de los puestos posee términos de referencia ni manuales de proce-
+                                    dimientos que describan las funciones correspondien
+                                 b) El empleador realiza contrataciones del nuevo personal de manera directa.
+              ___                   Se cuenta con términos de referencia y manuales de procedimientos que
+                                    describan las funciones de los diferentes puestos.
+                                 c) El empleador realiza las contrataciones del nuevo personal mediante con-
+              ___                   cursos. En general, los puestos no cuentan con términos de referencia ni
+                                    manuales de procedimientos que describan sus funciones.
+                                 d) El empleador realiza las contrataciones del nuevo personal mediante concur-
+                                    sos. Se cuenta con términos de referencia para todos los puestos. Se cuenta,
+              ___                   además, con manuales de procedimientos que describen las funciones de
+                                    los diferentes puestos.
+
+
+
+
+                Comentarios:
+
+
+
+
+22    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1.3. Retención del staff
+
+                 a) Del total del staff de extensión, se estima que sobre el 50% no tiene una
+      ___           antigüedad mayor a 3 años de desempeño de sus funciones
+                 b) Del total del staff de extensión, se estima que entre el 40% y menos del 50%
+      ___           no tiene una antigüedad mayor a 3 años de desempeño de sus funciones.
+                 c) Del total del staff de extensión, se estima que entre el 30% y menos del 40%
+      ___           no tiene una antigüedad mayor a 3 años de desempeño de sus funciones.
+                 d) Del total del staff de extensión, se estima que entre el 20% y menos del 30%
+      ___           no tiene una antigüedad mayor a 3 años de desempeño de sus funciones.
+                 e) Del total del staff de extensión, se estima que menos del 20% no tiene una
+      ___           antigüedad mayor a 3 años de desempeño de sus funciones.
+
+
+
+
+       Comentarios:
+
+
+
+
+                                        Componente II: Capacidad técnica y operacional             23
+     1.4. Formación, nivel académico
+
+                                    a) Se estima que menos del 10% del staff de extensión7 posee un título univer-
+                 ___                   sitario relevante reconocido por el Estado y pertinente al cargo.8
+                                    b) Se estima que entre el 10% y menos del 50% del staff de extensión posee un
+                 ___                   título universitario relevante reconocido por el Estado y pertinente al cargo.9
+                                    c) Se estima que entre el 50% y menos del 80% del staff de extensión posee un
+                 ___                   título universitario relevante reconocido por el Estado y pertinente al cargo.
+                                    d) Se estima que más del 80% del staff de extensión posee un título universi-
+                                       tario relevante reconocido por el Estado y pertinente al cargo. Y, adicional-
+                 ___                   mente, la casi totalidad de los que ocupan cargos de jefatura en el staff de
+                                       extensión cuenta con cursos de posgrado aprobados pertinentes al cargo.
+
+
+
+
+                   Comentarios:
+
+
+
+
+     7
+       Personal que tiene como responsabilidad la prestación de servicios al productor.
+     8
+       No todos los cargos profesionales requieren título universitario. Sin embargo, el número de profesionales universitarios,
+       sirve de indicador de la excelencia profesional dentro del servicio.
+     9
+       Título universitario relevante: el título pertinente para el cargo ocupado.
+
+24       Desempeño, Visión y Estrategia (DVE)
+         para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1.5. Nivel de calificación10 del personal profesional
+
+                                 a) Del total del staff de extensión se estima que menos del 10% está calificado
+             ___                    y capacitado para desempeñar sus funciones.
+                                 b) Del total del staff de extensión se estima que entre el 10% y menos del 25%
+             ___                    está calificado y capacitado para desempeñar sus funciones.
+                                 c) Del total, del plantel profesional de la institución, se estima que entre el 25% y
+             ___                    menos del 50% está calificado y capacitado para desempeñar sus funciones.
+                                 d) Del total, del plantel profesional de la institución, se estima que entre el 50% y
+             ___                    menos del 75% está calificado y capacitado para desempeñar sus funciones.
+                                 e) Del total, del plantel profesional de la institución, se estima que el 75% o más
+             ___                    está calificado y capacitado para desempeñar sus funciones.
+
+
+
+
+               Comentarios:
+
+
+
+
+10
+     Se define el nivel de calificación como cantidad de personal que cuenta con capacitación o certificación en las compe-
+     tencias laborales asociadas al cargo que desempeña.
+
+                                                           Componente II: Capacidad técnica y operacional                     25
+     1.6. Relación numérica entre extensionistas y personal
+          administrativo
+
+                                  a) El número de extensionistas corresponde a menos del 20% del total de per-
+               ___                   sonal (más de 4 administrativos por técnico).
+                                  b) El número de extensionistas representa entre el 20 y el 25% del total del
+               ___                   personal (entre 3 y 4 administrativos por técnico).
+                                  c) El número de técnicos representa entre el 33 y el 50% del total de personal
+               ___                   (entre 1 y 2 administrativos por técnico).
+                                  d) El número de técnicos representa más del 50% del total de personal (mayor
+               ___                   número de técnicos que de administrativos).
+
+
+
+
+                 Comentarios:
+
+
+
+
+26    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1.7. Clima Laboral
+Instrucciones: A continuación, se le presenta una serie de enunciados relacionados con la “Cultura Or-
+ganizacional” de la Institución, se le solicita marcar con una equis X la opción que considere oportuna,
+agradecemos contestar todos los ítems.
+La escala utilizada va desde “Totalmente de acuerdo” que es el mayor puntaje (5) hasta “Totalmente en
+desacuerdo” con el menor puntaje (1).
+
+                                           Totalmente de  Muy de    De acuerdo En desacuerdo Totalmente en
+           Categoría y preguntas
+                                            acuerdo (5) acuerdo (4)     (3)         (2)      desacuerdo (1)
+                          Categoría: Comunicación entre líderes y compañeros de trabajo
+     Considero que los medios de
+     comunicación utilizados por mi
+     supervisor son los óptimos.
+     Considero que mi supervisor
+     inmediato me informa
+     oportunamente sobre los asuntos
+     relevantes que impactan en mi
+     actividad laboral.
+                               Categoría: Reconocimiento por mi trabajo (motivación)
+     Me siento satisfecho con el
+     reconocimiento que me brinda mi
+     supervisor inmediato
+     Al iniciar mi día laboral me siento
+     con la motivación necesaria para
+     realizar las tareas
+                                      Categoría: Distribución de tareas/funciones
+     Siento que mis tareas/funciones
+     están acordes a mis competencias
+     y experiencia profesional.
+     Considero que las funciones y
+     tareas de mi responsabilidad son
+     equitativas con la cantidad de
+     trabajo asignado al equipo.
+                                     Categoría: Tipo liderazgo y empoderamiento
+     Considero que el tipo de liderazgo
+     que ejerce mi jefe inmediato es
+     asertivo11.
+     Mis superiores toman en cuenta
+     mis opiniones para mejorar el
+     desarrollo de mi trabajo
+                                                Categoría: Procedimientos
+     Los procedimientos de trabajo
+     son claros y efectivos dentro de mi
+     unidad de trabajo
+     Tengo conocimiento de los proce-
+     dimientos que debo seguir para
+     realizar mis tareas
+
+
+11
+      La Asertividad se define como: “la habilidad de expresar nuestros deseos de una manera amable, franca, abierta, directa
+      y adecuada, logrando decir lo que queremos sin atentar contra los demás. Negociando con ellos su cumplimiento”
+
+                                                             Componente II: Capacidad técnica y operacional                     27
+     2. Actualización y capacitación
+
+
+                  Nos referimos a la capacidad de la institución para actualizar a su personal
+                  en términos de información y conocimiento relevantes, además del desa-
+                  rrollo de capacidades para el mejor cumplimiento de sus funciones, medida
+                  por la implementación de un Plan de Capacitación actualizado y basado en
+                  las necesidades relevadas.
+
+
+
+
+          ___                a) La institución no cuenta con planes de capacitación para el staff de extensión.
+
+                             b) La institución cuenta con un plan de capacitación para el staff de extensión, pero
+          ___                   no está actualizado ni financiado y, por tanto, no lo ejecuta.
+                             c) La institución cuenta con un plan de capacitación para el staff de extensión,
+          ___                   actualizado y financiado, pero lo ejecuta solo parcialmente.
+                             d) La institución cuenta con un plan de capacitación para el staff de extensión,
+          ___                   actualizado y financiado, que es implementado en el 80%.
+                             e) La institución cuenta con un plan de capacitación para el staff de extensión,
+                                actualizado y financiado, que es implementado totalmente. Además, incluye
+          ___                   dentro del plan la asistencia de su personal conferencias, talleres, foros u otros
+                                de carácter técnico-científico.
+
+
+
+
+             Comentarios:
+
+
+
+
+28    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3. Sostenibilidad operativa
+
+
+                 Nos referimos a la capacidad de la institución para mantener la provisión y
+                 la estabilidad de los servicios de asistencia técnica y extensión rural, medi-
+                 dos en función de la relación entre Remuneración vs. Gastos Operativos12,
+                 en especial a la agricultura familiar, con eficiencia y eficacia.
+
+
+
+
+            3.1. Asignación de los recursos presupuestarios
+                                 a) La institución no cuenta con recursos presupuestarios suficientes para
+              ___                   la asignación de remuneraciones y gastos operativos, para su normal
+                                    funcionamiento.
+                                 b) Del total de los recursos presupuestarios de la institución, el 80% o más es
+              ___                   destinado a remuneración del personal y el resto a gastos operativos.
+                                 c) Del total de los recursos presupuestarios de la institución, entre el 60% y
+              ___                   menos del 80% es destinado a la remuneración del personal, y entre un
+                                    40% a 20% destinado a gastos operativos.
+                                 d) La institución cuenta con recursos presupuestarios suficientes y equili-
+              ___                   brados entre montos destinados a la remuneración del personal y gastos
+                                    operativos.
+
+
+
+
+                Comentarios:
+
+
+
+
+12
+    Se entiende por Gastos Operativos a recursos asociados a: viáticos (si corresponde), gasolina, materiales, gastos de
+    traslado, etc.
+13
+   Se considera el staff de extensión y personal administrativo
+
+                                                         Componente II: Capacidad técnica y operacional                    29
+     3.2 Estabilidad de los servicios
+
+                                  a) Se estima que, en los últimos cinco años, la dotación de recursos financieros
+               ___                   para las instituciones de asistencia técnica y extensión rural no se muestra
+                                     estable y, a veces, su asignación queda por debajo de los montos requeridos.
+                                  b) Se estima que, en los últimos cinco años, la dotación de recursos financieros
+               ___                   para las instituciones de asistencia técnica y extensión rural ha aumentado
+                                     alrededor del 20%, pero menos del 30%, con relación a cinco años atrás.
+                                  c) Se estima que, en los últimos cinco años, la dotación de recursos financieros
+               ___                   para las instituciones de asistencia técnica y extensión rural ha aumentado
+                                     alrededor de 30%, pero menos del 50%, con relación a cinco años atrás.
+                                  d) Se estima que, en los últimos cinco años, la dotación de recursos financieros
+               ___                   para las instituciones de asistencia técnica y extensión rural ha aumentado al-
+                                     rededor de más del 50%, pero menos del 80%, con relación a cinco años atrás.
+                                  e) Se estima que, en los últimos cinco años, la dotación de recursos financieros
+               ___                   para las instituciones de asistencia técnica y extensión rural ha sido la reque-
+                                     rida, y permitió cumplir a cabalidad los planes y programas de la institución.
+
+
+
+
+                 Comentarios:
+
+
+
+
+30    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+4. Instalaciones, equipos y medios de movilidad
+
+
+          Nos referimos a la dotación de instalaciones, equipos y medios de movilidad
+          con que cuenta la entidad ejecutora para el cumplimiento de fines y objetivos.
+
+
+
+
+   4.1.       Disponibilidad de instalaciones
+
+                     a) El personal no cuenta con instalaciones adecuadas y requeridas para el desa-
+    ___                 rrollo de sus funciones.
+                     b) El personal cuenta con instalaciones requeridas para el desarrollo de sus fun-
+    ___                 ciones, pero con serias debilidades de sus instalaciones, equipos y medios de
+                        movilidad.
+                     c) El personal cuenta con instalaciones requeridas para el desarrollo de sus fun-
+    ___                 ciones, pero con necesidad de mejoras de sus instalaciones, equipos y medios
+                        de movilidad.
+                     d) El personal cuenta, con instalaciones satisfactorias para el desarrollo de sus
+    ___                 funciones.
+                     e) El personal cuenta con plena y adecuadas instalaciones, equipos y medios de
+    ___                 movilidad requeridas para el desarrollo de sus funciones.
+
+
+
+
+     Comentarios:
+
+
+
+
+                                              Componente II: Capacidad técnica y operacional             31
+     4.2. Disponibilidad de equipos para demostración y
+          audiovisuales y medios de movilidad14
+
+                                      a) La entidad ejecutora no dispone de equipos para demostración y audiovisua-
+                   ___                   les y medios de movilidad requeridos para el cumplimiento de sus funciones.
+                                      b) La entidad ejecutora dispone de equipos para demostración y audiovisuales
+                   ___                   y medios de movilidad, en buenas condiciones de uso, en el 25% de total
+                                         requerido.
+                                      c) La entidad ejecutora dispone de equipos para demostración y audiovisuales
+                   ___                   y medios de movilidad, en buenas condiciones de uso, en más del 25% y
+                                         hasta 60% de total requerido.
+                                      d) La entidad ejecutora dispone de equipos para demostración y audiovisuales
+                   ___                   y medios de movilidad en buenas condiciones de uso, en más del 60% y
+                                         hasta el 90% de total requerido.
+                                      e) La entidad ejecutora dispone de la totalidad requerida de equipos para de-
+                   ___                   mostración y audiovisuales y medios de movilidad, en buenas condiciones
+                                         de uso.
+
+
+
+
+                     Comentarios:
+
+
+
+
+     14
+          Equipos para demostración y audiovisuales: equipo para proyección, telones, videos, tableros y otros. Medios de movili-
+          dad: autos, camionetas, motos u otros.
+
+32        Desempeño, Visión y Estrategia (DVE)
+          para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+               Componente III. Procesos y prácticas.
+
+
+Competencias críticas
+1.   Definición de prioridades
+     1.1. Procesos y flujos de decisiones
+     1.2. Definición de prioridades para Planes y Programas de la institución
+
+2.   Prestación de servicios al sector
+     2.1. Oferta de servicios a los usuarios
+     2.2. Estrategias utilizadas para la prestación de los servicios
+     2.3. Metodologías e instrumentos utilizados para la prestación de los servicios
+
+3.   Efectividad de los servicios
+     3.1. Alcance de los servicios
+     3.2. Cumplimiento del nivel de Resultados alcanzados asociados a los objetivos estratégicos.
+
+4.   Seguimiento y evaluación
+
+
+
+
+                                                                                                    33
+     1. Definición de prioridades
+
+
+                  Nos referimos a los procesos de decisiones en su programación descentra-
+                  lizados y a la existencia metodologías, instrumentos y lineamientos para la
+                  definición de temas prioritarios a ser integrados en los Planes y Programas
+                  de asistencia técnica y extensión rural.
+
+
+
+
+          1.1. Procesos y flujos de decisiones
+
+                               a) La institución tiene procesos de decisiones en su programación muy centrali-
+            ___                   zados y no hay espacio para que el staff de extensión opine o ajuste la progra-
+                                  mación acorde la realidad local.
+                               b) La institución cuenta con procesos de toma de decisiones en su programación
+            ___                   centralizados y cuenta con poco espacio para que el staff de extensión opine o
+                                  ajuste la programación acorde la realidad local.
+                               c) La institución tiene procesos de toma decisiones en su programación descen-
+            ___                   tralizados, el staff de extensión cuenta con espacios limitados para opinar o
+                                  ajustar la programación acorde la realidad local.
+                               d) La institución tiene procesos de decisiones en su programación descentrali-
+            ___                   zados y posibilita espacios de diálogo con el staff de extensión y ajustes en la
+                                  programación acorde la realidad local.
+
+
+
+
+              Comentarios:
+
+
+
+
+34    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1.2. Definición de prioridades para planes y programas de la
+     institución
+
+                 a) La institución carece de metodologías, instrumentos y lineamientos para la
+      ___           definición de temas prioritarios a ser integrados en los planes y programas
+                    de asistencia técnica y extensión rural.
+                 b) La institución dispone de metodología y lineamientos claros para la defi-
+                    nición de temas prioritarios a ser integrados en los planes y programas de
+      ___           asistencia técnica y extensión rural, aunque, sin la participación de los acto-
+                    res involucrados.
+                 c) La institución dispone de metodología y lineamientos claros para la defi-
+                    nición de temas prioritarios a ser integrados en los planes y programas de
+      ___           asistencia técnica y extensión rural, que establece la participación activa de
+                    los actores involucrados.
+                 d) La institución dispone de metodología y lineamientos claros y actualiza-
+                    dos para la definición de temas prioritarios a ser integrados en los pla-
+                    nes y programas de asistencia técnica y extensión rural. Enmarcados en
+      ___           procesos de planificación de mediano y/o largo plazo, pero en constante
+                    revisión, teniendo igualmente establecida la participación activa de los
+                    actores involucrados.
+
+
+
+
+       Comentarios:
+
+
+
+
+                                                         Componente III: Procesos prácticos           35
+     2. Prestación de servicios a los usuarios
+
+
+                  Nos referimos a la capacidad de la institución para mantener una oferta ac-
+                  tualizada de servicios que responda a las necesidades, desafíos y oportuni-
+                  dades de los usuarios.
+
+
+
+
+         2.1. Oferta de servicios
+
+                              a) La institución no cuenta con una oferta actualizada y permanente de servicios
+           ___                   para los usuarios.
+                              b) La institución cuenta con una oferta permanente de servicios para los usuarios,
+           ___                   pero estas no son revisadas periódicamente para analizar si responden a las ne-
+                                 cesidades, desafíos y oportunidades.
+                              c) La institución cuenta con una oferta de servicios para los usuarios, que son revi-
+           ___                   sadas y actualizadas periódicamente, pero no de forma permanente.
+                              d) La institución cuenta con una oferta permanente de servicios para los usuarios,
+           ___                   las que están en constante revisión, acorde con los cambios y desafíos que se
+                                 presentan en el sector agropecuario.
+
+
+
+
+             Comentarios:
+
+
+
+
+36    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+2.2. Estrategias utilizadas para la prestación de servicios
+     Marque con una X en el siguiente cuadro las estrategias utilizadas por los profesionales de la
+     institución para la prestación de servicios, según uso.
+
+
+                                                                             Declarada y/o implementada
+                               Estrategias
+                                                                                 SI               NO
+      Asistencia técnica individual (visita a productores,
+      comunicación directa).
+      Abordaje integral de la Agricultura y aspectos productivos.
+      Abordaje integrador que visibiliza el accionar de la
+      Agricultura Familiar (el joven, la mujer y el productor rural).
+      Enfoque de trabajo inherente al desarrollo de los territorios.
+      Desarrollo de capacidades en organización, desarrollo
+      comunitario, liderazgo, otros.
+      “Campesino a campesino”
+      Desarrollo de capacidades en cuidado y preservación de los
+      recursos naturales.
+      Otros (citar)
+
+
+
+
+        Comentarios:
+
+
+
+
+                                                                        Componente III: Procesos prácticos   37
+     2.3. Metodologías e instrumentos utilizados para la prestación
+          de servicios.
+            Marque con una X en el siguiente cuadro las metodologías y/o instrumentos utilizados por los
+            profesionales de la institución para la prestación de servicios, según intensidad de uso.
+
+
+                                                                                   Grados de uso
+                    Metodologías/instrumentos
+                                                              Mucho        Regular       Poco       No usa   No sabe
+              Visitas prediales
+              Desarrollo de capacidades en
+              organización, desarrollo comunitario,
+              liderazgo, otros.
+              Investigación-acción participativa
+              Capacitación a distancia (e-learning,
+              semi-presencial)
+              Grupales (talleres, grupos focales,
+              panel).
+              Masivos (radio, tv, folletos, revistas,
+              internet).
+              Giras y días de campo.
+              Parcela demostrativa
+              Parcela de validación.
+              Talentos rurales
+              Cropcheck
+              Benchmark
+              Otros (citar)
+
+
+
+
+                Comentarios:
+
+
+
+
+38    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3. Efectividad de los servicios
+
+
+                 Nos referimos a los niveles alcanzados por la institución en la cobertura de la
+                 demanda y en el cumplimiento de sus planes y programas.
+
+
+
+
+        3.1. Alcance de los servicios
+
+                             a) No se tiene una estimación del nivel de cobertura que logra la institución en
+          ___                   relación a la demanda potencial15 por servicios.
+                             b) Se estima que la institución, llega a una cobertura menor al 25% de la demanda
+          ___                   potencial por servicios.
+                             c) Se estima que la institución, llega a una cobertura entre el 25 y el 50% de la
+          ___                   demanda potencial por servicios.
+                             d) Se estima que la institución, llega a una cobertura entre el 50 y el 75% de la
+          ___                   demanda potencial por servicios.
+
+          ___                e) Se estima que la institución cubre totalmente la demanda por servicios.
+
+
+
+
+            Comentarios:
+
+
+
+
+15
+     Se refiere al número total de productores, de la agricultura familiar, señalado por los Censos o encuestas agropecuarias
+     nacionales.
+
+                                                                             Componente III: Procesos prácticos                 39
+     3.2 Cumplimiento del nivel de Resultados alcanzados
+         asociados a los objetivos estratégicos.
+
+                                   a) Se estima que los niveles medio de cumplimiento de resultados por parte
+                ___                   del servicio se encuentra por debajo del 10%.
+                                   b) Se estima que los niveles medio de cumplimiento de resultados por parte
+                ___                   del servicio se encuentra entre el 10 y menos del 25%.
+                                   c) Se estima que los niveles medio de cumplimiento de los resultados por
+                ___                   parte de los servicios se encuentran entre el 30 y menos del 50%
+                                   d) Se estima que los niveles medio de cumplimiento de los resultados de los
+                ___                   servicios se encuentran entre el 60 y menos del 75%.
+                                   e) Se estima que los niveles medio de cumplimiento de los resultados por
+                ___                   parte de los servicios superan el 85%
+
+
+
+
+                   Comentarios:
+
+
+
+
+40    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+4. Seguimiento y evaluación
+
+
+       Nos referimos a la capacidad de la institución para el conocimiento de los
+       avances en el desarrollo de sus planes y programas y evidenciar los resultados
+       e impactos alcanzados con los productores.
+
+
+
+
+                  a) La institución no conoce el nivel de avance sobre el cumplimiento de objetivos
+    ___              y los resultados de los planes y programas de la institución y no cuenta con un
+                     sistema de seguimiento y evaluación.
+                  b) La institución conoce el nivel de avance sobre el cumplimiento de objetivos y los
+    ___              resultados de los planes y programas de la institución y cuenta con un proceso
+                     interno de seguimiento, pero no cuenta con un sistema de evaluación.
+                  c) La institución conoce el nivel de avance sobre el cumplimiento de objetivos
+                     y los resultados de los planes y programas de la institución y cuenta con un
+    ___              sistema de seguimiento y evaluación de los servicios, pero que en la práctica
+                     opera parcialmente.
+                  d) La institución conoce el nivel de avance sobre el cumplimiento de objetivos
+    ___              y los resultados de los planes y programas de la institución y cuenta con un
+                     sistema de seguimiento y evaluación de los servicios eficientes y eficaces.
+
+
+
+
+     Comentarios:
+
+
+
+
+                                                            Componente III: Procesos prácticos           41
+          Componente IV. Vinculación y gestión de conocimientos
+
+
+     Competencias críticas
+     1.     Acceso a información técnica actualizada
+            1.1 Acceso a fuentes de información técnica
+            1.2    Vinculación a redes de excelencia o académicas
+
+     2.     Interacción y mecanismos para compartir información con la investigación y con los productores.
+            2.1 Participación de los usuarios en el desarrollo de procesos de innovación.
+            2.2 Articulación con la investigación agropecuaria y forestal
+
+     3.     Gestión del conocimiento técnico para la innovación
+            3.1 Implementación de Estrategias para la gestión del conocimiento técnico.
+
+     4.     Aprovechamiento de tecnologías de información y comunicación (TIC)
+
+
+
+
+42        Desempeño, Visión y Estrategia (DVE)
+          para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1. Acceso a información técnica actualizada
+
+
+         Nos referimos a la capacidad de la institución para recabar y facilitar el acceso
+         a información técnica relevante y actualizada, para el mejor logro de sus fines.
+
+
+
+
+  1.1. Acceso a fuentes de información técnica
+
+                  a) La institución no provee facilidades ni promueve el acceso a información técnica
+   ___               actualizada. Este depende del esfuerzo individual de cada profesional.
+                  b) La institución cuenta con una instancia de acceso centralizado - centro de docu-
+   ___               mentación, biblioteca, con escasa información técnica actualizada, pocas publi-
+                     caciones y suscripciones a revistas especializadas.
+                  c) La institución facilita el acceso a la información técnica actualizada mediante
+   ___               la recepción de revistas y otros materiales técnicos de centros de investigación
+                     agropecuarios, on-line, o en la biblioteca o centro de documentación.
+                  d) La institución provee, a la totalidad del staff de extensión, de información técnica
+                     actualizada y relevante para el desarrollo de sus funciones, dispone de una bi-
+   ___               blioteca on-line o centro de documentación y generar envío de actualizaciones
+                     regularmente.
+
+
+
+
+    Comentarios:
+
+
+
+
+                                     Componente IV: Vinculación y gestión de conocimientos                  43
+     1.2. Vinculación a redes de excelencia16 o académicas
+
+                                          a) La institución no está asociada o no forma parte de ninguna red de asis-
+                      ___                    tencia técnica y extensión rural, tanto nacional como internacional.
+                                          b) La institución está asociada o forma parte de al menos una red de asisten-
+                      ___                    cia técnica y extensión rural nacional o internacional, pero no participa de
+                                             esta con regularidad.
+                                          c) La institución está asociada o forma parte de al menos una red de asisten-
+                      ___                    cia técnica y extensión rural nacional o internacional y participa de esta
+                                             con regularidad.
+                                          d) La institución está asociada o forma parte de al menos una red de asis-
+                      ___                    tencia técnica y extensión rural nacional e internacional, participa de esta
+                                             con regularidad y obtiene y comparte interesantes aportes.
+
+
+
+
+                        Comentarios:
+
+
+
+
+     16
+          Entendida como un conjunto de instituciones dedicadas a la asistencia técnica y extensión rural nacional o internacional,
+          para debatir sobre la situación actual de la ATER y compartir experiencias de la evolución de la ATER en la búsqueda de
+          su perfeccionamiento (p. ej.: RELASER).
+
+44        Desempeño, Visión y Estrategia (DVE)
+          para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+2. Interacción y mecanismos para compartir información con
+   la investigación y con los productores
+
+                 Nos referimos a la capacidad de la institución de incorporar a los diferentes
+                 actores, considerando también los usuarios (incluida la agricultura familiar) y
+                 a las instituciones de investigación agropecuaria, tanto en el establecimiento
+                 de planes prioritarios de asistencia técnica y extensión rural, así como en el
+                 reconocimiento de las innovaciones existentes y los nuevos requerimientos.
+
+
+
+
+         2.1. Participación de los usuarios en el desarrollo de
+              procesos de innovación.
+
+                             a) Al definir los servicios que ofrece la institución no se toma en cuenta la partici-
+          ___                   pación de los usuarios en el análisis de oportunidades y cambio de prioridades
+                                y necesidades.
+                             b) Los responsables de los servicios ofrecidos por la institución, mantienen un dia-
+          ___                   logo informal con responsables de las organizaciones17 de usuarios en relación
+                                con los cambios en las necesidades, prioridades y oportunidades identificadas.
+                             c) Los responsables de los servicios ofrecidos por la institución, realizan reuniones
+                                formales y/u organizan foros con los miembros de las organizaciones de usua-
+          ___                   rios en relación con los cambios en las necesidades, prioridades y oportunida-
+                                des identificadas.
+                             d) Los servicios ofrecidos por la institución son definidos en forma conjunta con
+          ___                   los usuarios. Los servicios están acotados en función de los cambios definidos
+                                en las necesidades, prioridades y oportunidades identificadas por los usuarios.
+
+
+
+
+             Comentarios:
+
+
+
+
+17
+     Se consideran organizaciones de usuarios todas aquellas instancias representativas de la opinión de los usuarios, sean
+     estas formales o informales.
+
+                                                 Componente IV: Vinculación y gestión de conocimientos                        45
+     2.2. Articulación con la investigación agropecuaria y forestal 18
+
+                                     a) La institución no cuenta con mecanismos que faciliten el dialogo y el inter-
+                  ___                   cambio de informaciones y conocimientos con las instituciones de investiga-
+                                        ción pública o privada presentes en el país.
+                                     b) La institución cuenta con mecanismos informales de comunicación e inter-
+                  ___                   cambio de informaciones y conocimientos con las instituciones de investiga-
+                                        ción pública o privada presentes en el país.
+                                     c) La institución cuenta y utiliza mecanismos oficiales que faciliten el dialogo
+                                        y el intercambio de informaciones y conocimientos con las instituciones de
+                  ___                   investigación pública o privada presentes en el país y fomenta la interacción
+                                        periódica con estas.
+                                     d) La institución cuenta y utiliza mecanismos oficiales que faciliten el dialogo
+                                        y el intercambio de informaciones y conocimientos con las instituciones de
+                  ___                   investigación pública o privada presentes en el país. Además, organiza foros
+                                        y reuniones para actualizar el conocimiento sobre nuevas tecnologías e in-
+                                        novaciones de interés para la agricultura familiar.
+                                     e) Igual que el nivel anterior con el agregado que la institución colabora en la
+                  ___                   canalización de demandas de innovación de los usuarios hacia las institucio-
+                                        nes de investigación pública o privada presentes en el país.
+
+
+
+
+                     Comentarios:
+
+
+
+
+     18
+          Investigación agropecuaria y forestal realizada tanto por los Instituciones Nacionales de Investigación Agropecuaria,
+          como por la Academia.
+
+46        Desempeño, Visión y Estrategia (DVE)
+          para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3. Gestión del conocimiento técnico para la innovación
+
+
+          Nos referimos a la existencia, en la institución, de una estrategia, metodo-
+          logías e instrumentos para compartir, promover el aprendizaje y facilitar la
+          apropiación por parte de los productores del conocimiento, para la adopción
+          de innovaciones.
+
+
+
+
+   3.1 Implementación de Estrategias para la gestión del
+       conocimiento técnico.
+
+                   a) La institución no cuenta con una estrategia para la gestión del conocimiento
+    ___               técnico ni ha establecido mecanismos para compartir conocimientos y promo-
+                      ver el aprendizaje.
+                   b) La institución no cuenta con una estrategia para la gestión del conocimiento
+                      técnico, pero sí ha establecido algunos mecanismos para compartir conoci-
+    ___               mientos y facilitar la apropiación por parte de los usuarios de los conocimientos
+                      y de los instrumentos para la adopción de las innovaciones, los cuales se imple-
+                      mentan parcialmente.
+                   c) La institución cuenta con una estrategia formal para la gestión del conocimiento
+                      técnico y facilitar la apropiación por parte de los usuarios de los conocimientos
+    ___               y de los instrumentos para la adopción de las innovaciones. Los mecanismos
+                      incluidos en dicha estrategia se implementan parcialmente por falta de capaci-
+                      dades, recursos o incentivos para su utilización.
+                   d) La institución cuenta con una estrategia formal para la gestión del conocimiento
+                      técnico. Los mecanismos incluidos en dicha estrategia se implementan satis-
+    ___               factoriamente. Se ha promovido su implementación a través de recursos espe-
+                      cíficos y/o una unidad dedicada a velar por el desarrollo de capacidades y el
+                      establecimiento de incentivos.
+
+
+
+
+     Comentarios:
+
+
+
+
+                                     Componente IV: Vinculación y gestión de conocimientos                47
+     4. Aprovechamiento de tecnologías de información y
+        comunicación (TIC)
+
+                  Nos referimos a las capacidades de la institución de aprovechar y promover
+                  el uso de las TIC en sus diferentes procesos de recopilación de información,
+                  recopilación de experiencias, actualización técnica y prestación de servicios.
+
+
+
+
+         Marque con una X en el siguiente cuadro la alternativa que mejor refleje la situación de la institu-
+         ción en las siguientes opciones para el aprovechamiento de las TIC.
+
+
+                            Opciones/ características                          Sí     Parcialmente        No   No sabe
+          Todo el staff de extensión cuenta con el equipo infor-
+          mático adecuado.
+          Todo el staff de extensión cuenta con buena conexión
+          a internet en todas las sedes del país.
+
+          Todo el staff de extensión cuenta con las capacidades
+          requeridas para la utilización de las TIC.
+          Se utilizan las TIC para rescatar, compartir y aprovechar
+          el conocimiento y experiencias entre los técnicos.
+          Se utilizan las TIC para poner a disposición del público
+          las novedades, tecnologías y servicios disponibles.
+          Se usan TIC para apoyar la toma de decisiones produc-
+          tivas (SIG, buenas prácticas, meteorología, mercados,
+          precios, etc.).
+          Se usan las TIC para brindar atención a trámites de los
+          usuarios.
+          Se usan las TIC para dar apoyo técnico mediante servi-
+          cios de consultas, preguntas y respuestas, chats para
+          difundir informaciones institucionales.
+          Se utilizan las Redes Sociales (Facebook, Whats-
+          App, Blogs, Youtube, otros) para difundir, informar,
+          intercambiar, coordinar actividades, capacitaciones,
+          encuentros, reuniones, otros.
+          Otra opción o servicio que quiera mencionar.
+
+
+
+
+             Comentarios:
+
+
+
+
+48    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+                 Componente V. Percepción de los usuarios
+
+
+Competencias críticas19
+1.     Conformación y estabilidad de los equipos técnicos
+       1.1. Conformación de los equipos técnicos
+       1.2. Estabilidad de los equipos técnicos
+
+2.     Participación de los productores en la definición de necesidades, prioridades y planes de acción
+
+3.     Desarrollo de los servicios de asistencia técnica y extensión rural
+       3.1. Reconocimiento y valoración de asistencia técnica y extensión rural efectivamente recibidos
+            por el productor
+       3.2. Reconocimiento de actitudes y aptitudes de los técnicos en la prestación de los servicios y el
+            suministro de materiales e informaciones
+
+
+
+
+19
+     El desarrollo de este componente fue basado en FAO (2014).
+
+                                                                                                             49
+     1. Conformación y estabilidad de los equipos técnicos que los
+        asisten
+
+                  Nos referimos a la diversidad de especialistas que conforman los equipos téc-
+                  nicos de la institución que brindan asistencia en su comunidad y a la estabili-
+                  dad de los mismos en la prestación de servicios.
+
+
+
+
+     1.1. Conformación de los equipos técnicos
+
+                                  a) En su comunidad, los servicios de asistencia técnica y extensión rural son
+               ___                   entregados por un solo técnico, y este no es asistido por ningún especialista.
+                                  b) En su comunidad, los servicios de asistencia técnica y extensión rural son
+               ___                   entregados por un solo técnico y algunas veces asistido por especialistas,
+                                     según necesidad.
+                                  c) En su comunidad, los servicios de asistencia técnica y extensión rural son en-
+               ___                   tregados por más de un técnico y algunas veces asistidos por especialistas,
+                                     según necesidad.
+                                  d) En su comunidad, los servicios de asistencia técnica y extensión rural son en-
+               ___                   tregados por más de un técnico y normalmente asistidos por especialistas,
+                                     según necesidad.
+
+
+
+
+                 Comentarios:
+
+
+
+
+50    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+1.2. Estabilidad de los equipos técnicos
+
+                 a) En su localidad, los equipos técnicos del servicio, o algunos de sus miem-
+      ___           bros, son cambiados con frecuencia.
+
+                 b) En su localidad, solo los niveles de coordinadores de los equipos técnicos
+      ___           son cambiados con frecuencia.
+                 c) En su localidad, los equipos técnicos y coordinadores son cambiados cuan-
+      ___           do se producen cambios políticos.
+                 d) En su localidad, los equipos técnicos y coordinadores se mantienen estable
+      ___           independiente de los cambios políticos.
+
+
+
+
+       Comentarios:
+
+
+
+
+                                             Componente V: Percepción de los usuarios            51
+     2. Participación de los productores en la planificación y
+        programación de acciones de la institución en los territorios
+
+
+                  Nos referimos a la efectiva participación de los miembros de las organizacio-
+                  nes de productores o sus representantes en la definición de las demandas,
+                  prioridades y planes de acción de la institución, en los territorios.
+
+
+
+
+                               a) Las organizaciones de productores o sus representantes no participan en los
+            ___                   procesos de definición de las demandas, prioridades y planes de acción de la
+                                  institución, en los territorios.
+
+                               b) Las organizaciones de productores o sus representantes participan, de manera
+                                  informal, en los procesos de definición de las demandas, prioridades y planes
+            ___                   de acción de la institución, aunque escasamente por falta de capacidad técnica
+                                  de la institución y de recursos financieros.
+
+                               c) Las organizaciones de productores o sus representantes participan, de manera
+                                  formal, en los procesos de definición de las demandas, prioridades y planes de
+            ___                   acción de la institución, aunque escasamente por falta de capacidad técnica de
+                                  la institución y de recursos financieros.
+
+                               d) Las organizaciones de productores o sus representantes participan activamen-
+            ___                   te en los procesos de definición de las demandas, prioridades y planes de ac-
+                                  ción de la institución en los territorios.
+
+
+
+
+              Comentarios:
+
+
+
+
+52    Desempeño, Visión y Estrategia (DVE)
+      para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3. Desarrollo de los servicios de asistencia técnica y extensión rural.
+
+
+                 Nos referimos al reconocimiento de áreas de servicios efectivamente recibido
+                 por el productor, así como la valoración de diferentes aspectos aptitud y acti-
+                 tud de los técnicos para la prestación de los servicios, la provisión de materia-
+                 les de apoyo e informaciones de mercado.
+
+
+
+
+      3.1. Reconocimiento y valoración de asistencia técnica y
+           extensión rural efectivamente recibidos por el productor
+              Marque con una X en el siguiente cuadro las áreas temáticas en las que recibió servicio de
+              asistencia efectiva, señalando el grado de satisfacción con el referido servicio.
+
+
+                                                                Grado de satisfacción con el servicio
+            Áreas temáticas atendidas
+                                                   Muy satisfecho20 Satisfecho21          Insatisfecho22        No sabe
+       Apoyo para la formación y
+       fortalecimiento de organizaciones
+       de productores, liderazgo.
+       Apoyo a la producción agrícola
+       (nuevos rubros, control
+       integrado de plagas, abonos
+       orgánicos, métodos de siembra,
+       selección de semillas, manejo de
+       equipos, otros)
+       Apoyo a la producción pecuaria y
+       granjera (sanitación, producción
+       de leche, de cerdos, de aves,
+       otros rubros)
+       Forestal (enriquecimiento de
+       bosques, reforestación otros).
+       Apoyo para la agregación de valor
+       de la producción (producción de
+       almidón, de queso, otros)
+       Apoyo para la comercialización
+       de la producción.
+       (Informaciones de precios de
+       productos, feria de productores,
+       nuevos mercados, otros).
+
+
+20
+   El servicio recibido respondió a la demanda de los productores y obtuvo resultados positivos.
+21
+   El servicio recibido respondió parcialmente a la demanda de los productores y obtuvo resultados positivos.
+22
+   El servicio recibido no respondió a la demanda de los productores.
+
+                                                                 Componente V: Percepción de los usuarios                 53
+                                                                 Grado de satisfacción con el servicio
+              Áreas temáticas atendidas
+                                                    Muy satisfecho20 Satisfecho21          Insatisfecho22   No sabe
+          Apoyo en la formulación de
+         proyectos de productivos o de
+         financiamiento (crédito).
+         Apoyo al desarrollo y ejecución
+         de proyectos.
+         Apoyo en la construcción
+         de capital social, o sea, en el
+         fortalecimiento de la asociati-
+         vidad, soluciones de conjunto,
+         construcción de confianza y redes
+         de cooperación.
+         Otros. Citar
+
+
+
+
+           Comentarios:
+
+
+
+
+54   Desempeño, Visión y Estrategia (DVE)
+     para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+3.2. Reconocimiento de actitudes y aptitudes de los técnicos
+     en la prestación de los servicios y el suministro de
+     materiales e informaciones.
+
+           Marque con una X en el siguiente cuadro las actitudes y aptitudes de los técnicos
+           en la prestación de los servicios y el suministro de materiales y e informaciones.
+
+
+
+
+  Aptitudes, actitudes de los técnicos y el                        Grado de satisfacción
+ suministro de materiales e informaciones         Muy satisfecho    Satisfecho   Insatisfecho   No sabe
+Muestra comprensión y compromiso con la
+vida cotidiana de los productores.
+Muestra capacidad para el diagnóstico de la
+realidad rural, identificación de problema,
+sus posibles causas y eventuales soluciones
+Propicia la participación de los productores
+en la planificación y las iniciativas de imple-
+mentación de las acciones de ATER.
+Las capacitaciones desarrolladas son ade-
+cuadas a la realidad local.
+A más de los trabajos programados, atiende
+las necesidades de asistencia en aspectos
+del día a día.
+En relación a la recepción de informaciones
+sobre los programas y proyectos disponi-
+bles para los agricultores.
+En relación a la recepción de materiales di-
+dácticos (guías, boletines técnicos, folletos,
+videos, etc.)
+En relación a la frecuencia de la visita de los
+técnicos a los productores u organizaciones
+
+
+
+
+       Comentarios:
+
+
+
+
+                                                        Componente V: Percepción de los usuarios          55
+                                                 Bibliografía
+
+
+          BERDEGUÉ J. 2002. Las reformas de los sistemas de extensión en América Latina a partir de la
+             década de los 80. Rimisp, Santiago, Chile.
+          FAO. 2014. Estrategias, reformas institucionales e inversiones en los sistemas de extensión
+             rural para los Sistemas de Extensión y Transferencia de Tecnología en Centroamérica y
+             República Dominicana. Ciudad de Panamá, Panamá.
+          FAO. 2014. Estrategias, reformas e inversiones en los sistemas de extensión rural y asistencia
+             técnica en América del Sur. Lima, Perú- FAO/RELASER/BID.
+          IICA. 2009. La Extensión Rural en el Cono Sur: Nuevos desafíos frente a la Sociedad del
+              Conocimiento. Revist@ IICA. N° 2. Octubre de 2009. Oficina del IICA en Uruguay.
+          IICA. (s.f.). Instrumento de Desarrollo Institucional para Instituciones Nacionales de
+              Investigación Agropecuaria (INIAS). San José, Costa Rica, IICA (no publicado).
+          MCMAHON, Matthew A; David NIELSON D. 2001. La modernización de los sistemas públicos
+            de extensión agrícola en América Latina. Washington D.C., US. Banco Mundial
+          MOLINS, R.; CORDERO, AM; WALKER, K.; ARRÚA, V. 2008. Desempeño, Visión y Estrategia
+             (DVE) para servicios veterinarios nacionales. San José, Costa Rica, IICA.
+
+
+
+
+56   Desempeño, Visión y Estrategia (DVE)
+     para los servicios de Asistencia Técnica y Extensión Rural con énfasis en la agricultura familiar
+

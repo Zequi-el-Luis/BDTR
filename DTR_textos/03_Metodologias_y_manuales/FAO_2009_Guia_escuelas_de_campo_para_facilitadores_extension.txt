@@ -1,0 +1,1478 @@
+                                             Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+   GUÍA METODOLÓGICA DE ESCUELAS DE CAMPO
+      PARA FACILITADORES Y FACILITADORAS
+   EN EL PROCESO DE EXTENSIÓN AGROPECUARIA
+
+
+
+
+Guía No. 1
+
+Serie: Asistencia Técnica.
+Guías para Extensionistas Agropecuarios
+
+FAO-PESA                                                                                 Organización de las Naciones Unidas
+                                                                                          para la Alimentación y la Agricultura
+
+                           Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                          1
+                                                    Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                                            Créditos
+                    AUTORIDADES:
+
+                    Instituto Nicaragüense de Tecnología Agropecuaria (INTA)
+                    María Isabel Martínez 			                  Directora General INTA
+
+                    Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)
+                    Dr. Gero Vaagt				                          Representante FAO Nicaragua
+
+                    Coordinación Técnica:
+                    Luis Mejía Selva				                                     Director (PESA-FAO)
+
+                    Información y Redacción:
+                    Lorenzo Moreno Arévalo			                                INTA, Las Segovias.
+                    Ariel Jaime Suárez				                                   INTA, Centro Sur.
+                    Diógenes Altamirano González		                           INTA, Centro Norte.
+                    Jose Santos Tercero Bucardo			                           PESA/FAO
+                    Dudley Simón López Sauceda		                             PESA/FAO
+
+                    Revisión Técnica:
+                    Martina Meyrat				                                       Consultora FAO
+                    Efrén Alcides Reyes				                                  Comunicación FAO
+                    Luis Felipe Romero Vílchez			                            PESA/FAO
+                    Roberto Aguirre				                                      PESA/FAO
+                    Juana Bertha Benavides Saballos		                        INTA, Central
+                    Wendy Arely Nicaragua Balmaceda		                        INTA, Central
+
+                    Fotografía:
+                    Efrén Alcides Reyes				                                  Comunicación FAO
+                    Mauricio Cruz Tenorio			                                 Comunicación FAO
+                    Archivo PESA/FAO
+
+                    Maquetación al cuidado de:
+                    Efrén Alcides Reyes				                                  Unidad de Comunicación FAO
+
+                    Diseño y Diagramación
+                    Julio Gámez Carrión			                                   Unidad de Comunicación FAO
+
+                    Impresión:
+                    SERFOSA
+
+                    Año: 2011
+
+
+
+
+                     Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)
+                                        Viale delle terme di Caracalla, 00100 Roma Italia.
+                                                   Todos los derechos reservados.
+
+    Se autoriza la reproducción y difusión del material contenido en este producto para fines educativos u otros fines no
+    comerciales sin previa autorización escrita de los titulares de los Derechos de Autor, siempre que especifique claramente
+    la fuente, se prohíbe la reproducción del material contenido en este producto informativo para venta u otros fines
+    comerciales sin previa autorización escrita de los titulares de los Derechos de Autor. Las peticiones para obtener tal
+    autorización deberán dirigirse a FAO Representación, ubicada en el Km 8 ½. carretera a Masaya, costado Oeste de las oficinas
+    del MAGFOR, Managua, Nicaragua, C. A, correo electrónico FAO-NI@fao.org o pagina Web www.pesacentroamerica.org
+    También puede dirigirse al INTA Central, contiguo a la Estación V de la Policía Nacional, Managua Nicaragua CA, página
+    Web.www.inta.gob.ni
+
+
+
+
+2                                Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                          Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                                   Contenido
+
+
+
+
+        Presentación ______________________________________________________ 5
+
+I.      Introducción_______________________________________________________ 7
+
+II.     Marco Conceptual_ _________________________________________________ 8
+
+III. Criterios para el desarrollo de una Escuela de Campo (ECA):_ _____________ 9
+
+IV. Principios de la ECA_ _______________________________________________ 9
+
+V.      Esquema Metodológico_____________________________________________ 10
+
+VI. Desarrollo Metodológico._ __________________________________________ 11
+
+Fase 1. Aspectos conceptuales__________________________________________ 12
+
+Fase 2: Técnicas metodológicas para entender los principios de ECA_ ________ 13
+
+Fase 3: Organización de la ECA y su currícula_ ____________________________ 14
+
+      • Sesión 1: Diagnóstico Rápido Participativo en una ECA (DRP-ECA)___________ 14
+
+      • Sesión 2: Elaboración del Reglamento__________________________________ 18
+
+      • Sesión 3: Evaluación inicial de conocimientos (Prueba de la Caja)_ ___________ 19
+
+      • Sesión 4: Elaboración de la Currícula de Capacitación _____________________ 21
+
+      • Sesión 5: Oficialización de las y los participantes (Inscripción)________________ 27
+
+Fase 4: Desarrollo de la Escuela de Campo________________________________ 28
+
+      • Análisis Agro Ecológico______________________________________________ 28
+
+      • Instrumentos de Apoyo en el Aprendizaje de la ECA_ ______________________ 29
+
+         a. Parcela de Aprendizaje___________________________________________ 29
+
+         b. Parcela Tradicional______________________________________________ 29
+
+         c. Parcela Experimental_ ___________________________________________ 30
+
+Fase 5: Aplicación de actividades de aprendizaje___________________________ 30
+
+Fase 6: Graduación y difusión._ _________________________________________ 30
+
+VII. Anexos_ _________________________________________________________ 31
+
+
+
+                        Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua   3
+                       Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+4   Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                                     Presentación
+
+
+
+
+E    l Ministerio Agropecuario y Forestal a través
+     del Instituto Nicaragüense de Tecnología
+Agropecuaria, en corresponsabilidad con el Programa
+                                                                        Guías Técnicas y Guías Metodológicas de la serie.
+
+
+Especial de Seguridad Alimentaria de la FAO                                 1. Guía metodológica de Escuelas de Campo para
+(PESA, Nicaragua) trabajan desde el año 1999 en el                             facilitadores y facilitadoras en el proceso de extensión
+                                                                               agropecuaria.
+mejoramiento de la Seguridad Alimentaria Nutricional
+(SAN) de las familias más pobres del país, a través                         2. Guía metodológica para implementar el Modelo
+                                                                               Productivo Adaptativo para la Seguridad Alimentaria y
+del aumento de la producción agrícola en las fincas                            Nutricional.
+rurales de las y los productores.
+                                                                            3. Guía metodológica de alternativas técnicas de Agua.
+En estos 10 años ha habido un aprendizaje conjunto                                                EN PROCESO
+de la organización y de los gobiernos, al extender el                       4. Guía metodológica para implementar la Promotoría Rural
+trabajo de campo, ampliando la visión de la seguridad                          Agropecuaria.
+
+alimentaria que ha facilitado la diversificación de los                     5. Guía metodológica para la organización de Bancos
+cultivos, mejora de la dieta alimenticia, generación de                        Comunitarios de Semilla.
+ingresos, desarrollo de buenas prácticas y mejora de                        6. Guía metodológica para el establecimiento y manejo de
+la nutrición familiar.                                                         Sistemas Agroforestales en Nicaragua.
+
+                                                                            7. Guía metodológica para Desarrollar Cadenas de Servicio.
+El INTA para cumplir con su misión de generación
+y transferencia de tecnología limpia que se adapten
+al cambio climático, crea una serie de guías                            INTA y PESA pone a la disposición estos documentos
+técnicas y metodológicas de apoyo a la extensión                        que contienen una estructura que describen
+y transferencias. Las cuales tienen la finalidad de                     los procesos metodológicos y técnicos para la
+transmitir mensajes ordenados, fiables con evidencia                    implementación de los modelos de aprendizaje
+científica a facilitadores(ras) de los procesos de                      significativos que permitirán transmitir conocimientos
+extensión tecnológica y a otros actores interesados                     de las diferentes temáticas contenidas en ellos.
+en extender las buenas prácticas de los sistemas de
+producción, que contribuyan a mitigar los efectos del
+cambio climático en el territorio nacional.
+
+Producto de estas alianzas estratégicas entre
+PESA Nicaragua INTA a través de sus Oficinas,
+Programas Nacionales y Zonales (ODI, MIC, Semilla
+y Biotecnología) han elaborado el contenido técnico
+metodológico de una serie de guías.
+
+
+
+
+                              Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                               5
+                       Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+6   Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                               Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                                  I. Introducción
+
+
+
+
+L    a presente guía metodológica denominada
+     “Guía de Escuelas de Campo para Facilitadores
+y Facilitadoras en el Proceso de Extensión Agrícola”,
+                                                                       En Centroamérica fue PROMIPAC (Programa de
+                                                                       Manejo Integrado de Plagas en América Central)
+                                                                       quien desde el año 2000 introdujo esta metodología
+surge de la necesidad de contar con un instrumento                     en Nicaragua y El Salvador e inició un proceso para
+para que los y las facilitadoras hagan uso de un                       apoyar la diseminación de ECAs poniéndolas a
+conjunto de recomendaciones y procedimientos                           disposición de otras instituciones.
+prácticos durante la implementación de Escuelas de
+Campo como parte del proceso de extensión que                          El PESA / FAO Centroamérica comenzó a aplicar
+realiza el INTA y otras organizaciones afines.                         la metodología en Nicaragua, a partir del año 2003,
+                                                                       en sus zonas de intervención con la intención de
+La guía incluye una descripción de los pasos                           conocerla y valorar la posibilidad de implementarla
+metodológicos para la implementación de la Escuela                     como parte de su modelo de extensión.
+de Campo, así como recomendaciones técnicas y
+ejercicios de aprendizaje durante el proceso.                          Por sus resultados positivos, actualmente en
+                                                                       Nicaragua ONGs e instituciones como CARITAS,
+                                                                       ADDAC, UNAG, ANADE, INSFOP-UNICAM, INTA y
+El nacimiento formal de las Escuelas de Campo de                       PESA/FAO las llevan a cabo.
+Agricultores (ECAs); Farmer Field Schools (FFS) en
+inglés, se inició en 1989, impulsadas por la FAO en
+la Isla de Java (Indonesia)
+
+
+
+
+          Las Escuelas de Campo contribuyen                                            Técnicos INTA - MAGFOR, PROMIPAC
+          a la formación de promotores y                                               y Promotores del Municipio de Pueblo
+          promotoras.                                                                  Nuevo Estelí, durante una sesión práctica
+                                                                                       de Escuela de Campo.
+
+
+
+
+                             Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                         7
+                                                    Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                                II. Marco Conceptual
+
+                                                                          Se utiliza un cultivo como herramienta de “enseñanza
+                                                                          aprendizaje”. La escala de tiempo y espacio
+                                                                          entre sesiones, permite que el participante pueda
+                                                                          comprobar el efecto de las prácticas realizadas y
+                                                                          sacar conclusiones por observación. El participante
+                                                                          siente vivir la experiencia, compartirla, procesarla,
+                                                                          generalizarla y luego esta listo a tomar decisiones y
+                                                                          acciones, completando el “ciclo del aprendizaje”. Este
+                                                                          proceso permite fortalecer conocimientos básicos,
+                                                                          desarrollar habilidades y destrezas, mejorando la
+                                                                          capacidad de solucionar problemas.
+
+                                                                          Las ECAs como propuesta metodológica alternativa,
+                                                                          se constituyen en componentes claves de programas
+    La ECA es un método utilizado en procesos de
+                                                                          de desarrollo que buscan la reducción de la pobreza en
+    extensión y transferencia de tecnologías, que se
+                                                                          todas sus formas y que necesariamente, si pretenden
+    basa en el intercambio de conocimientos de forma
+                                                                          honestamente alcanzar sus objetivos, deben poner
+    horizontal y participativa, fundamentada en la
+                                                                          en práctica estrategias metodológicas que incorporen
+    educación de adultos.
+                                                                          componentes que logren mejores y más equitativos
+                                                                          niveles de interacción de los participantes locales
+    La implementación de una ECA, busca desarrollar
+                                                                          y externos, de tal manera que puedan permitir la
+    en las y los participantes la confianza a través del
+                                                                          apropiación de los procesos y la continuidad de los
+    aprendizaje por descubrimiento, fomentando su
+                                                                          mismos.
+    apropiación como agricultores y agricultoras que
+    investigan, que encuentran las respuestas por sí
+                                                                          En éste sentido, las ECAs pueden contribuir a:
+    mismos en sus propios sistemas productivos. Para
+    lograrlo, es fundamental en el desarrollo del proceso,
+                                                                          • Lograr la apropiación local de proyectos de
+    el uso de herramientas e instrumentos sencillos y
+                                                                            innovación tecnología aplicada.
+    prácticos, que sean aplicables a las condiciones de
+                                                                          • Apoyar los planes de trabajo de las instituciones
+    su parcela-comunidad.
+                                                                            trabajando en extensión.
+                                                                          • Articular la capacitación y la producción con el
+    Observando este panorama, las Escuelas de Campo
+                                                                            mercado.
+    se convierte en una herramienta metodológica para
+                                                                          • Aprovechar de mejor manera las alianzas
+    capacitación de adultos, que tiene por principio el
+                                                                            estratégicas, trabajando mancomunadamente, con
+    aprender haciendo y por descubrimiento; el método
+                                                                            más instituciones y organizaciones de agricultores.
+    integra agricultor y facilitador, aplicando el enlace
+                                                                            Los municipios podrían ser aliados importantes
+    de doble vía, adopción del conocimiento teórico y
+                                                                            para la sostenibilidad de la metodología.
+    percepción del conocimiento práctico a través del
+                                                                          • Una oportunidad válida de incluir el conocimiento
+    manejo de herramientas metodológicas sencillas.
+                                                                            local en el proceso de desarrollo.
+                                                                          • Combinar el conocimiento y la experiencia del
+    Las actividades de una Escuela de Campo contienen
+                                                                            agricultor con la información técnica existente;
+    elementos de organización, observación, análisis,
+                                                                            y la posterior generación y desarrollo de nuevos
+    reflexión y acción que se orientan a la aplicación del
+                                                                            conocimientos a partir de esa confluencia de
+    conocimiento para generar habilidades y destrezas,
+                                                                            saberes.
+    el propósito es mejorar capacidades, para tomar
+    decisiones y solucionar problemas. La metodología
+    ECA, tiene como principal característica la activa
+    participación del productor, quien define su programa
+    educativo según una línea de base elaborada de
+    acuerdo a la necesidad de los participantes.
+
+8                                Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                           Guía ECA de Facilitadores y Facilitadoras
+
+
+
+      III. Criterios para el desarrollo de una Escuela de Campo (ECA)
+
+
+•   La temática a tratar debe responder a
+    las condiciones económicas, sociales,
+    ambientales y culturales de la comunidad.
+
+•   La temática debe estar acorde a observaciones
+    o reportes de problemas relevantes en la
+    producción agropecuaria.
+
+•   El lugar para la implementación de la ECA,
+    preferiblemente, debe ser accesible.
+
+•   Las y los miembros deben de pertenecer a
+    una misma comunidad o bien de comunidades
+    cercanas.
+
+•   El tamaño del grupo preferiblemente debe ser
+    mayor de 15 a 25 participantes máximo.
+
+•   La temática debe ser de interés del grupo.
+
+•   Debe buscarse una participación equitativa
+    de hombres, mujeres, jóvenes e indígenas.
+
+
+
+                                     IV. Principios de la ECA
+
+
+
+                                                                   1. El campo de trabajo es la primera fuente de
+                                                                      aprendizaje.
+
+                                                                   2. La experiencia es la base para aprender.
+
+                                                                   3. La toma de decisiones consensuada guía el
+                                                                      proceso de aprendizaje.
+
+                                                                   4. La capacitación abarca todo lo que dura el
+                                                                      ciclo o rubro de producción (agropecuario y no
+                                                                      agropecuario)
+
+                                                                   5. Los temas de capacitación están en función de la
+                                                                      realidad local.
+
+
+
+
+                         Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                   9
+                                                Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                      V. Esquema metodológico
+
+
+
+
+     Identificación del grupo meta o                                                    Conceptos y principio ECA a
+     participantes con contrapartes y                         Fase 1                    contrapartes y líderes municipales y
+     líderes municipales y comunales.                                                   comunales.
+
+     Conceptos, principios de ECA y principios
+     de educación de adultos a comunidad                      Fase 2
+     seleccionada.
+
+     Diagnóstico participativo (identificación                                              Elaboración de Reglamento
+     de problemática).                            Fase 3                                    Evaluación de conocimientos
+     Elaboración de currícula de                                                            (Inicial de la ECA, prueba de la
+     capacitación.                           Determinación del                              caja)
+                                                 contenido
+
+
+     Definición y selección de los                                                                           Planificación de
+     Experimentos en el campo de                              Fase 4                                         la iniciativa y
+     trabajo.                                                                                                experimentación en el
+     Conformación de Grupos.               Planificación y Organización                                      campo de trabajo.
+
+
+                                                                                            Establecimientos de las iniciativas
+                                                              Fase 5                        de Aprendizaje y experimentación
+     Desarrollo del currículo de                                                            en el campo de trabajos, Dinámica
+     capacitación.                                                                          de fortalecimiento y Desarrollo
+                                                      Implementación
+                                                       de la Iniciativa                     grupal. Ferias Tecnológicas y la
+                                                                                            prueba de caja (intermedia y final).
+
+
+     Eventos de graduación y                                                                        Identificación de
+     entrega de certificados.                                 Fase 6                                participantes con
+     Seguimiento e                                                                                  habilidades desarrolladas
+     implementación de                       Graduación y seguimiento                               para la implementación y
+     conocimientos adquiridos.                       Causura                                        seguimiento a replicas ECA.
+
+
+
+
+10                           Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                  Guía ECA de Facilitadores y Facilitadoras
+
+
+
+       VI. Desarrollo metodológico
+
+
+
+
+Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua   11
+                                                     Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                                       Fase 1. Aspectos conceptuales
+
+
+     Al inicio de las fases de la Escuela de Campo se hará                 -     ¿Qué es una escuela?
+     una reunión para conceptualizar la metodología                        -     ¿Qué es extensión?
+     y su implementación, entre las y los miembros                         -     ¿Para qué sirve?
+     participantes del proceso de formación.                               -     ¿Quiénes participan?
+                                                                           -     ¿Dónde se reúnen?
+     Para desarrollar esta fase: se utilizará la técnica                   -     ¿Por qué de esta reunión?
+     “Lluvia de Ideas” a fin de explorar el concepto de ECA                -     ¿Han escuchado de las Escuelas de Campo?
+     y nivel de conocimientos que las y los participantes                  -     ¿Han participado en alguna Escuela de Campo?
+     tienen sobre este tema, con preguntas orientadoras
+     tales como:                                                           Al final se construye el concepto con los aportes de
+                                                                           cada uno de las y los participantes.
+
+
+
+                  El facilitador o facilitadora debe promover la participación de todas y todos.
+
+
+
+
+                                                                                     Concepto que debe manejar la o el
+                                                                                         facilitador o facilitadora.
+
+                                                                                        “La ECA es un método utilizado
+                                                                                          en procesos de extensión y
+                                                                                        transferencia de tecnologías, la
+                                                                                       cual se basa en el intercambio de
+                                                                                      conocimientos de forma horizontal
+                                                                                      y participativa, fundamentada en la
+                                                                                             educación de adultos”.
+
+
+
+
+                                                                                ienda:
+                                                          Se recom
+                                                                                                 as.
+                                                                          o  p o  r d os person
+                                                                     cid
+                                          p r o c e s o sea condu           y / o tarjeta
+                                                                                             s.
+                                      e l                             r e s                          2
+                               •Q u e
+                                            p e lo n e s ,  marca d o
+                                                                             e s ió n d e be ser de
+                               • Usar pa           m  á x  im a de esta
+                                                                           s
+                                           c ió n
+                               • La dura
+                                 horas.
+
+
+
+
+12                                Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                Guía ECA de Facilitadores y Facilitadoras
+
+
+
+        Fase 2: Técnicas metodológicas para entender los principios de ECA
+
+En el desarrollo de la metodología, para comprender
+los principios de la ECA es necesario leer e interpretar
+cada uno de ellos, a través de las siguientes técnicas:
+
+• Se conformarán grupos de trabajo de acuerdo a                                                  Recomendaciones:
+  los principios ECA´s.
+                                                                                    • El facilitador o facilitadora debe
+• Se hará uso de la técnica del “Rompecabezas” con                                    orientar que en cada grupo se
+  el objetivo de que, las y los participantes discutan                                debe elegir un coordinador o
+  e interpreten el principio y su significado a través                                coordinadora y un secretario o
+  de un ejemplo práctico. Cada grupo analizará un                                     secretaria relator quien será la
+  principio.                                                                          persona encargada de exponer.
+                                                                                    • Esta fase tendrá una duración de
+• Posteriormente, en plenaria, cada grupo expondrá                                    6 horas.
+  sus resultados.
+
+•     Al finalizar, la o el facilitador deberá hacer un
+    resumen de los principios - ECA.
+
+                        Fase 3: Organización de la ECA y su currícula
+Para desarrollar esta fase se sugiere a su vez, desarrollar 5 sesiones de trabajo en el siguiente orden:
+
+
+
+
+                              Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                13
+                                                     Guía ECA de Facilitadores y Facilitadoras
+
+
+     Sesión 1: Diagnóstico Rápido Participativo en una ECA (DRP-ECA)
+
+     Esta sesión garantiza a las y los facilitadores que,                  1. Selección del rubro.
+     a través del diagnóstico se realice una adecuada
+     selección de la problemática de la comunidad. La                      Es el primer paso de la sesión del DRP – ECA.
+     experiencia indica que el promedio de tiempo requerido
+     para desarrollar la sesión es de aproximadamente 6                    Para la selección del rubro, primero se conformarán
+     horas.                                                                grupos según sexo y generación; cada grupo
+                                                                           mediante “lluvias de ideas” enlistará sus rubros de
+                          Objetivo:                                        interés; luego en plenaria se elaborará un cuadro
+         Identificar conjuntamente la problemática                         priorizando los rubros.
+             y definir alternativas de solución.
+                                                                           En el cuadro se colocan tanto en los encabezados de
+     Procedimiento:                                                        las columnas como en los encabezados de las filas,
+                                                                           los mismos rubros listados por las y los participantes
+            1- Selección del Rubro.                                        (habrán tantas columnas y filas como rubros según
+            2- Diagnóstico Específico del Rubro.                           señalen las y los participantes).
+
+                                                                           Luego se hace una comparación de cada
+                                                                           rubro(columna y fila), es decir por ejemplo al
+                                                                           comparar Ganadería con ganadería en esta celda
+                                                                           se pone una X, ya que es el mismo rubro, cuando
+                                                                           se compara Ganadería con cultivo se coloca en la
+                                                                           celda la prioridad que mencionan los participantes en
+                                                                           este caso dijeron cultivo, y así sucesivamente hasta
+                                                                           completar el cuadro. Al final se reflejan las frecuencias
+                                                                           o las veces que se menciona el rubro, y la prioridad
+                                                                           inversa a la frecuencia- Recuerde que el rubro que ya
+                                                                           se comparó no debe compararse nuevamente.
+
+
+
+                                       Tabla comparativa para priorizar rubros.
+
+
+          Rubros/                                                 Agro
+                      Ganadería            Cultivo                       Valor Agregado Frecuencia Prioridad
+        Actividades                                            industria
+         Ganadería        X                 Cultivo            Ganadería    Ganadería        2         2
+           Cultivo        X                    X                 Cultivo     Cultivo         3         1
+       Agro industria     X                    X                    X     Agro Industria     1         3
+       Valor Agregado     X                    X                    X           X            0         0
+
+
+
+
+14                                Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+Una vez llenadas las casillas con las coincidencias
+expresadas, se contabiliza la frecuencia en que un
+determinado rubro o actividad fue referida por los y
+las participantes y, posteriormente, se identifica el
+nivel de prioridad; aquel rubro que haya obtenido la
+mayor frecuencia es la que se identifica con la mayor
+prioridad.
+
+Acorde con la tabla anterior, de las diferentes
+actividades económicas o rubros, los y las
+participantes priorizarán los cultivos; ahora, para
+conocer cuál de los cultivos es prioritario, se realiza
+nuevamente un procedimiento similar, ubicando
+tanto en las columnas como en las filas los cultivos
+referidos por los y las participantes; se procede de
+la misma manera, señalando las coincidencias, se
+contabilizan las frecuencias y con base en ello se
+determina la prioridad.
+
+
+                                   Tabla comparativa para priorizar rubros.
+
+     Rubros             Maíz               Frijol               Tomate                      Arroz             Frecuencia   Prioridad
+       Maíz               X                 Frijol                 Maíz                      Maíz                 2           2
+       Frijol             X                   X                    Frijol                    Frijol               3           1
+      Tomate              X                   X                      X                      Tomate                1           3
+       Arroz              X                   X                      X                         X                  0           0
+
+2. Diagnóstico Específico del Rubro.
+
+Este es el segundo paso del DRP - ECA.
+
+Una vez concluidos los cuadros de prioridad, se procede a realizar el diagnóstico específico del rubro. Para
+ello, se forman 3 grupos y cada uno desarrollará una actividad específica que le será indicada por la o el
+facilitador. Cada grupo deberá designar a un/a relator/a, quien se encargará de hacer la presentación de los
+resultados del grupo en una plenaria posterior.
+
+
+
+
+                              Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                            15
+                                                     Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+     Grupo A:       Realiza el Mapeo de la Comunidad.
+
+     El grupo elabora un mapa donde dibuja los recursos locales, materiales y humanos que posee la comunidad
+     y los ubica en una representación espacial; para esto utiliza papelógrafo y marcadores o, en su ausencia,
+     papel y lápiz. A continuación se puede observar un mapa (como ejemplo) donde se representan los recursos
+     locales.
+
+     Ejemplo:
+
+
+
+
+     Grupo B:       Plan de la iniciativa seleccionada (Pecuaria, Agrícola, Agro industria, entre otros)
+
+     Se elabora un cronograma de las actividades que se realizarán para el establecimiento y manejo de la
+     iniciativa propuesta, aclarando (i) qué actividades demanda el manejo del rubro a tratar, (ii) el tiempo en que
+     se realiza la misma y (iii) la participación de las y los miembros de la familia.
+
+
+
+
+16                                Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                   Guía ECA de Facilitadores y Facilitadoras
+
+
+Para realizar esta actividad se recomienda la herramienta “Calendario Estacional” el cual permite el análisis
+de género ya que puede identificar quién hace qué.
+
+Ejemplo:
+                                                     Calendario Estacional.
+
+
+
+             ACTIVIDADES                         SEP            OCT             NOV                DIC.          ENE       Problemas
+
+ Preparación terreno                          XX, XY
+
+ Siembra                                      N,Ñ,XY
+
+ Prácticas de Control fitosanitario                           N,Ñ
+
+ Aporque + fertilización
+
+ Deshierbe
+
+ Practicas de control fitosanitario
+
+ Cosecha                                                                                       N,Ñ;XX,XY
+
+Símbolos: Hombres (XY); Mujeres (XX); Niños (N), Niñas (Ñ)
+
+Grupo C: Identificar causas, efectos y alternativas de solución.
+
+Otro grupo identifica las causas, efectos y alternativas de solución referente a la problemática identificada,
+que se pueden desarrollar en la siguiente tabla.
+
+                              Tabla: Causas, efectos, y alteraciones de solución.
+
+
+             Problema                                 Causa                                     Efecto           Alternativa de solución
+
+
+
+
+                                 Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                             17
+                                                      Guía ECA de Facilitadores y Facilitadoras
+
+
+     Sesión 2: Elaboración del Reglamento.
+
+     Para la realización de esta sesión se recomienda
+     conformar grupos de trabajo, de manera que cada
+     uno participe e identifique respuestas a las siguientes                                       Objetivo:
+     preguntas, las que generarán una o varias normas                             Determinar las normas del comportamiento y
+                                                                                          funcionamiento de la ECA.
+     del Reglamento:
+
+
+
+
+                   • ¿Qué responsabilidades tendrá cada uno de las y los miembros de la ECA?
+                   • ¿Cómo se podrá evidenciar y dar seguimiento a este compromiso?
+                   • ¿Desde cuándo inicia la inscripción para participar en la ECA?
+                   • ¿Cuándo se cierra la inscripción?
+                   • ¿Se aceptarán participantes después de cerrada la inscripción?
+                   • ¿Cada cuánto serán las sesiones?
+                   • ¿Qué días, a qué hora?
+                   • ¿En qué lugar es?
+                   • ¿Qué pasará con el que no asista a una o varias sesiones?
+                   • ¿Qué sanciones o multas habrá a quienes lleguen tarde?
+                   • ¿Qué hacer si hubiera algún conflicto entre compañeras y compañeros?
+                   • ¿Cómo será la rotación de responsabilidades?
+                   • Otras que consideren necesarias
+
+
+
+
+                  La o el facilitador anota en un papelógrafo el reglamento que va surgiendo en el plenario.
+                  Esta sesión se puede desarrollar en 3 horas.
+
+
+
+
+18                                 Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                Guía ECA de Facilitadores y Facilitadoras
+
+
+Sesión 3: Evaluación inicial de conocimientos (Prueba de la Caja)
+
+
+
+                   Objetivos:                                           A manera de ejemplo si el número de participantes
+ • Medir el conocimiento de las y los participantes.                    fuera 20 se procederá de la siguiente manera:
+ • Conocer los puntos débiles para incidir en el
+   plan de capacitación.                                                - Alrededor de un terreno se colocan 20 estaciones
+                                                                             con una pregunta y muestras vivas, fotos o dibujos
+                                                                             alusivos a la pregunta. A cada participante se le
+La Prueba de la Caja es una herramienta de evaluación                        asigna un número y se le entregan 20 tickets con su
+y aprendizaje mutuo, que la cual se sugiere realizar al                      número asignado escrito en cada uno de ellos. Se
+inicio y final de las Escuelas de campo y debe de ser                        le explica que cada pregunta tiene tres respuestas,
+conducido con un mínimo de dos personas.                                     pero sólo una es la respuesta correcta, por lo que
+                                                                             en cada pregunta debe poner un solo ticket en la
+Consiste en realizar número de preguntas que estará                          respuesta que crea correcta. (Es recomendable
+en dependencia del número de participantes. Se                               hacer una demostración práctica del ejercicio)
+sugiere utilizar los siguientes materiales: cartulina
+o cartón, cinta masking tape, bolsas plásticas                          - Cada uno de los y las participantes con sus 20
+transparentes y marcadores permanentes.                                      tickets, se coloca al frente de una estación con
+                                                                             su pregunta correspondiente y se inicia la prueba.
+Procedimiento:                                                               Se otorga aproximadamente tres minutos por
+                                                                             pregunta y, concluido el tiempo asignado, se da
+   -   Garantice el siguiente material: pedazos                              la voz de avanzar a favor de la manecilla del reloj,
+       de cartón o cartulina de 40 cm . x 30cm,                              hasta que todas y todos los participantes den la
+       luego hágale tres ventanitas, detrás de cada                          vuelta completa.
+       ventanita se coloca una bolsita o cajita de
+       cartón o papel, que servirá como recipiente
+       para los tickets que como respuestas pongan
+       los y las participantes.
+
+
+
+
+                              Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                         19
+                                                     Guía ECA de Facilitadores y Facilitadoras
+
+
+     Es muy importante que las preguntas se formulen de manera sencilla y adaptada al lenguaje de las y los
+     participantes.
+
+     Ejemplo de una Caja de Prueba.
+
+
+
+
+        1. ¿Qué daño hace este animalito?
+
+
+
+
+     						
+      Come hoja				                                      Come tallo				                                           Come raíz
+
+
+
+
+        2. ¿Cómo se llama este gusano?
+
+
+
+
+          Gusano de tierra			                            Gorgojo 				                                             Cogollero
+        		
+
+
+
+
+        3. ¿Qué daño hace este animalito?
+
+
+
+
+            Come plagas			                               Come Hojas				                                           Come flores
+
+     Se debe explicar a las y los participantes, que se                    Luego de terminar el ejercicio, se evalúa la misma,
+     realizará la misma prueba al final del proceso y que                  utilizando las siguientes preguntas:
+     se darán a conocer los resultados comparando la
+     prueba inicial con la final, con el objetivo de que se                      •     ¿Qué les pareció esta actividad?
+     vea la evolución del conocimiento durante el proceso                        •     ¿Cómo la llamarían?
+     de la ECA.                                                                  •     ¿Qué aprendieron de la metodología?
+
+
+             Este resultado le permite a la o el facilitador conocer las debilidades del grupo y le indica qué
+             temas debe reforzar.
+             Esta sesión se puede desarrollar en 4 horas.
+
+
+
+20                                Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                 Guía ECA de Facilitadores y Facilitadoras
+
+
+Sesión 4: Elaboración de la Currícula de Capacitación.
+
+
+
+                                                        Objetivo:
+                                      Identificar las actividades de capacitación
+                                       a desarrollar y su cronograma tentativo.
+
+
+
+
+Antes de iniciar las sesiones de ECA, es necesario
+contar con su plan de capacitación, que debe haber
+sido definido en conjunto con las y los participantes,
+partiendo de una problemática determinada, la cual
+servirá como guía para distribuir mejor su tiempo y
+planificar adecuadamente las sesiones.
+
+Se debe recordar que el plan o currícula de
+capacitación responde a los problemas y necesidades
+locales, identificados en conjunto con las y los
+participantes a través del DRP-ECA, la prueba de la
+caja, visitas, conversaciones y solicitudes directas de
+las y los agricultores, este análisis permitirá a la o el
+facilitador contar con una pre currícula.
+
+En esta sesión se recomienda dividir el grupo según
+sexo y generación con la finalidad de consensuar
+lugares y tiempos apropiados a las necesidades de
+las mujeres, los hombres y los intereses de las y los
+jóvenes para realizar las sesiones de capacitación.
+
+La currícula visualiza la relación de temas y
+actividades de aprendizaje que se desarrollarán, en
+todo el proceso. El número de sesiones a desarrollar
+dependerá de la problemática identificada tanto si es
+alrededor de un cultivo, de ganadería, comercialización
+o bien de tipo agroindustrial. Deberá considerar las
+necesidades y recursos locales. Por ejemplo: en la
+práctica, una ECA para el cultivo de maíz se puede
+desarrollar en 15 ó 17 sesiones, abarcando desde la
+preparación de terreno hasta la cosecha.
+
+
+
+
+                               Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua   21
+                                                      Guía ECA de Facilitadores y Facilitadoras
+
+
+
+     Dentro de un Plan de capacitación la o el facilitador
+     podría diferenciar lo siguiente:
+
+         1. Temas metodológicos:
+
+     Son temas que buscan fortalecer la capacidad de
+     análisis de las y los participantes y la organización de
+     la ECA; dentro de estos se pueden citar:
+
+     •   Dinámica de Evaluación (Prueba de la Caja).
+     •   El Análisis del Agro Ecosistema: Sirve para
+         adecuar todos los temas técnicos.
+     •   Métodos de Extensión (Día de campo, Ferias
+         tecnológicas, Demostraciones prácticas).
+
+     Estos temas metodológicos se deben abordar en una
+     sesión en dependencia del tema técnico y son parte
+     de la currícula de la ECA. La o el facilitador debe
+     tomar en cuenta que estos temas, por lo general,
+     ofrecen a los participantes conocimientos concretos
+     y útiles para resolver la problemática de sus rubros.
+
+         2. Temas técnicos:
+
+     Estos temas responden directamente al rubro o
+     actividad que se está tratando en la ECA , muchos
+     de ellos son el resultado de los Análisis de los
+     Agro Ecosistemas (AAE), es decir, irán saliendo en
+     el proceso. Sin embargo es bueno tener algunos
+     definidos.
+
+
+
+
+22                                 Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                      Guía ECA de Facilitadores y Facilitadoras
+
+
+Ejemplo de temas del plan de capacitación:
+
+
+
+
+                                                                                                                 Ejemplo de una ECA
+ Ejemplo de una ECA agrícola                      Ejemplo de una ECA ganadera
+                                                                                                             industria o comercialización
+
+ Fertilidad del suelo                        Enfermedades comunes en el ganado bovino                       Sondeos de mercado
+
+                                             Establecimiento de Bancos de forraje y
+ Fertilizantes y Abonos                                                                                     Planificación de la producción
+                                             proteínas
+                                             Síntomas y diagnostico de enfermedades en
+ Nutrición de la planta                                                                                     Técnicas de negociación
+                                             ganado bovino
+
+ Sanidad del suelo                           Alimentación bovina                                            Desarrollo de mercados
+
+ Coberturas vegetales y conservación         Tipos de almacenamiento: silos, amonificación,                 Procesamiento de productos/Valor
+ de suelos                                   etc.                                                           agregado
+
+ Abonos verdes                               Manejo y aplicación de fármacos                                Presentación de productos
+
+                                                                                                            Uso y análisis de la información de
+ Ciclos de vida de los insectos              Razas, manejo animal y ordeño limpio
+                                                                                                            mercado
+                                             Manejo de vacas antes, durante y después del
+ Triángulo de las enfermedades                                                                              Etc.
+                                             parto
+ Prácticas de Manejo Integrado de
+                                             Manejo de pasturas
+ Cultivo (MIC)
+ Manejo y uso adecuado de
+ plaguicidas
+
+ Tipos de plaguicidas
+
+ Cosecha, almacenamiento y post
+ cosecha
+
+ Comercialización, etc.
+
+
+
+En muchos de estos temas la o el facilitador puede contar con el apoyo de un especialista, pero sin llegar a
+la “charla magistral”, siempre usando el ciclo de aprendizaje y la metodología de aprender – haciendo.
+
+
+
+
+                                    Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                                 23
+                                                           Guía ECA de Facilitadores y Facilitadoras
+
+
+     3.      Actividades o aplicaciones:
+
+     Son prácticas que se pueden realizar con las y los agricultores en diferentes momentos de la ECA y que
+     complementan el desarrollo de una sesión, así se puede tener:
+
+
+
+           Ejemplo de una ECA                          Ejemplo de una ECA                                 Ejemplo de una ECA industria o
+                agrícola                                   ganadera                                             comercialización
+
+      Crianzas de insectos                      Elaboración de silos                                   Práctica de sondeo de mercado
+
+
+      Cultivo de enfermedades                   Elaboración de bloques nutricionales                   Prácticas de procesamiento de productos
+
+                                                Elaboración de amonificación de                        Prácticas para las distintas presentaciones de
+      Elaboración y uso de Bio fertilizantes
+                                                rastrojos                                              los productos
+
+      Elaboración y uso de abonos
+                                                Vacunación                                             Etc.
+      orgánicos
+      Elaboración y uso de caldos
+                                                Desparasitación
+      minerales
+
+      Instalación de trampas para insectos      Puesta de sueros vitaminados
+
+
+                                                Realización de diagnósticos clínicos
+
+
+                                                Siembra de pastos
+
+
+
+     Otro punto que se debe tener en cuenta es que, en el plan o currícula no sólo se planifican los temas, sino
+     también actividades complementarias, como días de campo, visitas a productoras y productores, encuentros,
+     ferias etc. Además, es importante tratar de distribuir equitativamente las actividades y en tiempos reales para
+     desarrollar cada una de las sesiones.
+
+
+
+
+24                                      Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                               Guía ECA de Facilitadores y Facilitadoras
+
+
+A continuación, se presenta un ejemplo de Currícula de capacitación
+
+                                              Cronograma de sesiones
+
+Municipio: El Viejo.
+Comunidad: Zopilote.
+Rubro Seleccionado: Maíz.
+
+
+Sesión               Etapa del
+           Fecha                                               Actividad a realizar                               Técnico
+ No.                  cultivo
+
+                     Preparación Análisis agro ecológico
+   1      05/08/08                                                                                           Productores
+                      de suelo   Limpia, de basura y roturación de suelo.
+
+                                 Análisis agro ecológico,
+                                 Prueba de germinación. ( Práctica)
+   2      20/08/08   Pre siembra                                                                             Equipo técnico y
+                                 Medición de áreas, diseño de las parcelas.
+                                                                                                             Productores
+                                 Muestreo de plagas del suelo.
+
+                                    Análisis agro ecológico,
+                                    Densidad y distancia de siembra.
+                                                                                                 Equipo técnico y
+   3      27/08/08    Siembra       Trazado de curvas a nivel,
+                                                                                                 Productores
+                                    establecimiento de las parcelas (aprendizaje , tradicional y
+                                    experimental )
+
+                                    Análisis agro ecológico,
+                                                                                                             Equipo técnico y
+   4      03/09/08                  Recuento de plaga.
+                                                                                                             Productores
+                                    Manejo y control de las Principales plagas de suelo.
+
+                                    Análisis agro ecológico, Recuento de plagas.
+                                    Bondades de las variedades con alto contenido de proteína (NB- Equipo técnico y
+   5      10/09/08
+                                    Nutrinta, Nutrader)                                            Productores
+                                    Variedades recomendada en la zona (NB- 6)
+
+                                    Análisis agroecológico,
+                                    Recuento de plaga y enfermedades,                                        Equipo técnico y
+   6      17/09/08
+                                    Fertilidad del suelo ( químico / orgánico),                              Productores
+                                    Practicas de elaboración de abonos orgánicos.
+
+                                Análisis agro ecológico.
+                     Desarrollo Plagas del follaje.                                                          Equipo técnico y
+   7      24/09/08
+                     vegetativo Método de recuento (cogollero y langosta)                                    Productores
+                                Elaboración de insecticida natural.
+
+   8      01/10/08                  Gira de intercambio de experiencia ECA                                   Equipo técnico
+
+
+
+
+                             Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                      25
+                                                    Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+     Continuación del cuadro anterior.
+
+
+
+
+     Sesión               Etapa del
+                Fecha                                              Actividad a realizar                               Técnico
+      No.                  cultivo
+
+                                         Análisis agro ecológico,
+                                         Segunda fertilización nitrogenada.                                      Equipo técnico y
+        9      08/10/08
+                                         Elaboración de fungicidas orgánicos,                                    Productores
+                                         Elaboración de foliares orgánicos.
+
+                                                                                                                 Equipo técnico y
+        10    15/10/08                   Evaluación intermedia de la ECA.
+                                                                                                                 Productores
+
+                                         Análisis agro ecológico.
+                                                                                                                 Equipo técnico y
+        11     22/10/08                  Recuento de Plagas.
+                                                                                                                 Productores
+                                         Principales enfermedades en maíz y su manejo.
+
+                                                                                                                 Equipo técnico y
+        12     29/10/08                  Día de campo.
+                                                                                                                 Productores
+                                         Análisis agro ecológico.                                                Equipo técnico y
+        13     05/11/08
+                                         Producción de semilla artesanal.                                        Productores
+                                         Análisis agro ecológico.                                                Equipo técnico y
+        14     12/11/08
+                                         Cosecha y manejo post cosecha.                                          Productores
+                                         Análisis agro ecológico.                                                Equipo técnico y
+        15     19/11/08    Cosecha
+                                         Análisis de costo y experimentos.                                       Productores
+                                                                                                                 Equipo técnico y
+        16     26/11/08                  Evaluación final.
+                                                                                                                 Productores
+                                                                                                                 Equipo técnico y
+        17     03/12/08                  CLAUSURA.                                                               Productores
+
+
+
+
+26                               Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                              Guía ECA de Facilitadores y Facilitadoras
+
+
+Sesión 5: Oficialización de las y los participantes (Inscripción)
+
+En esta sesión se formaliza la inscripción de las                     Luego de aclarar todas las interrogantes que
+y los participantes que voluntariamente se han                        tengan las y los asistentes, se describen los
+comprometido a permanecer durante todo el                             requisitos y responsabilidades y se promueve
+proceso.                                                              una autoselección, considerando la siguiente
+                                                                      pregunta:¿Quiénes deberían participar en la
+La o el facilitador debe remarcar la importancia                      ECA ?
+de permanecer todo el proceso, cuáles son
+los objetivos de la ECA (no es para conseguir                         A continuación se realiza la inscripción de las y
+insumos ni semillas, ni para conseguir ningún                         los participantes que están de acuerdo.
+bien material). Se puede hacer un recordatorio
+de las normas establecidas y hacer ajustes si es                      Luego se pasa a la inscripción y para ello, se
+necesario.                                                            puede utilizar el siguiente modelo de inscripción:
+
+
+                                              HOJA DE INSCRIPCIÓN
+
+ Nombre de la ECA: _________________________________________________________________
+ Departamento: ____________________________________________________________________
+ Municipio: ________________________________________________________________________
+ Comunidad: _______________________________________________________________________
+ Actividad o Iniciativa: ________________________________________________________________
+
+
+
+  No.        Nombres y apellidos                          Numero de Cedula                                  Firma
+
+
+
+
+Una vez que se han inscritos los participantes, se recuerda la fecha de la siguiente reunión para
+iniciar formalmente la primera sesión de la ECA, quedando el compromiso de las y los inscritos en
+proponer los terrenos para la instalación de la parcela.
+
+La inscripción detallada no debe realizarse en plenaria pues se haría muy larga y tediosa, una
+alternativa puede ser escribir sólo los nombres de las personas en un Papelógrafo y, posteriormente
+una o un facilitador va tomando los datos más detallados y su firma respectiva.
+
+
+                            Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                  27
+                                                        Guía ECA de Facilitadores y Facilitadoras
+
+
+
+            Fase 4. Desarrollo de la Escuela de Campo.
+
+     En esta fase se pretende desarrollar la temática
+     mediante la metodología de aprender – haciendo,
+     donde las y los participantes observan, recogen
+     información, experimentan y ponen en práctica una
+     combinación de actividades entre sus experiencias y
+     las alternativas propuestas por la o el facilitador.
+
+     ○     Análisis Agro Ecológico.
+
+     El uso de esta herramienta permitirá, mediante la
+     observación de campo, tomar decisiones acertadas
+     y oportunas, que de manera conjunta, contribuirán
+     a desarrollar cada uno de los temas técnicos
+     contemplados en la currícula del rubro seleccionado.
+
+     Este análisis comprende siete pasos que a continuación se detallan:
+
+     1. Planificación:
+
+     Este paso comprende los siguientes:
+       • Conformación de grupos de trabajo de 4 a 5 personas en donde nombrarán a una o un relator.
+       • Revisión de objetivos de la temática a tratar.
+       • Asignación de tareas a cada grupo.
+
+     2. Observación de Campo.
+        •• Tendrá una duración de aproximadamente una hora.
+        •• Cada gr upo realizará observación detallada según la tarea asignada u otra situación que consideren de importancia.
+        •• Todo lo observado se anotará en formatos si estos están disponibles o bien en una libreta.
+        •• En la medida de lo posible, se tomarán muestras de lo observado (larvas, hojas afectadas, etc.)
+
+     3. Registro y Ordenamiento de la Información.                                                  Ejemplo:
+        •• La información de campo se ordenará según orden de                                                        Registro de Información
+           importancia.                                                                             - Dia soleado.
+        •• La información podrá ser ilustrada por medio de dibujos o                                - Ataque de cogollero.
+           esquemas.                                                                                - Existencia de bastante maleza de hojas anchas.
+                                                                                                    - Hojas cortadas y plantas de color amarillo.
+     4. Análisis.
+        •• Se determinará la relevancia de lo encontrado.
+        •• Se analizarán las acciones realizadas en función de lo observado.
+        •• Se identificarán posibles alternativas de solución.
+
+     5. Toma de Decisiones.
+         •• El grupo determinará la pertinencia de cada una de las propuestas surgidas en el análisis.
+
+     6. Presentación de datos y toma de decisiones en plenaria.
+        •• Esta actividad se debe de realizar aproximadamente en 1.5 horas.
+        •• Las y los relatores de cada grupo harán la presentación de lo realizado en campo.
+        •• Concluida cada presentación se dará un espacio para preguntas y respuestas.
+
+     7. Implementación de las decisiones.
+         •• Una vez impartido el tema de capacitación se procederá a analizar las propuestas de la facilitadora o facilitador y
+            de lo consensuado en el plenario como producto del recorrido de campo de los grupos de trabajo.
+
+
+
+28                                   Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                                 Guía ECA de Facilitadores y Facilitadoras
+
+
+○     Instrumentos de Apoyo en el Aprendizaje de la ECA.
+
+En la ECA se pueden manejar varios instrumentos de                       b.     Parcela Tradicional.
+transferencia los cuáles se detallan a continuación:                     Esta parcela representa el manejo local del rubro,
+                                                                         que en promedio las y los participantes realizan
+a.    Parcela de Aprendizaje.                                            normalmente, se constituye como la parcela testigo
+                                                                         frente a la de aprendizaje.
+Es la parcela central de una ECA. Si se trata de una
+ECA en un rubro agrícola, en ella se deberán aplicar
+desde el inicio algunas prácticas MIC, pero no como
+una receta predeterminada, sino como alternativas
+que la o el facilitador propone a las y los agricultores y
+son ellos quienes deciden cuáles y cómo los usarán,
+para mejorar su cultivo.
+
+En el caso de una ECA sobre ganadería, se mantiene
+el término de parcela de aprendizaje, ya que se
+realizan de igual manera siembra de pasturas, y se
+desarrollan alternativas de alimentación animal, etc.
+                                                                         La parcela deberá tener las siguientes características:
+La parcela se maneja de acuerdo a la toma de
+decisiones resultado de los Análisis del Agro                            Presentar condiciones externas lo más parecidas
+Ecosistema (AAE). Aquí se pueden validar diversas                        posible a las de la parcela de aprendizaje, como tipos
+alternativas que ya han sido experimentadas                              de suelos, ubicación, altitud, y por supuesto la fecha
+anteriormente (uso de extractos naturales, control                       de siembra.
+manual, uso de biofertilizante, etc.). Las y los
+participantes deberán llevar un registro detallado de                    •• El manejo de esta parcela debe ser de acuerdo al
+las actividades realizadas en esta parcela, el mismo                        criterio de la persona propietaria y con sus propios
+que se debe ir actualizando en cada sesión.                                 recursos.
+                                                                         •• Que la o el dueño de la parcela se comprometa a
+El área de la parcela dependerá del tipo de productor                       comunicar en cada sesión las actividades y costos
+(pequeño o mediano) y de la iniciativa a desarrollar.                       realizados en dicha parcela, para que las y los
+                                                                            participantes puedan registrarlo y tengan al final
+                                                                            los datos de las dos parcelas.
+                                                                         •• Lo más importante de esta parcela es justamente
+                                                                            el último criterio, pues debemos garantizar que
+                                                                            esos datos sean reales y confiables, para poder
+                                                                            hacer un adecuado y productivo análisis final.
+
+                                                                         Con relación al manejo de la parcela de aprendizaje
+                                                                         y la tradicional, son esenciales dos cosas:
+
+                                                                         1. Deben existir diferencias visibles en el manejo del
+                                                                            rubro o alternativa que se este desarrollando.
+
+                                                                         2. Las y los participantes deberán registrar todas
+                                                                            las actividades realizadas en cada una de las
+                                                                            parcelas, con sus respectivos costos; esto puede
+                                                                            hacerse con el uso de matrices en papelógrafos
+                                                                            que, en forma permanente, deben estar a la vista
+                                                                            de los y las participantes y dar un espacio de
+                                                                            tiempo en cada sesión para llenarlas y analizarlas.
+
+
+                               Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                       29
+                                                      Guía ECA de Facilitadores y Facilitadoras
+
+
+     c.     Parcela Experimental.
+
+     Según la experimentación participativa, los experimentos dentro de una ECA deben responder directamente
+     a las inquietudes y necesidades de los y las participantes; sin embargo, estas inquietudes difícilmente saldrán
+     antes de la instalación de la parcela de aprendizaje. Por lo que se propone:
+
+          • Tomar nota de las inquietudes y proponer realizar experimentos más detallados para la siguiente
+          campaña, con el apoyo de las y los participantes.
+          • Planificar y realizar pequeñas pruebas con las y los participantes, dentro de sus parcelas individuales.
+          • A la par de las otras dos parcelas anteriormente descritas o de manera independiente, las y los
+          participantes podrían establecer una parcela con el objetivo específico de desarrollar experimentación
+          en ella.
+
+
+            Fase 5. Aplicación de actividades de aprendizaje.
+
+     En esta fase se pretende desarrollar la currícula, tomando en cuenta las siguientes acciones:
+
+          •• Planificación de las sesiones de capacitación por la o el facilitador.
+          •• Desarrollo de la sesiones haciendo uso de herramientas técnicas y metodológicas de la ECA
+             (Organización interna de la ECA, prueba de la caja, análisis del agro ecosistema, tema principal,
+             prácticas de campo, otras seleccionadas por el personal facilitador).
+          •• Establecimiento de parcelas (aprendizaje, tradicional y experimental).
+          •• Dinámicas de fortalecimiento y desarrollo grupal (ciclo de aprendizaje de adultos).
+          •• Desarrollo de prueba final de conocimientos.
+          •• Desarrollo de eventos de difusión (días de campo, giras, encuentros comunales, etc.).
+          ••
+          ••
+          •• Fase 6. Graduación y difusión.
+
+
+     En esta fase se pretende identificar las y los
+     participantes con habilidades desarrolladas y de
+     acciones concretas que permitan implementar planes
+     de seguimiento y de apoyo al trabajo ejecutado.
+     También se organiza el evento de graduación y
+     entrega de certificados a las y los participantes.
+
+
+     Para ello es necesario desarrollar las siguientes
+     acciones:
+
+
+          •• Seguimiento y evaluación a experimentos y parcelas ECA establecidas por los grupos.
+          •• Seguimiento y evaluación a réplicas establecidas por participantes.
+          •• Identificación y selección de las y los participantes con habilidades destacadas.
+          •• Estrategias de reforzamiento de conocimientos.
+          •• Definición de compromisos por las y los participantes (transferencia y aplicación de conocimientos).
+          •• Entrega de diplomas a graduados.
+          •• Entrega de reconocimientos a las y los participantes destacados.
+
+
+
+
+30                                 Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                  Guía ECA de Facilitadores y Facilitadoras
+
+
+
+                         VII. Anexos
+
+
+
+
+Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua   31
+                                                       Guía ECA de Facilitadores y Facilitadoras
+
+
+     Anexo 1. Cuadro resumen de la evaluación inicial, intermedia y final (Prueba de la Caja).
+
+
+
+
+            Nombre                                                  Número de las preguntas
+      No.      y
+            Apellido   1   2   3      4      5     6      7     8      9     10    11     12       13   14   15   16   17   18   19   20   Puntaje
+
+       1
+
+       2
+
+       3
+
+       4
+
+       5
+
+       6
+
+       7
+
+       8
+
+       9
+
+      10
+
+      11
+
+      12
+
+      13
+
+      14
+
+      15
+
+      16
+
+      17
+
+      18
+
+      19
+
+      20
+
+
+
+
+32                                 Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+                                          Guía ECA de Facilitadores y Facilitadoras
+
+
+Anexo 2. Para ordenar la información del Diagnóstico Rápido Participativo (DRP).
+
+
+
+
+Municipio     : ________________________________________________
+
+Comunidad     : ________________________________________________
+
+Situación Actual:________________________________________________
+
+
+
+                   Alternativas                     Alternativas                       Recursos
+  Problemas                                                                                             Observaciones
+                     actuales                        posibles                         disponibles
+
+
+
+
+                        Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua                   33
+                        Guía ECA de Facilitadores y Facilitadoras
+
+
+
+
+34   Programa en el Marco de la Seguridad Alimentaria Nutricional (PESA) Nicaragua
+

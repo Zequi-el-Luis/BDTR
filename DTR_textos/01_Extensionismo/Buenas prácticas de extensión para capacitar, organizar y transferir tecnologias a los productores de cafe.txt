@@ -1,0 +1,3197 @@
+Buenas prácticas de extensión
+para capacitar, organizar
+y transferir tecnologías a los
+productores
+de café
+Juan Calivá E.
+      Buenas prácticas
+         de extensión
+para capacitar, organizar
+    y transferir tecnologías
+ a los productores de café
+                      Juan Calivá E.
+                Especialista en educación
+                     y extención agrícola
+ Instituto Interamericano de Cooperación para la Agricultura (IICA), 2013
+
+
+
+ Buenas prácticas de extensión para capacitar, organizar y transferir tecnolo-
+gías a los productores de café por IICA se encuentra bajo una Licencia Creative
+       Commons Atribución-NoComercial-CompartirIgual 3.0 Unported.
+                     Basada en una obra en www.iica.int.
+
+El Instituto promueve el uso justo de este documento. Se solicita que sea cita-
+do apropiadamente cuando corresponda.
+
+Esta publicación también está disponible en formato electrónico (PDF) en el
+sitio web institucional en http://www.iica.int
+
+
+Corrección de estilo: Máximo Araya
+Diseño de portada: Carlos Umaña
+Diagramación: Carlos Umaña
+Impresión: Imprenta IICA, Sede Central
+
+
+
+
+ Calivá E., Juan
+      Buenas prácticas de extensión para capacitar, organizar y
+      transferir tecnologías a los productores de café / Juan Calivá
+      E.– San José, C.R.: IICA, 2013.
+      84 p.; 17.78 x 25.4 cm.
+
+      ISBN: 978-92-9248-506-1
+
+ 1. Cafe 2. Transferencia de tecnología 3. Capacitación 4. Exten-
+ sión 3. Planificación 4. Metodologías 5. Evaluación I. IICA II.
+ Título
+
+         AGRIS				 DEWEY
+         C20					633.7307
+
+
+                              San José, Costa Rica
+                                     2013
+                                TABLA DE CONTENIDOS
+
+
+
+
+Presentación ...............................................................................................................................5
+
+Reconocimientos ......................................................................................................................7
+
+Introducción ...............................................................................................................................9
+
+  Módulo 1:                     Diagnóstico sobre los productores de café
+			                             y sus actividades ............................................................................... 11
+
+  Módulo 2: Planificación para responder a las necesidades
+			         o problemas detectados en el diagnóstico ............................ 21
+
+       Módulo 3:                Procesos de extensión para lograr lo planificado	��������������� 31
+
+  Módulo 4:                     Metodologías, técnicas y actividades para
+			                             consolidar los procesos de extensión ....................................... 47
+
+       Módulo 5:                Evaluación del programa de extensión .................................... 71
+
+
+
+
+                                                                                                                                                3
+PRESENTACIÓN
+
+  El Programa Cooperativo Regional para el Desarrollo Tecnológico y Mo-
+dernización de la Caficultura (PROMECAFÉ) lidera la implementación del
+Programa Integrado de Combate a la Roya del Café y Recuperación de la Ca-
+pacidad Productiva en Centroamérica, en cuyo marco se ejecuta el Plan de
+Acción con Medidas Inmediatas 2013.
+
+   En el marco de ese programa regional, se ha elaborado el manual “Buenas
+prácticas de extensión para capacitar, organizar y transferir tecnologías a
+los productores de café”, que surge en momentos en que la caficultura de
+Centroamérica y el Caribe enfrenta una crisis causada por la disminución
+de los precios del café en los mercados internacionales, la reaparición
+de la enfermedad de la roya (Hemileia vastatrix) y la presencia de otras
+enfermedades y plagas como el ojo de gallo (Mycena citricolor) y la broca del
+café (Hypothenemus hampei ferrari), entre otras.
+
+   Para mantener esas enfermedades bajo control, además de un manejo in-
+tegrado y buenas prácticas agronómicas, se requiere la implementación de
+buenas prácticas de extensión (BPE), las que contribuirán a llevar el mensaje
+técnico a los productores, a hacer frente a la crisis actual y a desarrollar una
+caficultura competitiva y sostenible.
+
+   El proceso de elaboración de este manual constó de varias etapas, entre
+las que se destacan la investigación, la revisión de materiales sobre el tema
+y la sistematización de los aportes realizados por los extensionistas e inves-
+tigadores que participaron en los talleres de capacitación organizados por el
+PROMECAFÉ en el período 2010-2012, con el objetivo de identificar y propo-
+ner BPE para mejorar los programas de extensión que ejecutan los institutos
+de café de Centroamérica y el Caribe.
+
+   El manual ha sido organizado en cinco módulos. El primero aborda la im-
+portancia de determinar los problemas y las necesidades de los productores
+por medio de diagnósticos, mientras el segundo resalta la relevancia de la
+planificación para responder a las necesidades o problemas detectados me-
+diante esos diagnósticos. En el tercero se describen los procesos de exten-
+sión requeridos para mejorar las condiciones de producción y de vida de los
+productores, en tanto en el cuarto se ofrece una serie de metodologías, técni-
+cas y actividades para desarrollar esos procesos. En el quinto módulo se pre-
+sentan instrumentos para evaluar los resultados del programa de extensión.
+
+
+
+
+                                                                                   5
+             En cada uno de los módulos se proponen BPE, que incluyen metodologías,
+          técnicas y actividades de extensión orientadas a promover la identificación
+          de problemas y necesidades, a promover la planificación participativa de los
+          procesos de extensión y a evaluar los resultados del Programa.
+
+             El manual no se considera un producto acabado; por el contario, lo pro-
+          puesto en él podrá ser ajustado constantemente a la realidad institucional y
+          el entorno de los diversos institutos del café de la región y según los intere-
+          ses de sus investigadores y extensionistas. Se espera que a estos les sea útil
+          las BPE propuestas, de modo que su aplicación promueva el mejoramiento
+          de procesos de innovación tecnológica, capacitación y fortalecimiento orga-
+          nizacional en beneficio de los caficultores de la región.
+
+             Las opiniones y los conceptos expresados en este documento son responsa-
+          bilidad exclusiva de su autor, por lo que no representan necesariamente la opi-
+          nión del Instituto Interamericano de Cooperación para la Agricultura (IICA) ni
+          de las demás entidades participantes y colaboradoras del PROMECAFÉ.
+
+
+
+
+                                                                                         Armando García
+                                                                                          Secretario Ejecutivo
+                                                                                                 PROMECAFÉ
+
+
+
+
+6
+    Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+RECONOCIMIENTOS
+
+   Se brinda un especial agradecimiento a los extensionistas e investigadores
+de la Asociación Nacional del Café (Anacafé) de Guatemala, el Instituto Hon-
+dureño del Café (IHCAFE), la Fundación Salvadoreña para Investigaciones
+del Café (PROCAFE), el Instituto del Café de Costa Rica (ICAFE), el Consejo
+Dominicano del Café (CODOCAFE), el Ministerio de Desarrollo Agropecuario
+(MIDA) de Panamá y la Junta de la Industria del Café (CIB) de Jamaica, por
+los valiosos aportes que brindaron en los talleres realizados para elaborar
+este manual.
+
+
+
+
+                                                                                7
+INTRODUCCIÓN
+
+  La extensión es un proceso esencialmente educativo mediante el cual ex-
+tensionistas y productores logran en conjunto objetivos relacionados con el
+aumento de la productividad, la adopción de innovaciones tecnológicas, la
+capacitación, el fortalecimiento de las organizaciones y el desarrollo perso-
+nal y de sus comunidades.
+
+   A pesar de los esfuerzos realizados por los programas de extensión, los
+productores aún enfrentan condiciones desfavorables, como un limitado
+acceso a innovaciones tecnológicas, bajos precios de sus productos, la inci-
+dencia de plagas y enfermedades, poca capacidad de gestión e insuficiente
+información y preparación sobre cómo aprovechar mejor el mercado. Todos
+estos factores contribuyen a que sus niveles de productividad y competiti-
+vidad sean bajos, a que continúen en una situación de pobreza y a que no
+logren los objetivos de desarrollo propuestos.
+
+   La persistencia de estas condiciones, especialmente entre los pequeños
+productores, que son mayoría, conduce a proponer una nueva estrategia para
+implementar los programas de extensión, de manera que sean más efectivos
+y, de esta forma, se puedan aprovechar mejor los recursos con que se cuenta.
+
+   Esta nueva estrategia de extensión se orienta a cambiar la forma de tra-
+bajo denominada activismo, que se centra en la realización de gran cantidad
+de charlas y reuniones informativas, por la implementación de una serie de
+buenas prácticas de extensión (BPE), mediante las cuales se determinan los
+problemas o las necesidades de los productores y sus sistemas de produc-
+ción y se aplica una estrategia de planificación que permita responder a las
+necesidades detectadas mediante tres procesos de extensión básicos:
+
+   Proceso 1. Transferencia de innovaciones tecnológicas y provisión de
+asistencia técnica a los productores (acompañamiento en el proceso) para
+facilitarles la adopción de esas innovaciones.
+
+   Proceso 2. Transferencia de conocimientos y competencias mediante ac-
+tividades de capacitación.
+
+  Proceso 3. Establecimiento de agrupaciones, redes de cooperación
+y consorcios de trabajo entre los productores, los extensionistas y las
+instituciones.
+
+
+
+
+                                                                                9
+       Estos procesos deberán ser implementados con el apoyo de BPE que,
+     mediante metodologías, técnicas y actividades de extensión, permitan re-
+     solver los problemas o satisfacer las necesidades detectadas en los diag-
+     nósticos. Las BPE serán el medio para alcanzar las metas y los objetivos
+     propuestos, por lo que deberán ser cuidadosamente seleccionadas, apli-
+     cadas y evaluadas.
+
+
+
+
+                                    Transferencia                      Capacitación
+
+
+
+
+                                                       Organización
+
+
+
+
+        La evolución de los sistemas de extensión apunta hacia modelos cada vez
+     más eficaces y flexibles, en los que el productor adquiere un mayor prota-
+     gonismo y los extensionistas utilizan BPE que promueven el diálogo y el in-
+     tercambio de experiencias entre productores, evitan la dependencia de los
+     productores en factores externos e impulsan la formación de redes entre in-
+     vestigadores, extensionistas, productores y otros actores clave de la comuni-
+     dad para desarrollar los programas de extensión.
+
+
+
+
+10
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+  Módulo I
+
+
+
+
+Diagnóstico
+sobre los
+productores
+
+de café y sus
+actividades
+                      Introducción
+
+                         El término “diagnóstico” proviene de la palabra griega diagnostikós, formada
+                      por el prefijo dia- (“a través de”), la palabra gnosis (“conocimiento”) y el sufijo
+                      –tico (“relativo a”). Significa, por lo tanto, “conocer por medio de...”. Esta
+                      primera aproximación al significado del término permite precisar el concepto
+                      al que deseamos llegar. En la práctica, mediante el término “diagnóstico” se
+                      hace referencia a la caracterización de una situación, una comunidad o un
+                      grupo de productores.
+
+                                                                 Un diagnóstico permite identificar necesida-
+                                                              des y/o problemas en los sistemas de produc-
+     El diagnóstico es el punto de                            ción, a los que se les puede brindar respuesta
+                                                              mediante la transferencia de innovaciones tec-
+     partida para determinar las                              nológicas, la capacitación y/o la organización de
+     condiciones socioeconómicas,                             los productores. Asimismo, es un instrumento
+     los problemas y las necesida-                            abierto a la incorporación de nuevos datos e
+     des de los productores.                                  información, a partir de los cuales se le pueden
+                                                              realizar ajustes.
+
+                                                      El principal objetivo de un diagnóstico es, por lo
+                      tanto, generar información válida y confiable para diseñar planes de trabajo y
+                      para realizar ajustes o medidas correctivas en proyectos en marcha.
+
+                         Un diagnóstico consta de al menos dos etapas básicas: a) recolección de la in-
+                      formación y b) interpretación de la información, que se describen a continuación:
+
+                      Etapa 1. Recolectar la información
+
+                         Para obtener los datos que se
+                      constituyen en el punto de parti-
+                      da de un programa de extensión,
+                      es indispensable realizar un diag-
+                      nóstico para determinar los in-
+                      sumos con que cuentan los pro-
+                      ductores, las condiciones en que
+                      se encuentran esos insumos y las
+                      fortalezas, oportunidades, debili-
+                      dades y amenazas (FODA) de los
+                      productores.
+
+                                                                       Es importante obtener la información en forma directa
+                                                                       de los productores.
+
+
+12
+      Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+  Esta primera parte incluye:
+
+  •       Establecimiento de los objetivos del diagnóstico.
+  •       Diseño de los instrumentos para recolectar la información.
+  •       Elaboración de un cronograma para la recolección de datos.
+  •       Sistematización de la información obtenida.
+
+  Algunas de las preguntas a las que se les busca respuesta mediante un diag-
+nóstico son:
+
+  •       ¿Cuáles son las condiciones socioeconómicas de los productores?
+  •       ¿Cómo son sus sistemas de producción?
+  •       ¿Cómo están organizados?
+  •       ¿Qué problemas y necesidades tienen?
+
+   Las respuestas a estas preguntas permiten responder con mayor precisión a
+los problemas y necesidades de los productores y su entorno.
+
+  Métodos para la realización de diagnósticos
+
+   Algunos de los métodos con que cuentan los extensionistas para realizar
+diagnósticos son los siguientes:
+
+             Método                                       Características
+                                • El extensionista participa en las actividades diarias de los
+                                  productores para conocer sus sistemas de producción y formas
+      Integración al entorno
+                                  de comercialización.
+            productivo
+                                • Durante las actividades el extensionista dialoga con los produc-
+                                  tores, con quienes identifica problemas y busca soluciones.
+                                • El extensionista observa la dinámica interna de los grupos de
+                                  productores y las situaciones que influyen en ellos, toma nota y
+       Observación directa        sistematiza la información.
+                                • Tiene en cuenta las tradiciones y los conocimientos populares
+                                  de los grupos.
+                                • El extensionista utiliza encuestas básicas y sencillas.
+ Procedimientos rápidos de
+                                • Promueve la consulta y la participación de los grupos de
+        apreciación
+                                  productores.
+                                • El extensionista realiza análisis FODA con los productores.
+                                • Durante las reuniones estimula y apoya a los productores en la
+  Diagnóstico participativo       identificación de problemas.
+                                • Explora, analiza y evalúa alternativas de solución o
+                                  mejoramiento mediante grupos focales.
+
+
+
+
+                                                                                    MODULO 1     13
+                                                       El extensionista seleccionará el método de diagnósti-
+                                                    co de acuerdo con las características de los productores
+                                                    y los recursos de que disponga. El diagnóstico deberá
+                                                    incluir al menos tres dimensiones: el productor, su uni-
+                                                    dad de producción y su entorno.
+
+                                                       ¿Qué se debe conocer del productor?: Nom-
+                                                    bre, edad, grado de escolaridad, capacitaciones recibidas,
+                                                    estructura de la familia y estatus legal de la finca, entre
+                                                    otros datos.
+
+                                                  ¿Qué se debe conocer de su finca?: Ubicación,
+         Las condiciones del entorno permiten   tamaño, estado de la plantación, principales problemas
+         establecer los planes de acuerdo a las agronómicos, producción por unidad, problemas de mer-
+         necesidades de cada productor.         cadeo.
+
+                                               ¿Qué se debe conocer de su entorno?: Orga-
+                     nización comunal, servicios de asistencia, canales de comercialización, disponibi-
+                     lidad de insumos, cuidado del medio ambiente.
+
+                          Instrumentos para realizar diagnósticos
+
+                        El extensionista tiene a su disposición diversos instrumentos para realizar un
+                     diagnóstico. A algunos de los más utilizados son los siguientes:
+
+                          La entrevista
+
+                        Permite acceder en forma directa a las fuentes de información. Existen entre-
+                     vistas estructuradas y semiestructuradas:
+
+                                Entrevista estructurada                           Entrevista semiestructurada
+                         • Se utilizan preguntas cerradas y                • Se utiliza un lenguaje sencillo, simi-
+                           exactas.                                          lar al que usan los productores.
+                         • Los temas se enfocan en situaciones             • Se usan cuestionarios abiertos, utili-
+                           o problemas predeterminados.                      zando una guía con temas claves.
+
+
+
+                          Entre las opciones para realizar entrevistas se encuentran:
+
+                     •     Entrevista individual: Se determina al azar una cierta cantidad de productores
+                           (muestra) y se procede a entrevistarlos en forma individual.
+                     •     Entrevistas con grupos temáticos (focales): Se enfocan en un tema concreto
+                           y generalmente se realizan con grupos homogéneos.
+
+
+14
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+•    Entrevistas con informantes
+     clave: Se llevan a cabo con
+     determinadas personas que
+     son representativas de ciertos
+     segmentos, grupos o sectores,
+     con el fin de obtener la
+     información necesaria sobre
+     temas concretos.
+
+    La observación
+
+    Esta técnica se caracteriza por: La observación adquiere mayor validez, si se realiza en
+                                        equipo y con entrevistas a informantes clave, para garan-
+•    Ser de carácter exploratorio. tizar la veracidad de los datos recogidos.
+•    Tomar en cuenta la cotidia-
+     nidad y la vida diaria de los
+     productores.
+•    Fomentar el entendimiento del contexto.
+
+    La observación permite:
+
+•    Identificar en forma directa información necesaria para comprender mejor
+     el contexto en que trabajan los productores.
+•    Validar datos obtenidos con instrumentos de otras técnicas.
+
+  El instrumento más importante en esta técnica es el diario de campo, en el
+que se registran todos los resultados de las observaciones y conversaciones, así
+como las impresiones.
+
+  Si los productores lo permiten, se puede utilizar equipo auxiliar, como graba-
+doras y cámaras fotográficas.
+
+    La visualización de información
+
+   Esta técnica consiste en obtener información en forma participativa me-
+diante la proyección de diagramas, mapas, maquetas u otros recursos gráfi-
+cos que permitan visualizar fácilmente información en una pantalla.
+
+    Los diagramas, mapas y maquetas:
+
+•    Describen contenidos y procesos complejos.
+•    Pueden transmitir información importante en forma de imágenes o
+     símbolos.
+
+
+                                                                                                    MODULO 1   15
+                     •    Producen resultados inmediatos con el aporte de todos los participantes.
+                     •    Su uso no es exclusivo para personas con escaso o ningún grado de alfa-
+                          betización.
+
+                     Etapa 2: Interpretar la información
+
+                         Identificación y priorización de problemas
+
+                        Una vez completada la recolección de la información de manera individual, se
+                     procede a convocar a los productores a una reunión para analizar la informa-
+                     ción en forma participativa. Los extensionistas, en conjunto con los productores,
+                     identifican los problemas y los priorizan de acuerdo con su importancia y mag-
+                     nitud, para lo cual pueden utilizar las siguientes técnicas:
+
+                         Priorización simple de problemas o necesidades
+
+                        Es una técnica rápida que ayuda a constatar las áreas problemáticas y los
+                     puntos de vista de los participantes. Por lo general, lo más usual es generar
+                     una lluvia de ideas visualizada en que se le va otorgando valor a los proble-
+                     mas en orden de importancia, ya sea por votación o calificación. Para concluir
+                     se analizan los resultados y se fija el orden final de priorización de manera
+                     participativa.
+
+                         Priorización cuantitativa de problemas o necesidades
+
+                        Se analiza cada uno de los problemas que se enuncien y se le asigna una califi-
+                     cación de acuerdo con su magnitud e impacto en la producción, la organización
+                     o el medio ambiente.
+
+                        Según el grado de generalización del problema en el sector, a la magnitud se le
+                     asigna una escala de 1 a 4, de la siguiente manera:
+
+                          1. El problema no ha llegado a
+                             las fincas, pero está en otras
+                             regiones.
+                          2. El problema solo se da en al-
+                             gunas fincas.
+                          3. El problema se presenta en
+                             muchas fincas.
+                          4. El problema está generalizado
+                             en todas las fincas de la región.
+
+
+                     Los diagramas ayudan a visualizar la informa-
+                     ción, lo que facilita elaborar planes de trabajo.
+
+16
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+   Para determinar el impacto del problema, se le asigna igualmente una califica-
+ción de 1 a 4, de acuerdo con la siguiente escala:
+
+    1.   El problema no afecta la producción.
+    2.   El problema afecta mínimamente la producción.
+    3.   El problema afecta parcialmente la producción.
+    4.   El problema afecta la totalidad de la producción.
+
+   Se sugiere emplear un cuadro como el siguiente para priorizar los problemas
+o las necesidades detectadas:
+
+  Definición de problemas y priorización
+
+                      Definición de problemas y priorización
+                                                    Magnitud           Impacto       Total
+Problema                                        1    2    3    4   1    2 3 4
+Problema 1: Ataque de la roya del café                    X                      X    7
+
+
+  Análisis de los problemas
+
+   Una vez definidos los problemas y calificados según su magnitud e impacto,
+seleccione los de mayor puntaje (por ejemplo, los primeros cinco) y realice un
+análisis de ellos tomando en cuenta:
+
+    a) La descripción del problema.
+    b) Las causas del problema.
+    c) El pronóstico acerca de qué pasará si el problema no se soluciona.
+
+   Todo problema es generalmente multicausal y multiefecto, por lo que es pre-
+ciso concentrarse en las causas principales que explican la mayor parte del pro-
+blema, que bien pueden ser estructurales o funcionales.
+
+  Causas estructurales
+
+   Son causas estructurales de índole económico, político o social, como la caren-
+cia de tierra, la pobreza, la falta de infraestructura de almacenamiento, la insuficien-
+cia de caminos o sus malas condiciones, el desempleo y los bajos niveles de ingreso.
+La solución de los problemas debidos a estas causas depende de instituciones
+externas y políticas y planes gubernamentales.
+
+
+
+
+                                                                                             MODULO 1   17
+                         Causas funcionales
+
+                         Son aquellas causas relacionadas con la forma en que los productores se orga-
+                      nizan, operan y utilizan los recursos, como el deficiente diseño y funcionamiento
+                      de procesos, inapropiados sistemas de información y técnicas inadecuadas de
+                      producción, entre otros. La solución de estos problemas depende en mayor gra-
+                      do de instituciones locales y del programa de extensión.
+
+                                                                                       Buenas prácticas para
+                                                                                       realizar diagnósticos
+     El diagnóstico es participativo cuando pro-
+     ductores, investigadores, extensionistas y otros                                     Un diagnóstico se realiza con
+                                                                                       el fin de obtener información
+     actores clave de la comunidad identifican con-                                    valida y confiable acerca de los
+     juntamente problemas o necesidades comunes                                        productores que van a participar
+     y se comprometen a resolverlos por medio de                                       en el programa de extensión.
+     planes, programas y proyectos.
+                                                                                      Algunas de las buenas prác-
+                                                                                   ticas de extensión (BPE) para la
+                                                                    realización de diagnósticos son las siguientes:
+
+                           •    Inclusión de todos los grupos de productores.
+                           •    Determinación de sus condiciones socioeconómicas.
+                           •    Análisis del estado de sus sistemas de producción.
+                           •    Determinación de su grado de organización.
+                           •    Conocimiento de su situación actual, con el fin de proyectar su situación
+                                futura.
+
+                                     La observación permite conocer la forma en que los productores
+                                                 realizan sus actividades de producción.
+
+                         En cuanto a la recolección y la interpretación de la información, las BPE incluyen:
+
+                           •    Revisión de la información existente sobre el tema hecha por otros equi-
+                                pos de investigadores o extensionistas.
+                           •    Utilización de instrumentos válidos y confiables para recolectar, tabular e
+                                interpretar resultados.
+                           •    Participación de los productores en la identificación y priorización de
+                                problemas y necesidades.
+                           •    Difusión de los resultados por diferentes medios.
+
+                         Poner en práctica estas BPE al realizar diagnósticos permitirá identificar pro-
+                      blemas y necesidades y responder a su solución de manera más eficaz.
+
+
+18
+      Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+Bibliografía
+
+Aguilar Idáñez, MJ; Ander-Egg, E. 1999. Diagnóstico social, conceptos y metodolo-
+   gías. Madrid, ES, Instituto de Ciencias Sociales Aplicadas.
+
+Ander-Egg, E. 2000. Investigación-acción participativa. Madrid, ES, Grupo Editorial
+  Lumen-Humanitas.
+
+Ardón, E. 2006. Guía metodológica para la sistematización de experiencias en
+   agricultura sostenible. Managua, NI, PASOLAC.
+
+Encina, J; Ávila, MA; Fernández, M; Rosa, M. coords. 2000. Praxis participativas
+   desde el medio rural. Madrid, ES, IEPALA Editorial, CIMAS.
+
+Expósito, M. 2003. Diagnóstico rural participativo: una guía práctica. Santo Do-
+   mingo, DO, Centro Cultural Poveda.
+
+Freire, P. 2008. Extensión o comunicación. Buenos Aires, AR, Siglo XXI.
+
+Geilfus, F. 2006. 80 herramientas para el desarrollo participativo. San Salvador, SV.
+   IICA/Holanda/Laderas.
+
+Gómez, M. 2000. Éxito empresarial: sistematización de experiencias de pequeños
+  productores de café en Centroamérica. San José, CR, RUTA.
+
+Pérez, E; Vivas, E. 2001. Es posible una genuina participación y empoderamiento
+   de los pequeños productores. Revista La Calera 1(1).
+
+Romero, W; Hansen, F. 2001. Café: pequeños productores de Centroamérica y
+  crisis cafetalera. Managua, NI, PASOLAC.
+
+
+
+
+                                                                                        MODULO 1   19
+ Módulo II
+
+
+
+
+Planificación
+para responder a
+las necesidades o
+
+problemas
+detectados en el
+diagnóstico
+                    Introducción
+
+                        La planificación es la posibilidad de intervenir,
+                    decidir y actuar sobre una realidad, problema,
+                    situación o necesidad que enfrentan los produc-
+                    tores. Por ser la primera etapa del proceso ad-
+                    ministrativo, se la considera fundamental para el
+                    desarrollo de los planes, los programas y los pro-
+                    yectos de extensión. Existen tres niveles de planifi-
+                    cación claramente establecidos para un programa
+                    de extensión: corto, mediano y largo plazo. Hoy                  La planificación, cuando se realiza en
+                    la participación de técnicos, administradores, ex-               forma participativa, permite abordar
+                                                                                     mejor los problemas o necesidades de-
+                    tensionistas y productores se considera vital para               tectadas.
+                    establecer los planes institucionales de trabajo.
+
+                       La planificación es la primera fase del proceso administrativo. Para que lo pla-
+                    nificado tenga éxito, se deben completar todas las fases del proceso:
+
+
+                        Planificar            Organizar              Dirigir          Coordinar            Evaluar
+
+
+                        La planificación tiene tres niveles básicos:
+
+                               Tipo                   Período                       Fin                  Instrumento
+                      Planificación             5-10 años                Visualizar cambios          Plan estratégico
+                      estratégica                                        al futuro y cómo
+                                                                         logarlos
+                      Planificación             3-5 años                 Consolidar metas            Programa
+                      táctica
+                      Planificación             6 meses a 1 año          Lograr resultados           Plan anual
+                      operativa                                          inmediatos                  Proyecto
+
+
+                        El extensionista debe aportar sus conocimientos, ideas y experiencias al de-
+                    sarrollo de los diferentes niveles de planificación de la institución u organización.
+                    Al extensionista le corresponde asumir el nivel operativo de la planificación con
+                    el desarrollo y la implementación del plan anual de trabajo.
+
+                        ¿Qué es un plan anual de trabajo?
+
+                      El plan anual es un instrumento de gestión de corto plazo que incluye un
+                    conjunto de actividades, con un tiempo definido para realizarlas y con los
+
+
+22
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+responsables de llevarlas a cabo. Esta secuencia permite alcanzar los objetivos
+propuestos por el extensionista en un plazo de un año. El plan anual es el clásico
+nivel operativo de la planificación.
+
+    El plan anual es fundamental para:
+
+•      Contribuir al logro de la visión institucional establecida en el largo plazo.
+•      Responder a los problemas o necesidades detectadas en el diagnóstico.
+•      Elaborar el informe anual de labores.
+•      Racionalizar la utilización de los recursos materiales, financieros y huma-
+       nos disponibles.
+
+
+        ¿Qué se quiere lograr en un año?
+
+         Los objetivos son parte fundamental del plan anual de extensión,
+      porque definen lo que queremos lograr en un año; por lo tanto, deben
+      ser realistas y coherentes con lo que los recursos humanos y finan-
+      cieros de que se dispone permiten realizar en un año. Los objetivos
+      anuales deben apoyar el logro parcial o total de los objetivos estraté-
+      gicos determinados en el plan estratégico del programa de extensión.
+         Los objetivos anuales se formulan a partir de la búsqueda de so-
+      luciones para las necesidades detectadas mediante el diagnóstico y
+      deben ser claros, factibles y evaluables.
+
+
+
+Buenas prácticas de extensión para elaborar el plan
+anual de trabajo
+
+    1. Responder a las necesidades detectadas en el diagnóstico
+
+  El punto de partida para elaborar el plan anual de trabajo son las necesida-
+des o los problemas detectados mediante el diagnóstico. Es muy posible que la
+cantidad de problemas o necesidades sea mayor a la que estamos en capacidad
+de resolver. Si ese es el caso, se debe realizar una priorización de necesidades o
+problemas. Los problemas o necesidades priorizadas se convierten en las líneas
+de acción y los objetivos del plan anual de trabajo.
+
+  Los extensionistas deben tomar en cuenta que los diagnósticos son diná-
+micos y deben estar actualizados. Además, antes de realizar un diagnóstico
+deben verificar si otras instituciones han realizado diagnósticos que puedan
+servir de referencia.
+
+
+                                                                                       MODULO 2   23
+                          2. Revisar el marco estratégico institucional
+
+                        Se debe establecer sintonía
+                     entre los diferentes niveles de                                   Es imprescindible incorporar
+                     planificación organizacional. Así,                                los elementos del marco estra-
+                     el plan anual debe guardar con-                                   tégico en la planificación anual.
+                     gruencia con el marco estratégico
+                     institucional.
+
+                          El plan anual debe tomar en cuenta:
+
+                     •            La imagen de lo desea ser la institución en el futuro establecido en la
+                                  visión.
+                     •            Las acciones, los procedimientos y los métodos propuestos en la misión
+                                  institucional.
+                     •            El conjunto de principios, creencias y reglas para la gestión de la organi-
+                                  zación establecidos en los valores institucionales.
+                     •            Los objetivos estratégicos que orientan la institución hacia el futuro.
+
+
+                          3. Elaborar la matriz de trabajo anual
+
+                        El plan anual de trabajo es un instrumento de gestión de corto plazo, en que
+                     se detallan los objetivos y las actividades que deben realizarse en forma secuen-
+                     cial para lograr los objetivos propuestos en un período de un año. En el plan
+                     anual también se fijan las metas, los indicadores de medición, los tiempos de
+                     ejecución y los responsables.
+
+                          Estructura básica (matriz) del plan anual de trabajo
+                          ¿Qué debe hacerse       ¿Qué debe         ¿Qué debe         ¿Qué         ¿Cómo se de-      ¿Cuándo se     ¿Quién lo debe
+                         para contribuir a la     hacerse día      hacerse para   resultados se    ben medir los     debe hacer?       hacer?
+                         visión institucional?      a día?         alcanzar los     esperan?        resultados?
+                                                                    objetivos?
+                         Objetivo estratégico      Objetivos       Actividades       Metas          Indicadores       Tiempos       Responsables
+                           (alineamiento)          operativos
+                                                   (anuales)
+                         Se selecciona un        Se detalla lo    Se detallan     Se establece    Se especifica lo   Se define      Se indican las
+                         objetivo estratégico    que se desea     las acciones    la unidad de    que se desea       el tiempo      personas y
+                         institucional que       alcanzar en un   o tareas que    medida de       alcanzar en        en que se      unidades que
+                         guíe el desarrollo de   año.             se deben        los objetivos   cada uno de        realizarán     deben inter-
+                         plan anual.                              realizar para   propuestos.     los objetivos      las activi-    venir para que
+                                                                  cumplir con                     propuestos,        dades para     la Contraloría
+                                                                  los objetivos                   especificando      alcanzar los   de Servicios
+                                                                  propuestos.                     cantidad, tiem-    objetivos      cumpla con
+                                                                                                  po y calidad.      propuestos.    los objetivos
+                                                                                                                                    propuestos.
+
+
+
+
+24
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+    4. Organizar para la acción
+
+  Una vez que se ha completado el plan anual de trabajo, el siguiente paso es or-
+ganizarse para la acción. Organizarse para la acción consiste en integrar recursos
+humanos, físicos y financieros para lograr los objetivos y las metas propuestas.
+
+   La organización para lograr lo planificado tiene dos componentes: la organiza-
+ción como estructura y la organización como proceso.
+
+    La organización como estructura
+
+   Para su funcionamiento, la organización requie-
+re una estructura con niveles jerárquicos y la de-
+finición de las relaciones existentes entre ellas.
+                                                           Para el desarrollo del plan
+Los extensionistas interactúan entre sí y con los          anual se requiere una estructu-
+diferentes niveles de la organización para alcanzar        ra organizacional de apoyo al
+los objetivos propuestos. La organización como es-         plan anual.
+tructura se basa en la división del trabajo, la asig-
+nación de responsabilidades y la supervisión para
+alcanzar objetivos y metas.
+
+    La organización como proceso
+
+   La organización es, a su vez, parte del proceso administrativo. En este sen-
+tido, organización significa integrar extensionistas, productores y técnicos con
+recursos financieros e infraestructura en forma secuencial para lograr las metas,
+especificando las responsabilidades y distribuyendo los recursos. La organización
+crea condiciones para que las personas y las cosas funcionen para alcanzar un
+                              óptimo desempeño.
+
+Organizar implica              Desde la perspectiva de proceso, la organización
+orden y precisión           tiene como objetivo encauzar situaciones y resolver
+en la ejecución de          los problemas que en la práctica diaria se van pre-
+actividades.                sentando en el programa de extensión.
+
+                                Es muy importante definir la organización reque-
+        rida para la ejecución del plan:
+
+•       ¿Con cuántos extensionistas se cuenta? ¿Son suficientes?
+•       ¿Cómo se organizará a los extensionistas?
+•       ¿Con qué recursos cuentan los extensionistas?
+•       ¿De qué actividades y zonas se ha de encargar cada extensionista?
+•       ¿Con quién se va a coordinar en la comunidad?
+
+
+                                                                                     MODULO 2   25
+                         Preguntas clave al organizar:
+
+                         •      ¿Cuántos productores atenderá cada extensionista?
+                         •      ¿Con qué recursos lo hará?
+                         •      ¿Qué metodología utilizará?
+
+
+                        Si en la ejecución del plan anual participan otras organizaciones, se deben
+                     responder las siguientes preguntas:
+
+                     •         ¿Cuáles serán los mecanismos de coordinación entre las organizaciones
+                               participantes?
+                     •         ¿Cuáles serán los compromisos de cada una?
+                     •         ¿Cuáles serán los aportes de cada organización?
+
+                         5. Elaborar un cronograma de actividades
+
+                        El extensionista debe contar con un cronograma o gráfico de Gantt,
+                     en honor a su inventor Henry L. Gantt, en el que se definen las activi-
+                     dades clave del plan anual y el tiempo requerido para realizarlas.
+
+                        El cronograma es un instrumento de fácil diseño, pero de gran utilidad para
+                     asegurar que todas las actividades planificadas se cumplan en el plazo y una fecha
+                     previamente establecida.
+
+                         Está compuesto por columnas y filas. En la columna principal se incluye las
+                                                                       actividades por realizar y en
+                                                                       las columnas subsiguientes
+                                                                       los meses en que se van a
+                                                                       realizar. Las columnas pue-
+                                                                       den subdividirse en cuatro
+                                                                       espacios o semanas cada uno.
+                                                                       Las actividades del programa
+                                                                       se pueden presentar por eta-
+                                                                       pas semanales y/o mensuales,
+                                                                       según lo requiera el plan has-
+                                                                       ta su conclusión. En las filas
+                                                                       se van incluyendo las activi-
+                                                                       dades por realizar. Con una
+                                                                       barra horizontal se indica el
+                                                                       tiempo en se realizará cada
+                                                                       actividad:
+                     Los cronogramas ayudan a visualizar las actividades por
+                     realizar en un periodo de tiempo determinado.
+
+
+26
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+    Ejemplo de cronograma de actividades
+
+          Actividades        Ene      Feb      Mar       Abr       Mayo       Jun        Jul        Ago
+
+
+
+
+Evaluación del plan anual de trabajo
+
+   La evaluación de plan anual de extensión es un proceso que procura determi-
+nar, de manera sistemática y objetiva, los efectos y los impactos del plan. La eva-
+luación del plan nos va a generar información no solo relacionada con el logro
+de objetivos y metas, sino también con el comportamiento del programa. Los
+resultados alcanzados se pueden medir en forma mensual, trimestral, semestral o
+anual, para lo cual se deben crear los instrumentos de análisis de la información.
+Los datos obtenidos en la evaluación del plan anual de trabajo servirán para la
+elaboración de informe anual.
+
+Buenas prácticas de planificación de actividades de
+extensión
+
+   El extensionista deberá contar con un plan              La fenología del cultivo o el ciclo
+anual de trabajo escrito y centrado en resolver            de producción de los animales
+las necesidades o los problemas priorizados en el
+diagnóstico.                                               es vital para determinar y
+                                                           establecer la secuencia de las
+  Las mínimas prácticas que se deben tomar en              actividades por realizar.
+cuenta en el desarrollo del plan anual incluyen:
+
+•       Determinar los objetivos, las metas, los indica-
+        dores y los pasos para lograrlos.
+•       Establecer las actividades para alcanzar los objetivos y las metas planteados.
+•       Identificar las fuentes de financiamiento para las actividades programadas.
+•       Determinar las rutas de trabajo.
+•       Fijar la cantidad de productores por atender en forma individual y en for-
+        ma grupal.
+•       Definir las técnicas de capacitación por utilizar.
+•       Identificar fuentes complementarias de financiamiento para desarrollar el
+        plan anual con aportes comunales, de organizaciones de productores o
+        empresas privadas.
+
+
+
+
+                                                                                         MODULO 2     27
+                                                                                    El plan anual debe ser flexible y
+                                                                                tener la posibilidad de incluir mo-
+     Si no se establecen procesos participativos                                dificaciones o nuevas actividades
+     para identificar problemas, necesidades,                                   según las necesidades de los pro-
+                                                                                ductores. Es importante elaborar
+     objetivos y metas, los productores perciben                                el plan en forma participativa, de
+     que la responsabilidad para alcanzar                                       manera que todos sientan que son
+     los resultados no es de ellos, sino del                                    parte de él y que el apoyo de todos
+     extensionista.                                                             es crucial para lograr los objetivos
+                                                                                trazados.
+
+                                                                     Es muy importante incluir reuniones
+                      de monitoreo y evaluación de los avances en el logro de los objetivos y las metas.
+
+                         Los resultados obtenidos durante el proceso de evaluación del plan anual de
+                      trabajo deben servir para retroalimentar las acciones realizadas y redefinir el
+                      plan de trabajo del siguiente período.
+
+
+                      Bibliografía
+
+                      Boyle, P. 1991. Planning better programs. New York, US, Mc Graw-Hill.
+
+                      Castrillón, A. 1999. ¿Qué debemos tener en cuenta? Los criterios transversales
+                         de un proyecto. Juntos es mejor: módulos de metodologías participativas para
+                         la gestión de las organizaciones sociales. Medellín, CO, Corporación Paisa
+                         Joven.
+
+                      CEPAL (Comisión Económica para América Latina y el Caribe, CL). 2011. Com-
+                        petitividad, sostenibilidad e inclusión social en la agricultura. Santiago, CL.
+
+                      Damiani, O. 2005. Estrategias exitosas de pequeños productores en Centroamé-
+                        rica. San José, CR, RUTA.
+
+                      Escudero, J. 2004. Análisis de la realidad local. Madrid, ES, NAECEA S.A.
+
+                      FAO (Organización de las Naciones Unidas para la Alimentación y la Agricul-
+                        tura, IT). 2010. Mobilizing the potential of rural and agricultural extension.
+                        Roma, IT.
+
+
+
+
+28
+      Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+Fernández, L; Rivera, F. 1991. Administración de la extensión rural. San José, CR,
+   UNED.
+
+González, H. 2000. Hacia un nuevo concepto de extensión. San José, CR, ANEAF.
+
+________. 2002. Tendencias, actores y factores de un sistema de innovación
+  tecnológica en agricultura. Guácimo, CR, ANAEAF-EARTH.
+
+Solórzano, N; Zeledón, JM. 2008. Manual de extensión agropecuaria: enfoque
+   de agrocadenas. San José, CR, MAG (Ministerio de Agricultura y Ganadería).
+
+
+
+
+                                                                                     MODULO 2   29
+ Módulo III
+
+
+
+
+Procesos
+de extensión
+para lograr
+
+lo planificado
+                     Introducción
+
+                        Se considera a la extensión como un proceso educativo que tiene como ob-
+                     jetivo fundamental apoyar a los productores para que puedan fortalecer sus
+                     capacidades en tres ámbitos: a) sus sistemas de producción, b) su desarrollo
+                     personal y organizacional y c) el cuidado de su entorno rural, mediante prácticas
+                     de producción amigables y medidas de protección ambiental.
+
+                        En esos ámbitos es muy importante fortalecer acciones tendientes al empren-
+                     dimiento, producción orgánica, buenas prácticas agrícolas, formación de consor-
+                     cios, cadenas de valor, autoestima, gestión, protección del ambiente, género y
+                     atención a jóvenes.
+
+                        Con el paso de los años, la extensión ha venido evolucionado de un servicio
+                     centrado en un extensionista con formación técnica agronómica, que transfería
+                     tecnología en forma individual con poca flexibilidad, a una extensión centrada
+                     en una metodología participativa de desarrollo rural y con estrategia de tra-
+                     bajo grupal, mediante la cual se procura generar tecnologías apropiadas, ser
+                     flexible en la provisión de servicios y considerar de vital importancia el cuido
+                     del medio ambiente.
+
+                        Hoy los extensionistas están de acuerdo en que los sistemas de extensión son
+                     multifuncionales y responden a tres grandes procesos que desarrollan los exten-
+                     sionistas, los productores y un conjunto de instituciones que les brindan apoyo.
+
+                         ¿Cuáles son los tres grandes procesos de extensión?
+
+                     •         Proceso 1. Transferencia de innovaciones tecnológicas y provisión de asis-
+                               tencia técnica a los productores (acompañamiento en el proceso) para facili-
+                               tarles la adopción de esas innovaciones.
+                     •         Proceso 2. Transferencia de conocimientos y competencias mediante activi-
+                               dades de capacitación.
+                     •         Proceso 3. Establecimiento de agrupaciones, redes de cooperación y con-
+                               sorcios de trabajo entre los productores, los extensionistas y las instituciones.
+
+                         Estos procesos conducen a alcanzar los objetivos y las metas propuestos por
+                     el programa de extensión; sin embargo, muchos programas de extensión en mi-
+                     nisterios de agricultura, universidades o proyectos de desarrollo continúan rea-
+                     lizando actividades aisladas, buscando métodos y tecnologías para apoyar a los
+                     productores, antes que invertir esfuerzos en administrar y optimizar sus proce-
+                     sos de extensión.
+
+
+
+
+32
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+   Un proceso de extensión es un conjunto de pasos o actividades interconec-
+tadas que producen un resultado relacionado con la adopción de una innovación
+tecnológica, la adquisición de conocimientos para solucionar problemas o el for-
+talecimiento de la interconexión organizacional.
+
+  Estos procesos no son mutuamente excluyentes, sino que se complementan
+en el desarrollo del programa de extensión.
+
+
+
+
+                           Proceso 1.                       Proceso 2.
+                        Transferencia                      Transferencia
+                       de innovaciones                  de conocimientos y
+                   tecnológicas y asistencia          competencias por medio
+                  técnica (acompañamiento               de la capacitación.
+                    en el proceso) para su
+                           adopción.
+
+
+
+
+                                Proceso 3. Establecimiento de
+                             agrupaciones, redes de cooperación y
+                               consorcio entre los productores,
+                                extencionistas e instituciones.
+
+
+
+
+La transferencia de innovaciones, la capacitación y la organización son procesos vitales para mantener
+bajo control enfermedades como la roya del café y el ojo de gallo e insectos como la broca.
+
+
+   A continuación se describen los tres procesos básicos de extensión y las acti-
+vidades o eventos que deben realizarse en cada uno de esos procesos:
+
+
+
+                                                                                                         MODULO 3   33
+                       Proceso 1. Transferencia de innovaciones tecnológicas y
+                       provisión de asistencia técnica a los productores (acom-
+                       pañamiento en el proceso) para facilitarles la adopción de
+                       esas innovaciones
+
+                                                  El objetivo básico de este proceso es apoyar a los producto-
+                                               res a resolver problemas de carácter técnico. El proceso se inicia
+                                               con la generación o identificación de innovaciones tecnológicas en
+                                               centros de investigación, universidades o compañías privadas, que
+                                               deben ser validadas en el campo para ser transferidas a los produc-
+                                               tores, por considerarse que tienen el potencial de beneficiarlos me-
+                                               diante el aumento de su producción, el mejoramiento del control
+Los centros de investigación deben generar in- de plagas y enfermedades o la agregación de valor a sus productos.
+novaciones que respondan a las necesidades de Este proceso finaliza con la adopción de la innovación tecnológica
+los productores.
+                                               por parte de los productores, por considerarla benéfica.
+
+                          Este es un proceso que se ha venido desarrollando en las últimas décadas, con
+                       el fin de llevar a los productores desde nuevas variedades de cultivos, sistemas
+                       de riego y técnicas para el control de plagas o enfermedades hasta equipos para
+                       el empaquetado o procesamiento de productos.
+
+                         Con el avance de las ciencias y la capacidad instalada para generar innovacio-
+                       nes tecnológicas, hoy este proceso es de vital importancia para los productores.
+
+                           Consideraciones por tomar en cuenta al realizar este proceso
+
+                          Durante el proceso, a los productores se les debe dar asistencia técnica,
+                       acompañándolos mediante charlas motivacionales, demostraciones, parcelas de-
+                       mostrativas, días de campo y visitas individuales y grupales, todo ello con el fin
+                       garantizar la consolidación del proceso.
+
+                           Al realizar este proceso se debe:
+
+                       •         Establecer procesos participativos
+                                 con los productores para identificar
+                                 problemas que motiven a los inves-
+                                 tigadores a generar las innovaciones
+                                 tecnológicas que realmente se re-
+                                 quieren. En estos procesos partici-
+                                 pativos también se deben tomar en Las innovaciones tecnológicas, como por
+                                 cuenta temas relacionados con la es- ejemplo la fabricación de trampas artesana-
+                                                                           les para el control de la broca, han permitido
+                                 trategia para la difusión y la evaluación disminuir el uso de insecticidas y mejorar la
+                                 de la adopción con los productores. calidad del grano.
+
+ 34
+       Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+    •         Tomar en cuenta que los problemas y las necesidades de los productores
+              no siempre son de índole tecnológica. El desarrollo de liderazgo, organiza-
+              ción, financiamiento, motivación y autoestima no se puede resolver única-
+              mente con innovaciones tecnológicas.
+    •         Considerar que la asistencia técnica puede ser brindada en otras activida-
+              des de producción que están realizando los productores en otros cultivos,
+              como por ejemplo fertilización, uso de semillas mejoradas, fungicidas, in-
+              secticidas y prácticas culturales.
+
+
+         Proceso 1. Transferencia de innovaciones tecnológicas y provisión de
+         asistencia técnica a los productores (acompañamiento en el proceso)
+                   para facilitarles la adopción de esas innovaciones.
+
+Planificación de la trans-   Metodologías, técnicas y           Coordinación interinsti-       Evaluación de los
+ ferencia de la innova-    actividades por utilizar en el      tucional para consolidar           resultados
+    ción tecnológica        proceso de la transferencia        la adopción de la innova-
+                                  de innovaciones                   ción tecnológica
+                                   tecnológicas
+•       Determine si el          •   Inicie la estrategia con  •   Identifique institu-    •    Centrarse en el
+        problema encon-              una charla motivacional       ciones que puedan            proceso de adop-
+        trado se resuelve            a los productores sobre       apoyar en el proceso         ción de innovacio-
+        con una innovación           las bondades de la inno-      de adopción de la            nes tecnológicas
+        tecnológica.                 vación tecnológica.           innovación tecnológi-        para verificar los
+•       Valore si se requie-     •   Identifique productores       ca de acuerdo con sus        resultados alcanza-
+        re una innovación            que quieran probar la         capacidades.                 dos y verificarlos.
+        tecnológica.                 innovación tecnológica en •   Establezca bancos de    •    Realice encues-
+                                     sus fincas.                   semillas o indique a         tas, entrevistas y
+De necesitarse:                  •   Establezca parcelas de-       los productores como         observaciones en
+                                     mostrativas para evaluar      conseguir la inno-           el campo.
+•       Identifique qué insti-       los resultados.               vación tecnológica      •    Determine el nú-
+        tución tiene o puede     •   Utilice escuelas de           (semilla).                   mero de producto-
+        generar la innova-           campo para generar co-    •   Ofrezca a los produc-        res que adoptaron
+        ción tecnológica.            nocimientos acerca de la      tores apoyo para la          la innovación
+•       Desarrolle una               innovación tecnológica.       adopción de la inno-         tecnológica y de-
+        estrategia para          •   Convoque a los produc-        vación tecnológica.          sarrolle un gráfico
+        llevar la innovación         tores a una demostra-                                      para mostrar los
+        tecnológica a los            ción de resultados.                                        resultados.
+        productores.             •   Utilice la promotoría ru-                             •    Verifique los resul-
+•       Integre un equipo de         ral (de campesino a cam-                                   tados de acuerdo
+        investigadores y pro-        pesino) para difundir la                                   con los objetivos y
+        ductores que lleve la        innovación tecnológica.                                    metas propuestos.
+        innovación tecnoló-      •   Utilice medios impresos
+        gica a las fincas.           como posters, carteles,
+                                     boletines y folletos con
+                                     resultados y recomenda-
+                                     ciones sobre el compor-
+                                     tamiento de la innova-
+                                     ción tecnológica.
+
+
+
+                                                                                                     MODULO 3          35
+                     Proceso 2. Transferencia de conocimientos y competen-
+                     cias mediante la capacitación
+
+                         Partiendo del hecho de que los
+                     problemas de los productores no
+                     pueden ser todos resueltos con in-
+                     novaciones tecnológicas, el exten-
+                     sionista dispone del proceso de ca-
+                     pacitación, que tiene como objetivo
+                     llevar conocimientos a los producto-
+                     res con de fin que les ayude a solu-
+                     cionar problemas relacionados con
+                     organización, tendencias de merca-
+                     dos, desarrollo de liderazgo y autoes-
+                     tima, globalización, desarrollo sostenible y enfoque de género, entre otros aspectos.
+
+                        Las deficiencias de conocimientos pueden variar de un grupo de productores
+                     de una región a otra y pueden ir desde el analfabetismo hasta el desconocimien-
+                     to de temas vitales para el desarrollo personal de los productores y su entorno.
+
+                       Consideraciones por tomar en cuenta al realizar un proceso
+                     de capacitación
+
+                        A diferencia de los niños que aprenden en un enfoque vertical denominado
+                     pedagógico, los adultos aprenden en un enfoque horizontal, compartiendo cono-
+                     cimientos, el cual se basa en los siguientes principios:
+
+                         Principios generales de la andragogía
+
+                     •         Horizontalidad. Por sus experiencias previas, los adultos están en capa-
+                               cidad de compartir conocimientos entre ellos y con los extensionistas en
+                               situación de aprendizaje, aprenden al respetarse mutuamente y valoran la
+                               experiencia de cada uno en un proceso educativo de continuo enriqueci-
+                               miento y retroalimentación.
+
+
+
+
+                     La mejor aula del productor es la finca.
+
+
+36
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+•         Participación. Es la capacidad que tiene el adulto para expresar sus
+          sentimientos, aportar sus ideas y planes de trabajo como una actividad
+          constructiva de interacción y confrontación de ideas y experiencias en
+          forma constante y permanente entre él y los facilitadores.
+
+   Si desea que sus actividades de capacitación sean más efectivas, tome en cuen-
+ta las siguientes cuatro prácticas:
+
+    1. Conozca el contexto en que desen-       2. Capacite para resolver problemas.
+       vuelve el participante.
+
+    3. Tome en cuenta sus experiencias         4. Genere situaciones de aprendiza-
+       previas.                                   je reales en fincas o empresas o
+                                                  proyectos.
+
+
+
+     Factores que afectan el aprendizaje de los productores
+
+•         No entienden el lenguaje utilizado para enseñarles, ya que no es el apropiado.
+•         No se sienten cómodo actuando en el grupo.
+•         No tienen confianza para preguntar.
+•         No tienen los medios para aplicar lo aprendido.
+
+     ¿Qué conocimientos se van a llevar a los productores?
+
+    El proceso de llevarles cono-
+cimientos a los productores se
+inicia con la definición de los obje-
+tivos de aprendizaje que el exten-
+sionista se plantea. Estos objetivos
+deben ser:
+
+   1. Claros: No deben pro-
+piciar una doble interpreta-
+ción ni ser redundantes. Su
+comprensión debe producirse
+desde la primera vez que los Los procesos participativos son vitales para la transferencia de
+lean los capacitadores o estu- conocimientos.
+diantes. El verbo debe expresar
+con exactitud el objetivo de
+aprendizaje que se espera que alcance el productor.
+
+
+
+
+                                                                                                MODULO 3   37
+                        2. Alcanzables: Se deben ajustar a la realidad objetiva de los productores,
+                     a sus capacidades, potencialidades, nivel de conocimientos previos y condiciones
+                     del medio en el que se va a generar el aprendizaje.
+
+                       3. Evaluables: Deben posibilitar la medición y valoración del resultado
+                     previsto. Deben contener el criterio de evaluación para que los estudiantes co-
+                     nozcan lo que se espera de ellos.
+
+                       Los objetivos educacionales tienen el potencial para generar un cambio de
+                     conducta entre los productores en tres dimensiones:
+
+
+                        Dimensión              Habilidad                                 Resultado
+
+                        Cognitiva              Conocer               Aumentar conocimientos
+                        Psicomotriz            Hacer                 Poner en práctica lo aprendido
+                        Afectiva               Pertenecer            Tomar posición de acuerdo a principios y valores
+
+
+                        Estas tres dimensiones interactúan de manera sucesiva y de esta interacción
+                     se obtiene el aprendizaje. Para cada dimensión tienen que ser programados ob-
+                     jetivos, contenidos, situaciones de aprendizaje y medios de evaluación.
+
+                        Los objetivos educacionales deben formar parte de un modelo que debe:
+
+                         Planear              Organizar                 Dirigir             Coordinar                Evaluar
+                      Plantear          Proponer activida-         Liderar el           Establecer rela-           Verificar el
+                      objetivos y       des de aprendizaje         proceso de           ciones entre los           logro de los
+                      metas                                        capacitación         involucrados en            objetivos
+                                                                                        el programa                propuestos
+
+
+
+                        Lo anterior nos lleva a plantearnos el esquema básico propuesto por Hilda
+                     Taba, que consiste en utilizar una forma simple y útil de organizar y representar
+                     los diferentes componentes de la planificación de las actividades de capacitación
+                     de la siguiente manera:
+
+
+
+
+38
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+          Nombre del curso, lugar y fecha:
+          Descripción general:
+
+
+          Objetivos generales:
+          Perfil de los participantes:
+          Certificado por obtener:
+          Evaluación:
+          Módulos:
+
+          Objetivos específicos        Contenidos         Situaciones de aprendizaje          Evaluación
+
+           				
+           				
+
+           El modelo instruccional permitirá generar el programa del curso.
+
+            Proceso 2. Transferencia de conocimientos y competencias
+                      mediante actividades de capacitación.
+
+Planificación de las activi-    Metodologías, técnicas y            Coordinación              Evaluación de los
+  dades de capacitación        actividades a utilizar en el       interinstitucional             resultados
+                                proceso de capacitación
+•   Conozca el contexto        •   Determine qué técnica      •   Identifique institucio- •     Establezca una
+    en que se desenvuel-           se va a requerir para          nes, como univer-             base de datos con
+    ve el participante.            transferir competen-           sidades, centros de           los productores
+•   Identifique, en con-           cias a los productores.        investigación u ONG,          que han recibido
+    junto con los produc-      •   Utilice una charla para        que puedan aportar            capacitación.
+    tores, los problemas           transferir información         técnicos para capa-     •     Compruebe si los
+    por resolver o la              rápida sobre un tema           citar productores en          productores están
+    situación que se tiene         específico.                    diferentes áreas.             aplicando lo apren-
+    que mejorar.               •   Utilice un curso cuando    •   Capacite los técnicos         dido con encuestas
+•   Capacite para resol-           los productores tengan         para que actúen como          y observaciones di-
+    ver problemas.                 que aprender sobre             facilitadores.                rectas en el campo.
+•   Tome en cuenta que             un procedimiento o el      •   Desarrolle medios im- •       Evalúe los resulta-
+    el aula del productor          control de una plaga o         presos como posters,          dos de la capaci-
+    es la finca o su uni-          enfermedad.                    carteles, boletines y         tación en forma
+    dad de producción;         •   Utilice un taller o un         folletos para reforzar        integral, evaluando
+    por lo tanto, realice la       grupo focal cuando             los conocimientos             los conocimientos
+    capacitación en fincas         se desee generar un            brindados en los              adquiridos por los
+    de los productores o           producto final, como           cursos.                       productores, el
+    de instituciones, em-          un reglamento o un         •   Ofrezca a los pro-            evento de capacita-
+    presas o proyectos.            plan de control de una         ductores apoyo para           ción y los extensio-
+•   Utilice la experiencia         enfermedad.                    la aplicación de los          nistas o técnicos.
+    previa de los produc-                                         conocimientos en
+    tores para construir                                          sus unidades de
+    nuevos conocimientos.                                         producción.
+
+
+
+                                                                                                  MODULO 3        39
+                         Buenas prácticas al establecer acciones de capacitación
+
+                     •         Establecer los programas de capacitación partiendo de las necesida-
+                               des de los productores. El aprendizaje se inicia cuando un productor
+                               es capaz de identificar una situación-problema y las causas que la
+                               originan.
+                     •         Tomar en cuenta que los productores aprenden mejor en ambientes par-
+                               ticipativos en que se intercambian conocimientos para solucionar proble-
+                               mas que requieren atención inmediata en sus parcelas.
+                     •         Capacitar, no para repetir los conocimientos, sino para obtener conoci-
+                               mientos y aplicarlos en la solución de problemas.
+                     •         Proporcionar oportunidades de capacitación no solo en cuanto a la-
+                               bores de producción y venta de productos, sino también en campos
+                               relacionados con la práctica de valores y el desarrollo de la autoestima,
+                               la confianza y el compromiso, todo lo cual se requiere para un mejor
+                               desarrollo personal.
+
+                     Proceso 3. Establecimiento de agrupaciones, redes de
+                     cooperación y consorcios entre los productores, los ex-
+                     tensionistas y las insti-
+                     tuciones
+
+                        Un tercer proceso de exten-
+                     sión está constituido por acciones
+                     que no pueden ser solucionadas
+                     ni con transferencia de tecnología
+                     ni con capacitación, porque está
+                     relacionado con el desarrollo de
+                     sinergias entre productores, técni-
+                     cos, extensionistas e instituciones, La sinergia entre los diferentes actores que apoyan a los pro-
+                     esto con el fin de formar grupos, ductores logra fortalecer los procesos organizativos.
+                     redes de cooperación o consor-
+                     cios mediante los cuales fortalecer las acciones que se realizan con los produc-
+                     tores y en sus entornos.
+
+                            La asociatividad es un mecanismo de cooperación entre individuos,
+                         organizaciones o empresas que voluntariamente deciden participar en un
+                              esfuerzo conjunto para el cumplimiento de un objetivo común.
+
+                        La asociatividad nos permite aprovechar oportunidades relacionadas con el
+                     acceso a mercados, servicios financieros, asistencia técnica y ayuda para incre-
+                     mentar la capacidad de negociar, entre otras.
+
+
+
+40
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+  Consideraciones para el fortalecimiento de la organización de
+productores
+
+  Para crear una organización o fortalecer las organizaciones existentes se
+requiere aplicar al menos las siguientes buenas prácticas de extensión (BPE):
+
+1.       Plantear un proyecto que sirva como punto de partida y orientación de la
+         red o consorcio.
+2.       Verificar que los interesados estén en condiciones de poder participar,
+         tomando en cuenta para ello las restricciones y la naturaleza de sus
+         actividades.
+3.       Definir los requisitos para adherirse a la red o consorcio, entre ellos los
+         aportes materiales y monetarios.
+4.       Determinar la figura legal acorde a sus necesidades y las actividades por
+         desarrollar en el futuro.
+5.       Elaborar el acta constitutiva y los estatutos, en donde se debe detallar
+         ampliamente el objeto social (las actividades que se desarrollarán en el
+         futuro) y plantear claramente los derechos de que gozan y las obligaciones
+         que asumen.
+6.       Protocolizar los documentos e inscribirlos en los registros correspondientes,
+         lo que les dará fe y legalidad.
+7.       Contar con todas las condiciones requeridas para iniciar operaciones.
+
+
+     Algunos objetivos por los cuales organizarse son los siguientes:
+
+•        Producir, comercializar y vender
+         uno o varios productos.
+•        Fortalecer la cadena de valor de            Fortalecer la organización requiere que
+         un producto.                                los productores estén dispuestos a estable-
+•        Desarrollar en forma conjunta               cer objetivos comunes, a aportar recursos
+         diagnósticos de problemas y ne-
+         cesidades.                                  físicos y financieros, a adquirir compro-
+•        Identificar innovaciones tecnológi-         misos y a sujetarse a sistemas de control y
+         cas que mejoren la productividad y          seguimiento.
+         la competitividad de una actividad
+         determinada.
+
+
+
+
+                                    Diferentes actores del territorio pueden coordinar
+                                    acciones para fortalecer la organización.
+
+                                                                                         MODULO 3   41
+                            ¿Quiénes pueden participar en la organización?
+
+                           En la formación de grupos, redes o consorcios pueden participar diferentes
+                        actores que actúan en el medio rural, tales como los siguientes:
+
+                        •         Productores y sus organizaciones de base.
+                        •         Investigadores y extensionistas de institutos nacionales de tecnología agro-
+                                  pecuaria (INTA).
+                        •         Extensionistas e investigadores de programas de extensión de ministerios
+                                  de agricultura, universidades u ONG.
+                        •         Programas de apoyo a los productores en protección de recursos naturales,
+                                  protección de cuencas, emprendimiento y agricultura orgánica, entre otras áreas.
+                        •         Extensionistas e investigadores de empresas privadas.
+                        •         Extensionistas e investigadores de organizaciones internacionales.
+
+                           Los extensionistas deben tomar en cuenta que la integración de la organiza-
+                        ción es solo la primera etapa, ya que con el paso del tiempo:
+
+                        •         Los productores tendrán que planificar el desarrollo de sus actividades conjuntas.
+                        •         Los productores deberán resolver una serie de obstáculos que requieren
+                                  un fuerte compromiso y sentido de identidad con su organización.
+                        •         La asociatividad se basa en relaciones de confianza y en el beneficio mutuo
+                                  para que los resultados se obtengan.
+                        •         La asociatividad puede propiciar la innovación, el aumento de la producti-
+                                  vidad y la competitividad.
+
+Proceso 3. Establecimiento de agrupaciones, redes de cooperación y consorcios
+    de trabajo entre los productores, los extensionistas y las instituciones.
+
+        Planificación de la              Organización para la                Coordinación                Evaluación de los
+     formación de una red o            transferencia de innova-                                             resultados
+            consorcio                     ciones tecnológicas
+•      Realice un ma-              •     Realice una reunión         •    Coordine con institu-       Evalúe la sostenibilidad
+       peo de actores que                para integrar el                 ciones del sector para      del consorcio:
+       podrían participar en             consorcio.                       apoyar la consolida-        • Capacidad de
+       el consorcio.               •     Establezca una es-               ción del consorcio.              identificar las
+•      Establezca los tér-               tructura organizativa                                             necesidades de los
+       minos de referencia               básica.                                                           productores.
+       para constituir el                                                                             • Capacidad de re-
+       consorcio.                                                                                          dacción y presen-
+•      Establezca un meca-                                                                                 tación de perfiles
+       nismo para deter-                                                                                   de proyectos.
+       minar los aportes                                                                              • Capacidad para ob-
+       de cada uno de los                                                                                  tener fondos para
+       actores.                                                                                            realizar proyectos.
+
+
+
+
+42
+        Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+  Buenas prácticas al establecer procesos de extensión
+
+  Los extensionistas deben tener en cuenta que el éxito del programa de
+extensión dependerá no de realizar actividades aisladas, sino de completar
+procesos en conjunto con los productores. Un proceso es un conjunto
+de actividades o eventos planificados, organizados, dirigidos, coordinados
+y evaluados, que se realizan en secuencia para alcanzar objetivos y metas
+establecidos.
+
+   Al transferir una innovación tecnológica a los productores, tenga en cuenta
+que esto no se ha de lograr con una charla o con una sola demostración. En
+realidad, es un proceso que inicia con la identificación de la innovación tecno-
+lógica que requieren los productores y termina con el grado de adopción de la
+innovación tecnológica.
+
+  Buenas prácticas para transferir innovaciones tecnológicas
+
+
+• Realice un diag-    • Identifique    • Motive        • Establezca      • Visite    • Evalúe
+  nóstico para de-      la institución   acerca de las   parcelas de-      fincas.     los re-
+  terminar los pro-     que tiene        bondades de     mostrativas.                  sultados.
+  blemas que tienen     la nueva         la innovación
+  los productores y     tecnología,      tecnológica.
+  si requieren una      procedimien- • Visite fincas.
+  nueva tecnología.     to o equipo.
+
+
+  Para capacitar a los productores, tome en cuenta que el proceso comienza
+con el objetivo de aprendizaje y termina cuando los productores incorporan los
+conocimientos en sus parcelas.
+
+  Buenas prácticas para capacitar a los productores
+
+• Tome en        • Ubíquese en el        • Establezca un     • Genere si-     • Evalúe los
+  cuenta cómo      contexto en que         modelo instruc-     tuaciones de     resultados de la
+  aprenden los     se va a realizar la     cional básico.      aprendizaje      capacitación en
+  adultos.         capacitación.                               dinámicas.       forma integral.
+
+
+   Para establecer una red o consorcio tome en cuenta que este proceso inicia
+con la identificación de los productores e instituciones que pueden participar
+y termina con la evaluación de la sostenibilidad de la red o consorcio.
+
+
+
+
+                                                                                                   MODULO 3   43
+                        Buenas prácticas para establecer una red o consorcio
+
+
+                    • Realice un ma-       • Establezca los    • Establezca un          • Determine         • Evalúe los
+                      peo de los acto-       términos de         mecanismo                los aspectos        logros y la
+                      res que podrían        referencia para     para determinar          que darán           sostenibilidad
+                      participar en la       constituir la red   los aportes de           sostenibilidad      de la red o el
+                      red o consorcio.       o el consorcio.     cada uno de los          a la red o al       consorcio.
+                                                                 actores.                 consorcio.
+
+
+                        Construir un proceso toma tiempo. Sin duda, es necesario realizar actividades
+                     que permitan fortalecerlo y acelerarlo, pero para lograr los resultados espera-
+                     dos, se requiere en especial crear confianza entre los productores, para lo cual
+                     se deben poner en práctica valores como la responsabilidad y la disciplina y pro-
+                     mover la comunicación y la interacción de todas las partes.
+
+
+                     Bibliografía
+
+                     Banco Mundial. 2006. Enhancing agricultural innovation: how to go beyond the
+                        strengthening of research systems. Washington, DC, US.
+
+                     ________. 2011. Agricultural Innovation Systems An Investment Sourcebook.
+                       Washington, DC, US.
+
+                     Benoit, B; Rapidel, B. 1999. Desafíos de la caficultura centroamericana. San José,
+                        CR, IICA, PROMECAFÉ, CIRAD.
+
+                     FAO (Organización de las Naciones Unidas para la Alimentación y la Agricultura,
+                       IT). 2005. Modernizing national agricultural extension systems: a practical gui-
+                       de for policy-makers. Roma, IT.
+
+                     IICA (Instituto Interamericano de Cooperación para la Agricultura, CR). 2007a.
+                        Casos exitosos en el uso de tecnologías de información y comunicación para
+                        la investigación e innovación. San José, CR.
+
+                     ________. 2007b. Conceptos, elementos de políticas y estrategias regionales
+                       para el desarrollo de innovaciones institucionales. San José, CR.
+
+                     ________. 2010. Extensión rural para el desarrollo de la agricultura y la seguri-
+                       dad alimentaria. San José, CR.
+
+
+
+
+44
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+Kaimowitz, D; Vartanián. D. 1998. Transferencia de tecnología agropecuaria en
+   Centroamérica: extensión tradicional y nuevos enfoques. San José, CR.
+
+Nieves, M. 2006. Aprendizaje y servicio solidario. Buenos Aires, AR, Ciudad Nueva.
+
+Niosi, J. 2010. Building national and regional innovation systems. Cheltenham, UK,
+   Edward Elgar Publishing Limited.
+
+Salles-Filho, S. 2007. Conceptos, elementos de política y estrategias regiona-
+    les para el desarrollo de innovaciones institucionales. San José, CR, IICA,
+    FORARGO, GFAR.
+
+Rodríguez, R. 2011. Extensión comunitaria. Revista La Calera 2(2). Managua,
+  NI, UNA (Universidad Nacional Agraria).
+
+
+
+
+                                                                                 MODULO 3   45
+  Módulo IV
+
+
+
+
+Metodologías,
+técnicas y
+actividades para
+
+consolidar
+los procesos de
+extensión
+                     Introducción
+
+                          ¿Qué es una metodología de extensión?
+
+                       Un método de extensión es una actividad de enseñanza-aprendizaje adecua-
+                     damente planificada, cuyo propósito es lograr cambios de conducta en los pro-
+                     ductores por medio de experiencias de aprendizaje.
+
+                        Una metodología de extensión es un conjunto de técnicas, actividades o pro-
+                     cedimientos específicos o tareas que se emplean con el fin de alcanzar los obje-
+                     tivos propuestos.
+
+                          Los métodos de extensión deben promover:
+
+                     1.        La comunicación en doble vía: productores–extensionistas, productores–
+                               extensionistas.
+                     2.        La participación.
+                     3.        La resolución de problemas.
+                     4.        El emprendimiento, el enfoque de género, el cuidado del medio ambiente.
+
+                        No existe un méto do mejor que otro. Su comportamiento y eficacia van a
+                     depender de la situación, la cantidad de productores y su ubicación en los terri-
+                     torios.
+
+                          Para lograr mejores resultados, se pueden combinar metodologías.
+
+                           Las metodologías de extensión son flexibles, lo que permite
+                                     adaptarlas a diferentes situaciones.
+
+                     La metodología de atención individual
+
+                       Es aquella en la que el extensionista tiene la oportunidad de trabajar con
+                     un solo productor a la vez. Permite establecer un contacto cercano con
+                                                                el productor y con esto un me-
+                                                                jor conocimiento de su actividad
+                                                                de producción y de los problemas
+                                                                que enfrenta. Debido a que los
+                                                                productores pueden beneficiarse
+                                                                en forma directa de las innovacio-
+                                                                nes tecnológicas y fortalecer sus
+
+                                                                                La atención individual ayuda a desarrollar
+                                                                                la confianza entre el extensionista y el
+                                                                                productor.
+
+
+48
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+capacidades con la capacitación directa, fácilmente se pueden convertir en
+productores líderes, hacer promotoría rural y contactar otros productores
+para establecer la técnica de campesino a campesino. Su costo de operación
+tiende a ser elevado.
+
+    Las técnicas usadas dentro de este método incluyen:
+
+•      Visitas a la finca.
+•      Consultas en la oficina.
+•      Consultas telefónicas.
+•      Consultas por correo
+       electrónico.                       A menos que el agente de extensión
+•      Campesino a campesino.
+                                          sepa cómo asegurar algún servicio
+   Estas técnicas tienden a fortale-      o resolver un problema, no estará
+cer los lazos de confianza entre los      en posición de poder ayudar al agri-
+extensionistas y los productores y
+resultan muy eficaces para intro-
+                                          cultor a hacerlo.
+ducir las nuevas prácticas y cono-
+cimientos, ya que los extensionistas
+interactúan directamente con los
+productores.
+
+   El trabajo con productores en forma individual requiere que los extensionis-
+tas tengan la capacidad técnica y la experiencia para resolver los problemas que
+le plantea el productor. Se debe tomar en cuenta que los productores cuentan
+con sus propias experiencias y a menudo han conversado con otros productores
+o han observado las parcelas de estos.
+
+
+    Recomendaciones para el trabajo en forma individual:
+
+•      La visita a la finca se debe realizar con el productor.
+•      El extensionista debe escuchar con atención y tratar de entender el punto
+       de vista del productor.
+•      Debe tratar en todo momento que el productor encuentre la solución a
+       los problemas, para lo cual lo debe guiar con una serie de preguntas.
+•      Las soluciones finales deberán ser construidas en conjunto por el exten-
+       sionista y el productor.
+•      La meta es definir con claridad las responsabilidades de cada uno en la
+       solución del problema.
+•      El extensionista deberá establecer un plan de visitas de apoyo al productor
+       en la solución del problema.
+
+
+                                                                                     MODULO 4   49
+                        Existen diversas formas de escuchar y, con base en las formas utilizadas, se
+                     puede establecer un “perfil” de la manera de escuchar de cada productor. Para
+                     lograr una comunicación más efectiva, conviene utilizar la forma de escuchar más
+                     adecuada al ambiente y al mensaje, y para seleccionarla, se deben considerar tres
+                     factores:
+
+                                  Factor                                           Característica
+                     Enfoque del mensaje                  Para entender el propósito principal de la comunicación,
+                     Definir el tipo de mensaje           es vital escuchar efectivamente. ¿Es un mensaje educativo?
+                     por compartir con los                ¿Es imperativo? ¿Es persuasivo? ¿Es informativo? Cuando
+                     productores                          entiende bien el enfoque, el productor puede adaptarse al
+                                                          propósito del extensionista.
+                     Motivación                           Cuando el productor percibe el entusiasmo del extensio-
+                     Entusiasmo para transmitir /         nista, puede responder en forma más receptiva y proactiva.
+                     recibir el mensaje
+                     Recepción del mensaje                El productor puede usar señales verbales y no verbales
+                     Señales que el productor             para manifestar que la comunicación se está realizando,
+                     escucha en forma activa              por ejemplo hacer exclamaciones y gestos, tomar apuntes
+                                                          y hacer preguntas. Cuando el productor emite las señales
+                                                          apropiadas, es más probable que la comunicación sea una
+                                                          experiencia positiva.
+
+
+
+                        La mayoría de las personas desea ser comprendida. La tendencia natural es
+                     que el extensionista tienda a ofrecer recetas basadas en su formación y ex-
+                     periencia, es decir, proyectarse en los demás. Escuchar en forma activa implica
+                     comprender la posición del productor, con lo que se logra crear confianza y
+                     favorecer la cooperación. Además, cada productor tiene su historia, la que
+                     desea compartir.
+
+                       A continuación se brindan algunas sugerencias para adquirir el hábito de la
+                     comunicación empática:
+
+                     •         Cuando se comunique con otro, primero trate de entenderlo y después
+                               intenten encontrar juntos una solución efectiva. La palabra hablada tiene
+                               una ventaja sobre la escrita: trasmite los sentimientos con mayor énfasis y
+                               claridad. Cuando se escucha, se debe tratar de oír lo que está detrás de las
+                               palabras para poder comprender a la persona.
+                     •         Reconozca que para comprender al otro deberá aprender a escuchar con
+                               la mente abierta. Evite estar a la defensiva. Algunas personas escuchan al
+                               principio con la mente abierta, pero poco a poco la mente se va cerrando
+                               y se corta la comunicación. Ello se debe a veces al miedo de que las propias
+                               razones no sean correctas. Por eso, cuando se escucha es bueno adquirir
+                               la práctica de diferir el propio juicio, hasta que el otro haya terminado de
+                               expresar sus ideas.
+
+
+50
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+•       Pregúntese si la calidad de su comunicación con las personas aporta el res-
+        peto necesario y posibilita una convivencia armoniosa. Practique el arte de
+        escuchar. No hay que tener miedo de oír a otros, aunque se traten temas
+        difíciles. Siempre es arduo escuchar y sacar lo mejor de temas profundos,
+        pero la práctica lo hace más fácil. El que es capaz de callarse para escuchar
+        a otros alguna vez aprende mucho de la vida.
+•       Escuche siempre con la idea de que está decidido a obtener alguna ventaja
+        de lo que oye con atención. Escuche para recordar; aprenda a escuchar a
+        los demás y a reflexionar después sobre lo escuchado, ya que ello permite
+        aprender mucho.
+
+    Buenas prácticas para escuchar a los productores
+
+•       Dar prueba de que se está escuchando; evitar interrupciones, excepto para
+        solicitar aclaraciones de lo que se dice; mantenerse neutral; respetar el
+        punto de vista de los otros; reunir todos los hechos y evitar criticar y
+        asumir posiciones antes de verificar todo el contexto. También se deben
+        solicitar todas las aclaraciones requeridas para entender; pedir ejemplos,
+        evidencias y razones; influir para obtener más información; repetir lo que
+        escuchó para comprobar que las personas están de acuerdo con lo que se
+        dijo; resumir los resultados y escribirlos para darles seguimiento.
+•       La comunicación en las organizaciones desempeña un papel central, ya que
+        facilita las relaciones y los compromisos entre las personas y los grupos
+        de la organización. Todo ello se lleva a cabo con cierta lógica y permanen-
+        cia, según necesidades determinadas y patrones de relación interpersonal.
+        Mirando hacia el futuro, la comunicación se orienta a apoyar procesos de
+        cambio en la organización, a mejorar la calidad o el servicio y a responder
+        a las demandas del entorno.
+•       Será responsabilidad del líder estimular la comunicación de doble vía, efec-
+        tiva y empática para guiar la organización hacia el futuro.
+
+Metodología de atención grupal
+
+   Debido al gran número de productores que requieren servicios de extensión,
+a su dispersión en un territorio rural, al alto costo de brindar esos servicios y a la
+limitada cantidad de extensionistas, no todos los productores pueden ser atendi-
+dos en forma individual. Cuando ese es el caso, el extensionista tiene como alter-
+nativa el trabajo con grupos de productores. Con esta metodología se organizan
+grupos de trabajo o se utilizan los grupos que ya se encuentran formados en las
+comunidades alrededor de las iglesias, programas de desarrollo o relaciones cul-
+turales entre grupos de familias o grupos étnicos que participan en una actividad
+de producción. El trabajo en grupo permite al extensionista utilizar mejor los
+recursos, incluidos materiales, equipo y medios de transporte.
+
+
+                                                                                         MODULO 4   51
+                        Generalmente se integran grupos de 15 a 25 productores. Su principal ventaja
+                     consiste en que permite atender un número significativo de productores sin
+                     perder la relación cercana extensionista-productor. Además, esta metodología
+                     tiende a fomentar el trabajo en grupo y a facilitar el intercambio de experiencias
+                     entre productores.
+
+                         Entre las técnicas más comunes tenemos:
+
+                     •         Charlas.
+                     •         Reuniones.
+                     •         Demostración de método.
+                     •         Demostración de resultados.
+                     •         Gira o viaje al campo.
+                     •         Cursos, talleres.
+                     •         Escuelas de campo.
+                     •         Promotoría rural.
+                                                                                Las metodologías grupales permiten entender a
+                                                                                un mayor número de productores y utilizar me-
+                       Buenas prácticas al trabajar                             jor los recursos con que cuenta el programa de
+                                                                                extensión.
+                     con grupos o familias
+
+                     •         Integre un grupo de 15 a 20 productores que tengan facilidades para
+                               reunirse por la cercanía de su ubicación geográfica y que tengan sistemas
+                               de producción, de preferencia semejantes, por ejemplo productores de
+                               cacao, frijol o café.
+                     •         Seleccione un salón comunal o la finca de uno de los productores para
+                               realizar la actividad de extensión.
+                     •         Establezca secuencias con diferentes técnicas. Por ejemplo, inicie con
+                               una charla, siga con una demostración de método y termine con una
+                               sesión de preguntas y respuestas que estimule la participación de los
+                               productores.
+                     •         Desarrolle el liderazgo entre los productores, para que tomen la inicia-
+                               tiva y se puedan reunir por cuenta propia para resolver los problemas
+                               identificados.
+                     •         Estimule en todo momento la organización del grupo, guiándolo hacia la
+                               formación de asociaciones de desarrollo o cooperativas, o fortalezca las
+                               organizaciones existentes.
+
+                         Calidad versus cantidad en el uso de los diferentes métodos
+
+                     •         La relación entre la cantidad de productores atendidos por el servicio
+                               de extensión es inversamente proporcional a la calidad del servicio.
+                               Esto se expresa por los diferentes costos, facilidades y número de
+
+
+52
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+         personas participantes en cada método. Se podría expresar por la
+         relación matemática:
+
+          •   A mayor complejidad del método = menor cantidad de participantes.
+              Por ejemplo si se va realizar una demostración de cómo hacer reno-
+              vación de tejido (poda), el tamaño del grupo debe ser pequeño.
+          •   A menor complejidad del método = mayor cantidad de participantes.
+              Por ejemplo, en una charla para informar sobre la importancia del uso
+              de fertilizantes el grupo puede ser grande.
+
+  Buenas prácticas para trabajar con asociaciones o cooperati-
+vas de productores
+
+   En muchas de las regiones en que trabajan los extensionistas existen asocia-
+ciones o cooperativas de producción. Estas organizaciones generalmente tienen
+un programa de capacitación para sus productores y, en el caso de las coopera-
+tivas, muchas cuentan con una una unidad de educación.
+
+     Existen dos formas de relacionarse con cooperativas o asociaciones:
+
+1.       Brindar un apoyo directo a
+         la cooperativa en campos en
+         que el extensionista tiene
+         competencia. Por ejemplo,
+         si en la cooperativa no se
+         aplica el control integrado
+         de plagas, el extensionista
+         puede asesorar en la imple-
+         mentación del sistema.
+
+2.       Si la asociación o coope-
+         rativa tiene un programa
+         de capacitación en control
+         integrado de plagas a los productores, el extensionista puede participar
+         apoyando en la capacitación de los productores en cómo implementar el
+         control integrado de plagas en el campo.
+
+     Buenas prácticas para trabajar con asociaciones o cooperativas
+
+•        Desde el inicio se debe establecer con mucha claridad cómo va a ser la
+         relación entre el extensionista y la asociación o cooperativa.
+•        Se recomienda al extensionista, en primera instancia, visitar la cooperativa
+         e iniciar con una reunión de presentación, para luego identificar áreas en
+         las que se puede trabajar en conjunto.
+
+                                                                                        MODULO 4   53
+                     •         Una vez identificadas las áreas de trabajo conjunto, se recomienda esta-
+                               blecer convenios de cooperación, que deben ser aprobados y refrendados
+                               por las autoridades institucionales.
+                     •         El extensionista puede formar equipos de trabajo con los capacitadores,
+                               facilitadores o extensionistas con que ya cuenta la cooperativa.
+                     •         La mayor ventaja para el extensionista de trabajar con asociaciones o coo-
+                               perativas es que puede aprovechar la organización de productores que ya
+                               existe.
+
+                       Buenas prácticas para trabajar con las autoridades de orga-
+                     nizaciones locales, instituciones gubernamentales y agencias de
+                     desarrollo
+
+                     •         Como facilitador de procesos, el extensionista debe establecer vínculos
+                               con organizaciones e instituciones en el territorio en que trabaja.
+                     •         Para desarrollar el programa de extensión, es importante lograr el apo-
+                               yo de: a) autoridades locales, grupos comunitarios organizados y líderes
+                               de diversos sectores; b) funcionarios de los ministerios de agricultura;
+                               y c) organismos internacionales.
+                     •         La misión del extensionista debe incluir lo siguiente: a) presentar su pro-
+                               grama de trabajo, b) identificar puntos en los que se pueda lograr apoyo
+                               mutuo de todos los involucrados para el desarrollo de los programas, y
+                               c) establecer compromisos de trabajo hacia el futuro.
+                     •         La meta es no duplicar esfuerzos, sino complementar el trabajo para lograr
+                               mejores resultados.
+                     •         Tanto en la comunidad como en los ambientes institucionales locales, los
+                               agentes de extensión deben invertir tiempo en el desarrollo de una red de
+                               relaciones que les permita lograr los mayores efectos e impactos mediante
+                               su programa de extensión.
+
+                     Métodos masivos de atención a productores
+
+                        Con estos métodos se puede llegar a gran número de productores con
+                     mensajes, consejos e informaciones útiles no solo para el mejoramiento de sus
+                     sistemas de producción, sino para su desarrollo personal. Su costo unitario es
+                     muy bajo.
+
+                         Entre las técnicas más utilizadas están:
+
+                     •         Medios impresos: pósters, carteles, boletines, folletos y trípticos.
+                     •         Programas de radio.
+                     •         Telefonía celular.
+                     •         Nuevas tecnologías de la información y la comunicación (TIC).
+
+
+54
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+    Pósters, carteles, boletines, folletos y trípticos
+
+   Estos medios impresos se emplean para establecer una combinación de pala-
+bras, dibujos, fotografías y esquemas que permitan llevar información, noticias y
+mensajes de interés a los productores.		
+   Las siguientes son algunas buenas prácticas de exten-
+sión (BPE) para la elaboración y el uso
+de medios impresos:
+                                                  A pesar de su amplio uso en los
+•        Considerar el nivel educativo y          programas de extensión, hoy se
+         el índice de alfabetización de los       debe evaluar la idoneidad de su
+         productores para aprovechar me-          utilización, debido a los altos costos
+         jor el medio impreso.
+•        Los medios escritos deben usarse         de su elaboración, diagramación y
+         como apoyo a un programa más             publicación.
+         amplio, ya que motivan y ayudan a
+         mantener el interés en un tema.
+•        Para su producción se debe utilizar        papel y otros materiales recicla-
+         bles.
+•        Se recomienda aprovechar reuniones, eventos, ferias y celebraciones
+         religiosas para distribuir o desplegar los medio escritos.
+
+    Programas de radio
+
+   La forma tradicional de realizar extensión para llegar a una gran cantidad
+de productores es mediante la radio. Por su penetración y costo, la radio sigue
+siendo una excelente alternativa para llevar información y conocimientos a los
+productores en zonas rurales.
+
+    Tres BPE para el uso de la radio son las siguientes:
+
+•        Utilizar emisiones abiertas. Transmitir mensajes, programas o noticias
+         con información hacia todos los productores de la comunidad en diferen-
+         tes horas del día.
+•        Transmitir programas regulares de audición regular. Transmi-
+         tir programas radiofónicos hacia un grupo determinado todos los días y a la
+         misma hora, con el fin de enviar mensajes, noticias e informes entre otros.
+•        Realizar campañas de extensión. La aparición de plagas, en-
+         fermedades u otros problemas relacionados con la vida rural amerita
+         el desarrollo de mensajes cortos dirigidos a los productores en forma
+         persistente, con el objetivo de ayudarles a minimizar o controlar de-
+         terminado problema. Los mensajes, centrados en un tema específico
+         muy bien definido y atractivo para los productores, se deben difundir
+         durante períodos breves (meses).
+
+                                                                                        MODULO 4   55
+                             En el ámbito de la extensión, la radio puede ser un instrumento que
+                             contribuya a mejorar los procesos de transferencia de innovaciones
+                                  tecnológicas, capacitación y fortalecimiento organizacional.
+
+                         Telefonía celular
+
+                        En los últimos años la telefonía móvil (celular) se ha convertido en un medio
+                     de comunicación económico y accesible para los productores en las zonas ru-
+                     rales de América Latina y el Caribe. El uso de la telefonía celular reduce la “dis-
+                     tancia” que existe entre extensionistas y productores, lo que permite consolidar
+                     redes sociales en las áreas rurales.
+
+                         Las siguientes son dos BPE para el uso de la telefonía rural entre los productores:
+
+                     •         Utilizar la telefonía celular para coordinar entre productores y extensio-
+                               nistas reuniones de trabajo y vistas al campo.
+                     •         Enviar mensajes de texto para recordar épocas de siembra, aplicación de
+                               fertilizantes, precios de los productos y prácticas culturales dependiendo
+                               de la fenología de los cultivos.
+
+                         Uso de las nuevas TIC
+
+                       Las nuevas TIC han permitido el surgimiento de una nueva forma de realizar
+                     programas de extensión. En los últimos años, la disposición de materiales di-
+                     dácticos por medios digitales para ser utilizados en programas de capacitación
+                     con extensionistas, productores, agroempresarios y docentes ha aumentado
+                     considerablemente.
+
+                   Gran cantidad de materiales se encuentra a disposición on-line, en discos
+                 compactos (CD) o en formatos digitales. Al mismo tiempo los costos de co-
+                 municación han ido bajando, mientras que facilidades, como los centros de
+                                                    educación a distancia, las computadoras
+                                                    personales, los café Internet y la telefo-
+         Se entiende por e-extensión aque- nía celular, han invadido las zonas rurales.
+         llas tareas de extensión rural en Estas condiciones han permitido el sur-
+                                                    gimiento de la e-extensión como un
+         las que se usan TIC para desarro- nuevo mecanismo para la capacitación e
+         llar acciones de capacitación en interconexión de los diferentes profe-
+         forma virtual y a distancia.                sionales y productores que se encuen-
+                                                     tran en las zonas rurales y urbanas de
+                                                     América Latina y el Caribe.
+
+
+
+56
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+  Para los programas de extensión, la educación a distancia o e-learning se
+convierte en una excelente oportunidad para mantener actualizados a los
+extensionistas.
+
+     Criterios para seleccionar un método de extensión
+
+   A la hora de operacionalizar el programa de extensión, los extensionistas
+deben determinar el número de productores que participarán en el programa,
+su ubicación, su grado de organización, los medios de transporte y su capacidad
+de producción. Una vez que se determinen la características de los produc-
+tores que van a ser atendidos, los extensionistas disponen de metodologías,
+técnicas y actividades para desarrollar el programa con el método individual,
+los métodos grupales y los métodos masivos. Algunos criterios a tomar en
+cuenta son:
+
+1.        El tipo de productor al que está dirigido el programa: pequeños, medianos,
+          grandes.
+2.        Localización de los productores.
+3.        Relación costo-beneficio.
+4.        Procesos que se van a desarrollar en el programa de extensión.
+5.        Recursos disponibles para implementar el programa.
+
+             Métodos y técnicas de extensión disponibles para
+                           consolidar procesos
+
+
+     Metodología de extensión                                  Técnicas
+1.    Atención individual al      •   Visita a la finca
+      productor                   •   Consulta telefónica
+                                  •   Visita a oficina del extensionista
+                                  •   Consulta por correo electrónico
+                                  •   Campesino a campesino
+2. Atención a grupos de           •   Charla
+   productores                    •   Reunión
+                                  •   Demostración de método
+                                  •   Demostración de resultados (días de campo)
+                                  •   Visita a otras fincas
+                                  •   Curso
+                                  •   Grupo focal, taller
+                                  •   Escuela de campo
+3. Atención a productores con     •   Póster, cartel, folleto, panfleto
+   medios masivos                 •   Programa de radio
+                                  •   Telefonía celular
+
+
+
+
+                                                                                       MODULO 4   57
+                        Las metodologías con sus técnicas, actividades y situaciones de aprendizaje
+                     permiten cumplir con los objetivos y metas establecidos en el proceso de ex-
+                     tensión relacionados con transferir innovaciones tecnológicas para mejorar la
+                     productividad y competitividad, capacitar en temas específicos, integrar redes y
+                     consorcios y evaluar los resultados.
+
+                        En los procesos andragógicos, lo más importante es que los participantes
+                     construyan por sí mismos el conocimiento mediante experiencias significativas
+                     que les permitan posteriormente hallar soluciones creativas a los problemas de
+                     la cotidianidad. Asimismo, es importante que el facilitador considere los diferen-
+                     tes tipos de inteligencias (múltiples y emocionales) y promueva estrategias de
+                     aprendizaje que fortalezcan y estimulen la creatividad en todos sus ángulos.
+
+                        Adicionalmente, todos los procesos de aprendizaje deben proporcionar a los
+                     participantes herramientas para fortalecer su autoestima, su liderazgo, el trabajo
+                     en equipo, la resolución de conflictos y la armonía social. Además, conocer sobre
+                     la estructura y funcionamiento del cerebro, la definición de la inteligencia y los
+                     investigadores que han tratado estos temas les permite a los facilitadores contar
+                     con conocimientos más significativos acerca de la seriedad de su labor. Su reto
+                     será diseñar estrategias que les permitan promover procesos de enseñanza-
+                     aprendizaje que contemplen el aprendiente como un todo, capaz de asimilar no
+                     solo conocimientos, sino también actitudes y aptitudes para el bienestar perso-
+                     nal, familiar y comunal.
+
+                     Técnicas de extensión disponibles
+
+                        Si bien es cierto que las charlas, las reuniones y los cursos tienen la impor-
+                     tante misión de ofrecer conocimientos a los productores y generar la discu-
+                     sión y el intercambio de ideas, ello no es suficiente para lograr cambios sig-
+                     nificativos en los productores. Por esta razón, el extensionista deberá estar
+                     preparado para emplear una serie de técnicas que pongan al productor en
+                     contacto con innovaciones tecnológicas y nuevos conocimientos que puedan
+                     mejorar sus unidades de producción. A continuación presentamos algunas
+                     de las técnicas para apoyar a los productores en los procesos de extensión.
+                                                                  Se considera que si estas técnicas
+                                                                  se seleccionan de acuerdo con la
+                                                                  audiencia y se planifica con cuida-
+                                                                  do, tendrán mayor impacto entre
+                                                                  los productores.
+
+
+
+                                                                               Las charlas motivan a los productores a involucrarse
+                                                                               en el programa.
+
+
+58
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+     La charla
+
+   Es una actividad educativa grupal que puede ser ofrecida en un salón comunal, una
+escuela o en la finca de un productor que tiene como objetivo informar, sensibilizar y
+motivar a los productores sobre un tema específico relacionado con la producción,
+el control de enfermedades o el cuidado del medio ambiente, entre otros.
+
+     Pasos para realizar una charla
+
+     Antes de la charla
+
+1.        Seleccionar el mensaje que se quiere llevar a los productores.
+2.        Definir los productores a los que se les llevará el mensaje.
+3.        Fijar el lugar, el día y la hora.
+4.        Realizar la convocatoria y confirmar la asistencia.
+5.        Elegir las estrategias o ayudas didácticas y audiovisuales.
+
+     Durante la charla
+
+1.        Iniciar con un registro de los asistentes.
+2.        Crear un ambiente de confianza con la presentación de los participantes y
+          el facilitador.
+3.        Presentar el tema con ayudas audiovisuales.
+4.        Propiciar una amplia participación de los productores mediante preguntas
+          o comentarios.
+
+     Buenas prácticas al organizar y presentar charlas
+
+  ¿Por qué tener a un grupo de productores sentados mientras el extensionista
+habla 60 o más minutos?
+
+     La respuesta a esta pregunta nos lleva a las buenas prácticas:
+
+1.        Aclare el objetivo de la charla. Piense en lo que se desea que los
+          productores hagan una vez que estén de regreso en sus parcelas:
+          aplicar un producto, realizar una nueva práctica cultural o cambiar un
+          comportamiento.
+2.        Una vez que se ha determinado el objetivo, toda la presentación debe ir
+          enfocada a conseguir que los productores alcancen el objetivo.
+3.        Obtenga toda la información relevante sobre el tema para presentársela a
+          los productores como fotografías, videos y ejemplos o casos reales.
+4.        No abrume a los productores con tablas abstrusas repletas de cifras, o con
+          datos estadísticos que pocos entienden.
+5.        Simplifique las tablas para brindar solo los datos más relevantes,
+
+                                                                                         MODULO 4   59
+                               sustitúyalas por gráficos fáciles de interpretar y, sobre todo, use ejem-
+                               plos. Los productores entienden mejor una metáfora, o una historia,
+                               que una cifra.
+                     6.        Explique a los productores qué se espera que hagan. Si desea que apli-
+                               quen un producto para combatir una plaga, explíqueselo. Si quiere que
+                               participen en un proyecto, invítelos. Si desea que abandonen un hábito
+                               nocivo al aplicar un plaguicida, dígaselo.
+                     7.        Distribuya una hoja, un plegable o un folleto con un resumen de lo presen-
+                               tado en la charla.
+                     8.        Póngase a disposición de los productores para aclararles dudas.
+
+
+                          El grupo focal
+
+                          ¿Qué es un grupo focal?
+
+                         Es una técnica grupal participativa para obtener información, imágenes
+                     y conceptos de los productores acerca de una situación, problema o ne-
+                     cesidad. Se basa en la premisa de que una muestra de productores repre-
+                     senta a nivel micro lo que sucede a nivel macro entre los productores de
+                     una comunidad.
+                                                                                En la práctica un grupo focal es
+                                                                             una reunión para analizar un tema
+                                                                             específico con preguntas orienta-
+                                                                             doras propuestas por los exten-
+                                                                             sionistas o los técnicos. Durante la
+                                                                             reunión se procura que los produc-
+                                                                             tores discutan, identifiquen y siste-
+                                                                             maticen, desde su punto de vista y
+                                                                             su experiencia, una serie de pro-
+                                                                             blemas y necesidades que les afec-
+                                                                             ta. Los productores también deben
+                     El grupo focal estimula a los productores a identificar
+                                                                             proponer alternativas de solución
+                     necesidades y problemas y proponer alternativas de      o mejoramiento a los problemas o
+                     solución.                                               necesidades encontradas.
+
+
+                          Pasos para realizar un grupo focal
+
+                          1.    Selección de los participantes
+
+                        En el medio rural existen diferentes grupos con los cuales se puede utilizar
+                     la técnica de la reunión participativa o el grupo focal para identificar problemas
+
+
+60
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+y necesidades, así como proponer alternativas de solución a los problemas y
+necesidades identificadas. Algunos de estos grupos son:
+
+•        Productores de un cultivo específico, como por ejemplo productores de
+         café, frijol o cacao.
+•        Grupos de mujeres emprendedoras.
+•        Jóvenes rurales.
+•        Líderes comunales.
+•        Investigadores, técnicos y extensionistas.
+
+    2.   Actividades de logística
+
+   Se debe definir al menos las siguientes actividades: especificar los objetivos;
+proceder a identificar un grupo de entre 10-15 productores; fijar el lugar, la hora
+y la fecha; realizar la convocatoria y confirmar la asistencia.
+
+    3.   Preparación de preguntas orientadoras
+
+  Con el fin de orientar la discusión grupal, el extensionista procede a elaborar
+una serie de tres o cuatro preguntas que permitan estimular la discusión. Estas
+preguntas deben ser concretas e ir directamente al tema que se quiere indagar,
+de lo general a lo específico.
+
+    4.   Desarrollo de la reunión
+
+  Se recomienda seleccionar un sitio donde los participantes se sientan bien y
+no estén sometidos a presiones de grupos en conflicto o superiores jerárquicos.
+También se sugiere:
+
+•        Ubicar a los participantes en forma de “U” o en círculo, formaciones que
+         permiten al máximo la interacción.
+•        Disponer de pizarras, fichas, marcadores, etc. para que los productores,
+         líderes o técnicos tengan
+         la oportunidad de expre-
+         sar sus ideas en forma es-
+         crita, con dibujos, planos,
+         esquemas o maquetas.
+•        Resumir los aportes de
+         los productores en un re-
+         porte final, lo que es vital
+         para dar seguimiento y
+         evaluar los resultados del
+         grupo focal.
+
+
+                                                                                      MODULO 4   61
+                          5.    Selección del moderador del grupo focal
+
+                       Es importante que el moderador, ya sea el mismo extensionista, un técnico o un
+                     productor, participe de la planificación del grupo focal desde su inicio, para que esté
+                     enterado de todos los detalles. Algunas de las funciones del facilitador son:
+
+                     •         Motivar a los productores a participar.
+                     •         Mantener la discusión en el tema previamente determinado.
+                     •         Evitar que uno o dos productores monopolicen la discusión.
+                     •         Hacer resúmenes de lo discutido cada cierto tiempo.
+                     •         Permitir que los productores expresen sus ideas por escrito o con dibu-
+                               jos mediante pizarras, papeles, marcadores de colores y otros materiales.
+
+                        Se puede integrar un equipo de facilitación con dos o tres personas de la si-
+                     guiente manera: un extensionista que aclare dudas técnicas, un facilitador encar-
+                     gado de estimular y moderar la discusión y un relator para resumir, redactar y
+                     reportar lo discutido por el grupo.
+
+                          Buenas prácticas al realizar un grupo focal
+
+                     •         Seleccionar a los productores de acuerdo con el tema por analizar.
+                     •         Elaborar una guía de trabajo que incluya el objetivo de orientar al grupo
+                               focal, las preguntas orientadoras y el tiempo disponible para la discusión
+                               y presentación de resultados.
+                     •         Explicar a los participantes qué es un grupo focal y qué es lo que se es-
+                               pera de ellos.
+                     •         Asegurarse de que cada uno de los participantes tenga la oportunidad de
+                               expresar sus opiniones.
+                     •         Integrar, al terminar el grupo focal, un comité que se encargue de elabo-
+                               rar el informe de la actividad, en el que se deben incluir las necesidades
+                               o problemas identificados y las alternativas de solución.
+                     •         Establecer un mecanismo de seguimiento y evaluación de los acuerdos alcanzados.
+
+                          Errores más comunes al realizar grupos focales
+
+                       Existe una serie de errores que comprometen los resultados que se pueden
+                     obtener del grupo focal. Entre estos errores están:
+
+                     1.        Improvisación y premura. Se requiere una planificación cuidadosa para
+                               realizar un grupo focal, que incluye desde la selección de los productores
+                               hasta la planificación del evento; por lo tanto, no se puede improvisar.
+                               Una vez reunidos los productores, se debe tomar en cuenta que los
+                               procesos participativos toman tiempo y, por lo tanto, no se pueden apre-
+                               surar las conclusiones o dejar temas poco claros o inexplicados.
+
+62
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+2.      Superficialidad y falta de compromiso.Tome en cuenta que los producto-
+        res esperan un proceso en que se fijen objetivos y se generen resultados
+        que beneficien a los productores. Si no se cumple con este proceso, la
+        credibilidad del extensionista quedará afectada.
+3.      Imposición y manipulación. Con frecuencia los extensionistas, los técni-
+        cos o los facilitadores dejan de escuchar y aprender y, más bien, impo-
+        nen sus ideas o las ideas de un pequeño grupo. Cuando esto ocurre los
+        productores desconfían de los resultados y las probabilidades de lograr
+        cambios se minimizan.
+
+     La demostración de método
+
+    La demostración de método es una técnica importante en los procesos de ca-
+pacitación y en los de transferencia de tecnología. En ocasiones se confunde con
+la simple exhibición o presentación de hechos (ejercicios, acciones). Sin embargo,
+cuando se persiguen propósitos de aprendizaje y/o adopción, la demostración
+debe guardar coherencia con los procesos educativos.
+
+    La demostración es una actividad en que participa un extensionista o técnico
+o un grupo de ellos, quienes le muestran a uno o varios productores cómo rea-
+lizar un procedimiento; por ejemplo, cómo llevar a cabo un injerto en un cítrico,
+cómo ponerle una vacuna a un cerdo o cómo fertilizar una parcela de maíz.
+
+     Fases de una demostración
+
+1.      Preparar un esquema con los pasos y los puntos clave de la demostración.
+2.      Explicar a los productores la importancia de la nueva técnica que van a
+        aprender, poniendo énfasis en sus bondades para mejorar la producción,
+        aumentar el grado de resistencia a enfermedades o lograr una mayor
+        aceptación de un producto en el mercado.
+3.      Compartir con los productores una hoja o folleto con los principales
+        pasos de la demostración.
+4.      Efectuar la demostración paso por paso, sin prisa y respetando el siguien-
+        te esquema:
+
+ Papel del extensionista y del productor en una demostración
+
+          Papel del extensionista                      Papel del productor
+ Realiza el procedimiento y explica cada     Observa cada paso del procedimiento y
+ paso.                                       pregunta.
+ Brinda apoyo al productor cuando este       Realiza el procedimiento paso a paso con
+ realiza el procedimiento.                   el apoyo del extensionista.
+ Observa al productor realizar el procedi-   Realiza el procedimiento en forma
+ miento y lo retroalimenta.                  independiente.
+
+                                                                                        MODULO 4   63
+                         Buenas prácticas al realizar demostraciones de método
+
+                     •         Dominar el tema objeto de la demostración.
+                     •         Tener una guía escrita con los puntos clave de la demostración.
+                     •         Contar con todo el equipo y materiales para realizar la demostración.
+                     •         Establecer medidas de seguridad al utilizar equipo o manipular productos
+                               tóxicos o herramientas punzocortantes.
+                     •         Usar lenguaje sencillo.
+                     •         Compartir la guía escrita sobre el procedimiento con los productores.
+                     •         Asegurase de que cada productor tenga la oportunidad de realizar el
+                               procedimiento.
+                     •         Ofrecer apoyo a los productores para que pongan en práctica lo apren-
+                               dido en sus parcelas o proyectos.
+
+                         Demostración de resultados
+
+                        Es una técnica de extensión que tiene como objetivo mostrar a los produc-
+                     tores el comportamiento de una innovación tecnológica para que ellos mismos
+                     puedan observar y comparar los resultados de la innovación, el nuevo método o
+                     la nueva variedad en relación con lo que han venido utilizando. La demostración
+                     de resultados se puede realizar de dos formas:
+
+                         Gira o visita al campo
+
+                       Un grupo de productores se traslada a una finca o estación experimental para
+                     mostrar nuevas variedades, técnicas de cultivo o control de enfermedades que
+                     no existen en sus sistemas de producción. Esta técnica tiene mucha aceptación
+                     entre los productores, ya que permite sacarlos de su rutina y observar resulta-
+                     dos en otro ambiente.
+
+                        El productor puede acceder a la información disponible en forma directa,
+                     además de generar un intercambio inmediato de información entre productores
+                     o con otros productores.
+
+                                                                                   Buenas prácticas al realizar una
+                                                                                gira o visita al campo
+
+                                                                                   Toda salida al campo debe tener
+                                                                                objetivos definidos. Para lograr esos
+                                                                                objetivos, una visita al campo debe
+                                                                                contar con elementos didácticos y
+                                                                                aspectos de organización. Los as-
+                                                                                pectos didácticos deben responder
+
+
+64
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+a la pregunta: ¿qué van a aprender los productores durante la visita?; los aspectos
+organizativos, por su parte, deben responder a las interrogantes: ¿cuántas perso-
+nas van a ir? y ¿cómo van a desplazarse?
+
+   En el trabajo de extensión, una visita es una actividad didáctica y, como tal, debe
+ser evaluada. Aquí debemos preguntarnos: ¿qué aprendieron los productores?
+
+     Buenas prácticas al organizar giras o visitas al campo
+
+   Selección del lugar: Una vez fijado el objetivo, se debe visitar una serie de
+lugares que les ofrezcan a los productores la posibilidad de obtener en directo
+información sobre el tema solicitado. Para seleccionar el lugar se debe responder
+a las siguientes preguntas: ¿están los dueños, líderes o gerentes de la unidad de
+producción dispuestos a recibirnos?, ¿están dispuestos a darnos información?,
+¿están dispuestos a compartir información sobre los éxitos y los fracasos de la
+unidad? La unidad de producción que ofrezca las mejores condiciones será la
+seleccionada para la visita.
+
+     Buenas prácticas al implementar la visita
+
+     Los puntos más importantes que se deben tomar en cuenta en esta etapa son:
+
+1.        Determine las necesidades de aprendizaje del productor.
+2.        Estimule la participación de los productores durante la visita.
+3.        Resuma los aprendizajes obtenidos y estimule su adaptación y aplicación
+          en cada unidad de producción.
+4.        Evalúe la visita: Se espera que, como producto de la visita y el consecuen-
+          te aprendizaje asimilado por los participantes, se comiencen a generar
+          cambios en la unidad productiva del productor.
+5.        Dé seguimiento a la visita: Poco tiempo después de la visita —a las dos
+          semanas— es conveniente ponerse en contacto con los productores
+          para proporcionarles información adicional, aclarar dudas y planear nue-
+          vas visitas para observar problemas no resueltos.
+
+   En resumen, una visita al campo se debe considerar como una oportunidad
+para implementar los cambios fundamentales en las unidades de producción,
+siempre y cuando se base en las necesidades reales de los productores.
+
+     Día de demostración de resultados o día de campo
+
+   Una poderosa técnica con la que cuenta el extensionista es, sin duda alguna,
+el día de demostración o día de campo. En esta técnica, los productores tienen
+la oportunidad de atender varias demostraciones en un mismo día, en una es-
+tación experimental o una finca de un productor. Lo más importante es que los
+
+                                                                                         MODULO 4   65
+                     productores puedan com-
+                     parar resultados; por ejem-
+                     plo, comparar una parcela
+                     de maíz sin fertilizante con
+                     una parcela de maíz con
+                     fertilizante o una variedad
+                     local de bajo rendimiento
+                     con una variedad mejorada
+                     de alto rendimiento.
+
+                        Buenas prácticas al planifi-         Esta técnica es ideal para atender gran número de participantes y de-
+                     car el día de demostración de           mostrarles resultados obtenidos con diferentes variedades, distancias
+                                                             de siembra, fertilización, uso de sistemas de riego y máquinas para la
+                     resultados                              mejor producción, entre otras.
+
+                     1.        Determine las de-
+                               mostraciones de resultados que se van a compartir con los productores.
+                     2.        Coloque rótulos en cada parcela demostrativa que faciliten el aprendizaje.
+                     3.        Establezca un programa en el que se determine la secuencia de las de-
+                               mostraciones, la duración y la ruta (mapa) que se debe seguir para llegar
+                               a cada parcela demostrativa.
+                     4.        Dibuje un mapa de las estaciones en donde se van a realizar las
+                               demostraciones.
+                     5.        Recomiende cómo vestir y otro equipo necesario.
+                     6.        Establezca la dirección exacta del lugar de la demostración.
+                     7.        Realice dos tipos de acciones: organizacionales y didácticas.
+
+                          Buenas prácticas al organizar una demostración de resultados
+
+                     •         En una primera etapa, las acciones se centran al menos en: a) la selección
+                               de la finca; b) el escogimiento de los temas por parcela demostrativa;
+                               c) la selección de los extensionistas o productores que estarán en cada
+                               parcela, la elaboración del programa y el escogimiento e invitación de
+                               participantes; y d) la elaboración de ayudas didácticas y de orientación a
+                               los participantes.
+                     •         En una segunda etapa, las acciones se encaminan hacia el recibi-
+                               miento de los participantes, la organización de pequeños grupos, la
+                               asignación de guías a los grupos para seguir la ruta, la despedida de
+                               los grupos y la entrega de materiales didácticos. También se debe
+                               prever la atención y guía de autoridades e invitados especiales.
+                     •         Para que un día de demostración tenga éxito, se debe realizar un cuida-
+                               doso planeamiento de las actividades didácticas. Un día de demostración
+                               se convierte en una actividad con demostraciones múltiples y, por lo
+                               tanto, requiere una mayor coordinación.
+
+
+66
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+•      Algunas de las accio-
+       nes más importantes          El promotor o la promotora es un productor
+       que se deben realizar        colaborador, emprendedor, innovador, investigador,
+       son las siguientes: a) in-   con capacidad para comunicar y enseñar a otros
+       tegrar el equipo de ex-      productores. Tiene liderazgo en la comunidad y
+       tensionistas y produc-       participa de forma voluntaria, sin devengar salario.
+       tores que se hará cargo
+       de las demostraciones;
+                                    Se selecciona por sus deseos de superación, ánimo de
+       b) fijar un tiempo para      compartir y aporte al desarrollo comunitario.
+       cada demostración que
+       incluya preguntas y res-
+       puestas; c) establecer un
+       orden lógico-secuencial para el desarrollo de las demostraciones; y
+       d) crear un ambiente para que en cada demostración se favorezca la
+       participación.
+
+    Nuevas técnicas de extensión
+
+   La necesidad de dar más protago-
+nismo a los productores, establecer
+procesos participativos, desarrollar
+liderazgo y empoderar a los produc-
+tores para que sean capaces de re-
+solver problemas ha permitido que
+en Centroamérica se implementen
+las nuevas técnicas de la promotoría
+rural y las escuelas de campo.
+
+    Promotoría rural
+                                       La promotoría rural propicia el diálogo entre producto-
+                                       res con el fin de resolver problemas.
+   El Instituto Nicaragüense de Tec-
+nología Agropecuaria (INTA) y la
+Organización de las Naciones Unidas para la Alimentación y la Agricultu-
+ra (FAO), en el marco del Programa Especial para la Seguridad Alimentaria
+Nutricional Nacional (PESANN), han desarrollado la técnica de extensión
+denominada “promotoría”, definida como “transferencia horizontal de cono-
+cimientos, donde el promotor y promotora son los principales actores”. Se
+considera un proceso participativo basado en la metodología de educación
+popular, vinculado con el saber local y procesos tecnológicos que fortalecen
+el capital social, que mejora la gestión del conocimiento e incrementa las
+posibilidades de sostenibilidad de las inversiones.
+
+
+
+
+                                                                                                 MODULO 4   67
+                         Buenas prácticas al establecer la promotoría rural
+
+                     •         Promover el diálogo y el intercambio de experiencias entre productores.
+                     •         Evitar crear dependencia y mínimo apoyo de los técnicos externos a los
+                               productores.
+                     •         Formar redes con otros promotores para desarrollar el programa de
+                               extensión.
+                     •         Fortalecer una capacitación que impulsa a técnicos y a agricultores a ser ac-
+                               tores más proactivos, más empoderados, más investigadores y más analíticos.
+                     •         Promover procesos de innovación, capacitación y fortalecimiento
+                               organizacional.
+
+                       En esta técnica, el extensionista entrelaza y facilita el intercambio de infor-
+                     mación entre los grupos de agricultores y el promotor. Apoya la planificación y
+                     preparación de los eventos de transferencia, capacitación y organización.
+
+                         Escuelas de campo
+
+                       Las escuelas de campo para agricultores (ECA) fueron desarrolladas por la
+                     FAO a finales de la década de los ochenta en el Sureste de Asia.
+
+                       Se basan en un proceso de aprender haciendo y de haciendo para aprender,
+                     en el que los productores asumen un rol activo en la construcción de conoci-
+                     mientos para su desarrollo.
+
+                        La FAO establece en el documento “Las escuelas de campo para agriculto-
+                     res (ECAs)”, en el PESA-Nicaragua, que “una escuela de campo son grupos de
+                     agricultores y agricultoras que se reúnen semanalmente, durante todo el ciclo
+                     vegetativo de un cultivo, con el fin de compartir y valorizar el conocimiento local,
+                     adquirir nuevos conocimientos y encontrar mejores estrategias para el manejo
+                     de nuevas tecnologías”. Durante el proceso están siempre acompañados por un
+                     facilitador, persona que tiene la función de estimular el autoaprendizaje de cada
+                     uno de los participantes a través de la observación, la reflexión y el análisis de los
+                     fenómenos o procesos que ocurren en el contexto de la ECA. Aunque la mayo-
+                     ría de las ECA están vinculadas a la agricultura, también existen experiencias de
+                     ECA en los sectores pecuario y agroforestal.
+
+                         Buenas prácticas para establecer una ECA
+
+                     •         Formar grupos de 15-20 agricultores y agricultoras.
+                     •         Tomar en cuenta que el “aula” de una ECA es el campo y el “curso” en
+                               el cual participan es el desarrollo del cultivo desde la siembra hasta la
+                               comercialización del producto cosechado.
+
+
+68
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+El ciclo del cultivo genera los temas de trabajo en una escuela de campo.
+
+•         Definir los temas tratados en una ECA de acuerdo con las fases del
+          cultivo (preparación del suelo, calidad de la semilla, fertilización, manejo
+          de plagas, etc.).
+•         Incentivar a que las familias mejoren sus capacidades para entender y
+          solucionar sus problemas tecnológicos, desarrollando de esta manera
+          las capacidades necesarias para tomar decisiones fundamentadas en un
+          análisis basado en la observación y en la experimentación.
+•         Asumir como extensionista un rol de facilitador de procesos.
+•         Para su funcionamiento las ECA necesitan un facilitador técnicamente compe-
+          tente para dirigir a los miembros a través de los ejercicios prácticos. El facilitador
+          puede ser un extensionista o un graduado o graduada de una ECA (agricultores,
+          maestros rurales o promotores). Todos los facilitadores necesitan capacitación
+          para mejorar sus habilidades técnicas, de facilitación y administrativas.
+
+
+Reflexión final
+
+   Existen diferentes métodos para conso-
+lidar los procesos de extensión, cada uno                             El plan de extensión deberá estar
+con ventajas y desventajas. Es necesario                              en sintonía con los problemas en-
+que el extensionista conozca toda la gama                             contrados en los diagnósticos y con
+de métodos disponibles y sus combinacio-
+nes. De esta manera, tendrá la oportunidad
+                                                                      los objetivos y las metas del pro-
+de seleccionar los que le sean más útiles                             grama institucional de extensión.
+y de emplearlos según sus necesidades de
+comunicación.
+
+  Esta selección no se debe realizar al azar, sino con base en el tipo de
+personas con las que el extensionista desea comunicarse, el propósito de su
+comunicación, la naturaleza del mensaje que desea transmitir y los materiales
+de que dispone para ello.
+
+
+                                                                                                   MODULO 4   69
+                       El extensionista es un comunicador y un capacitador; por lo tanto, es su res-
+                     ponsabilidad conocer la metodología de comunicación. Siendo la extensión y la
+                     capacitación los métodos requeridos, no deberá haber pretextos para no cono-
+                     cer y utilizar dichos métodos.
+
+
+                     Bibliografía
+
+                     Aguilar Ávila, J; Altamirano Cárdenas, JR; Rendón Medel, R. coords. 2010. Del
+                        extensionismo agrícola a las redes de innovación rural. Chapingo, MX, Univer-
+                        sidad Autónoma Chapingo, CIESTAAM (Centro de Investigaciones Económi-
+                        cas, Sociales y Tecnológicas de la Agroindustria y la Agricultura Mundial), FAO
+                        (Organización de las Naciones Unidas para la Alimentación y la Agricultura),
+                        CYTED (Programa Iberoamericano de Ciencia y Tecnología para el Desa-
+                        rrollo), Red Iberoamericana de Indicadores de Innovación e Impacto de la
+                        Ciencia y la Tecnología en el Sector Agroalimentario.
+
+                     Blanchard, K; Randoplh, A; Grazier, P. 2006. Trabajo en equipo: tres pasos para
+                        conseguir grandes resultados. Barcelona, ES, Berrett-Koehler Publishers.
+
+                     Caliva, J. 2009. Manual de capacitación para facilitadores. San José, CR, IICA.
+
+                     Castro, J; Chirrinos, D. 2000.Transferencia tecnológica para el desarrollo rural y agro-
+                        pecuario sostenido. Huancayo, PE, Universidad Nacional del Centro del Perú.
+
+                     FAO (Organización de las Naciones Unidas para la Alimentación y la Agricultura,
+                       IT). 1998. Training for agriculture and rural development. Roma, IT.
+
+                     ________. 2006. Teaching and learning in agriculture. Roma, IT.
+
+                     ________. 2007. Guide to extension training. Roma, IT.
+
+                     ________. 2011. Buenas prácticas en el manejo de extensión en América Cen-
+                       tral. Roma, IT.
+
+                     ________. 2012. Experiencias y enfoques de procesos participativos de inno-
+                       vación en agricultura: el caso de la Corporación PBA en Colombia. Roma, IT.
+
+                     Nieves, T. 2006. Aprendizaje y servicio solidario. 2006. Buenos Aires, AR, Editorial
+                        Cuidad Nueva.
+
+                     Rodríguez, R. 1996. Metodologías de extensión agrícolas para el desarrollo sos-
+                       tenible. San Salvador, SV, IICA-Plan Internacional.
+
+
+70
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+ Módulo V
+
+
+
+
+Evaluación
+del
+programa
+
+de extensión
+                     Introducción
+
+                        Usualmente en su accionar, los sistemas de extensión van realizando una serie
+                     de actividades enmarcadas en planes, programas y proyectos, con el fin de mejo-
+                     rar las condiciones de producción, organización y cuidado del medio ambiente
+                     en que habitan los productores. En el corto, mediano y largo plazo, se establecen
+                     objetivos y metas para verificar si se lograron las metas y objetivos propuestos.
+
+
+
+
+                     El programa de extensión debe ser evaluado en forma participativa entre extensionistas y productores.
+
+
+
+                          “que los pequeños y medianos productores conozcan, analicen y
+                          adopten tecnologías apropiadas para que aumenten sus ingresos
+                         económicos, lo que les permitirá mejorar sus condiciones de vida”.
+
+                         Este objetivo lo podemos dividir en dos partes:
+
+                     •         La que se refiere a que los productores “conozcan, analicen y adopten
+                               tecnologías apropiadas para que aumenten sus ingresos económicos” es
+                               más fácil de medir en el corto plazo, ya que se puede llevar un registro
+                               en el que se establezca el número de tecnologías que conocieron y ana-
+                               lizaran y se puede determinar cuántas adaptaron y si aumentaron sus
+                               ingresos económicos.
+
+                     •         La que se refiere a “mejorar sus condiciones de vida” no se va a lograr
+                               en el corto plazo. Se deberán establecer variables, para efectuar medidas
+                               relacionadas con el índice de desarrollo humano (IDH): los impactos
+                               ocurren en el largo plazo, casi siempre cuando ya ha terminado el pro-
+                               yecto. Determinar si produjeron impactos en él implica un reto a los
+                               extensionistas y los administradores del sistema de extensión.
+
+                       Este es uno de los objetivos más comunes planteado en los programas de
+                     extensión. Al analizarlo, rápidamente nos damos cuenta de que, para comprobar
+
+72
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+si se logró o no, se requiere al menos: a) establecer las metas y los indicadores
+de logro, b) realizar las acciones previstas, y c) dar seguimiento a los logros que
+se van alcanzando (efectos), lo que se puede determinar mediante formularios
+sencillos de llenar.
+
+    Algunos de los efectos esperados de un proyecto a corto plazo incluyen:
+
+•        Aumento de la producción.
+•        Incremento del área de cultivo.
+•        Aumento de la cantidad de productores capacitados.
+•        Incremento de la cantidad de productores que aplican fertilizantes.
+
+    Tradicionalmente se ha puesto mucho interés en la medición y la evaluación
+de los efectos, pero poco se ha hecho por medir los impactos. Durante la vida
+del proyecto —y mediante diversos tipos de formularios— se llevan abundantes
+registros de datos e información, lo que conduce hacia un enfoque cuantitativo
+de las acciones, que generalmente se presentan en informes parciales y anuales
+a los superiores administrativos o los directivos de las agencias financieras o
+donantes. Así por ejemplo, se pone mucho énfasis en verificar si se cumplió lo
+que se propuso en los planes operativos. Un objetivo muy común en los planes
+operativos es “ofrecer diez talleres de capacitación a los pequeños productores
+en gestión empresarial”, y normalmente la evaluación tradicional se basa en ve-
+rificar si estos diez talleres propuestos se cumplieron. Poco o casi nada importa
+en este modelo quiénes recibieron la capacitación, cómo la aprovecharon en su
+vida cotidiana, qué tanto ha logrado incorporar en su empresa. Por lo tanto, si se
+propuso en el plan operativo anual ofrecer diez talleres y se brindaron los diez
+talleres, el objetivo está cumplido, pero el técnico estará en graves problemas si
+solo realizó por ejemplo ocho.
+
+Análisis de los impactos
+
+   La posibilidad de que se pueda medir el impacto de un proyecto, en qué grado
+y en qué dirección, en mucho va a depender del establecimiento de una infor-
+mación concreta.
+
+    Al inicio de un proyecto, si se desea determinar su impacto, se debe preguntar:
+
+•        ¿Cómo se va a determinar si las condiciones socioeconómicas (ingreso,
+         nivel de vida y nivel de salud, entre otras) del grupo meta han cambiado?
+•        ¿En caso de que por efectos del proyecto se haya dado un cambio, en qué
+         dirección se dio este cambio (positiva o negativa), en qué medida y por
+         qué causas?
+
+
+
+                                                                                      MODULO 5   73
+                     También hay que tomar en cuenta que algunos impactos, dependiendo del
+                  tipo de proyecto, pueden tardar más en manifestarse. Por lo tanto, otra pregunta
+                  clave es ¿cuándo se va realizar la evaluación: a los tres años, a los cinco años, a
+                  los diez o veinte años después de acabado el proyecto? En mucho ello va a de-
+                  pender de la naturaleza del proyecto. Un proyecto de salud, educación o riego es
+                  probable que tenga un período de gestación más largo que uno de crédito rural
+                  o extensión agrícola.
+
+                  •          ¿Quién se debe hacer cargo de medir efectos e impactos?
+                  •          ¿Quién debe realizar la evaluación del impacto?
+                  •          ¿Qué información se debe tener antes del inicio, durante y al final del
+                             proyecto?
+                  •          ¿Será necesario establecer una línea base de puntos de partida (indica-
+                             dores) previa a la ejecución del proyecto, y que se valoren los cambios
+                             producidos durante la ejecución y una vez que el proyecto haya alcanza-
+                             do su pleno desarrollo?
+                  •          ¿Qué modelo (metodología) se debe emplear para realizar la evaluación
+                             de impacto?
+                  •          ¿En qué han fallado los modelos tradicionales de evaluación?
+
+                  Sistema de seguimiento y evaluación
+
+                     El establecimiento de un sistema de seguimiento y evaluación del programa de
+                  extensión es vital para determinar en qué grado se cumplieron las metas y los
+                  objetivos propuestos. Para determinar los resultados, se hace necesario crear los
+                  instrumentos para realizar la evaluación y el seguimiento, además de un cronogra-
+                  ma de aplicación en el campo.
+
+                     El establecimiento de un sistema de monitoreo y evaluación se rige por dos
+                  principios básicos:
+
+                    Principio 1: El sistema de evaluación se establece al inicio del
+                  programa de extensión
+
+                     La evaluación se debe establecer al inicio del programa de extensión y empieza
+                  con la definición de objetivos y metas claros y la propuesta de indicadores especí-
+                  ficos y verificables para medir el logro de los objetivos.
+
+                     Una evaluación siempre involucra un juicio relativo: se parte de comparar la
+                  situación en que se encontraban los productores al iniciar el proyecto con la situa-
+                  ción en que se encuentran al final del proyecto.
+
+
+
+
+74
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+    Buenas prácticas de evaluación incluyen:
+
+•       Diseñar las estrategias e instrumentos de evaluación al inicio del programa.
+•       Establecer objetivos y metas claros.
+•       Proponer indicadores de logros, específicos y verificables.
+
+
+    Principio 2: Registro y sistematización de la información
+
+   Se debe establecer un sistema de
+registro de actividades, así como de
+                                                 Al planificar un sistema de extensión, los
+los resultados que se van alcanzando.
+Esto le va a permitir al equipo evalua-          programadores deben expresar con toda
+dor comparar los resultados logrados             claridad los objetivos, las metas y los indicadores
+con los propuestos.                              de logro y, a su vez, deberán especificar la manera
+                                                 como se medirán los avances, con lo cual se crea
+    Buenas prácticas de evaluación               el sistema de seguimiento y evaluación.
+•       Llevar un registro sistemático de
+        lo actuado.
+•       Elaborar informes periódicos al respecto.
+•       Determinar, con base en los resultados logrados, si hubo o no adopción
+        de los resultados del programa y cuáles fueron sus impactos en la pro-
+        ducción y el ingreso de los productores involucrados.
+
+    La obtención de esta información a posteriori es difícil, lleva
+        mucho tiempo e incluso frecuentemente es imposible.
+
+Evaluación de los procesos de extensión
+
+    Hoy los autores están de acuerdo en que los sistemas de extensión son mul-
+tifuncionales y responden a tres grandes procesos por desarrollar entre exten-
+sionistas, productores y una serie de instituciones que les dan apoyo.
+
+    Estos tres grandes procesos son:
+
+•       Proceso 1: Transferencia de innovaciones tecnológicas y provisión de
+        asistencia técnica a los productores (acompañamiento en el proceso)
+        para facilitarles la adopción de esas innovaciones.
+•       Proceso 2: Transferencia de conocimientos y competencias mediante
+        actividades de capacitación.
+•       Proceso 3: Establecimiento de agrupaciones, redes de cooperación y con-
+        sorcios de trabajo entre los productores, los extensionistas y las instituciones.
+
+
+                                                                                            MODULO 5   75
+                        Estos procesos no son mutuamente excluyentes, sino que se complementan
+                      dentro del desarrollo del programa de extensión.
+
+                        A continuación se describen las actividades o eventos que deben tomarse en
+                      cuenta para evaluar cada uno de estos procesos:
+
+                        Proceso 1: Transferencia de innovaciones tecnológicas y
+                      provisión de asistencia técnica a los productores (acompa-
+                      ñamiento en el proceso) para facilitarles la adopción de esas
+                      innovaciones
+
+                         Las instituciones, organizaciones o proyectos que llevan a cabo la generación y trans-
+                      ferencia de tecnología deben tener la capacidad para realizar evaluaciones que permitan:
+
+                      •         Obtener información proveniente de los productores acerca del com-
+                                portamiento de la innovación.
+                      •         Documentar, basado en el criterio de técnicos y productores, el compor-
+                                tamiento de la innovación tecnológica en el campo.
+                      •         Evaluar el proceso de transferencia de la innovación tecnológica.
+                      •         Retroalimentar a los investigadores y extensionistas sobre el comporta-
+                                miento de la innovación tecnológica.
+
+                          Métodos para evaluar la adopción
+
+                        El monitoreo por medio de observaciones sistemáticas, las opiniones de los
+                      productores y la evaluación del comportamiento de la nueva tecnología son
+                      esenciales para determinar el grado de adopción.
+
+                    En el corto plazo, la difusión de una innovación tecnológica se inicia formulando
+                 los instrumentos para medir el grado de adopción, basados en observaciones y
+                                                    encuestas a los productores. Las preguntas so-
+                                                     bre la parte técnica pueden ser combinadas con
+Un proceso es un conjunto de actividades             datos de los cambios de producción agrícola, los
+                                                     ingresos o beneficios al consumidor. A largo pla-
+o eventos planificados, organizados,
+                                                     zo, los datos obtenidos en censos agrícolas y la
+dirigidos, coordinadas y evaluados que               compra de un determinado fertilizante, variedad
+se realizan en secuencial para alcanzar              o equipo pueden ser muy útiles para evaluar
+objetivos y metas establecidos.                       tanto la difusión como la adopción de la nueva
+                                                      tecnología.
+
+
+
+
+ 76
+      Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+     Estudios que pueden ser realizados para evaluar la adopción
+
+       Tipo de estudio             Momento                       Propósito                Instrumento
+    Comportamiento de la     Durante el proyecto        Determinar el crecimiento y    Observación y
+    innovación tecnológica                              el comportamiento agronómi-    encuesta y hojas de
+    en el campo                                         co o funcional de la innova-   cotejo
+                                                        ción tecnológica
+
+    Medición del grado       Al final del proyecto      Determinar cuántos pro-        Encuesta centra-
+    de adopción entre los                               ductores están utilizando la   da en la curva de
+    productores                                         innovación tecnológica         adopción
+
+    Aceptabilidad de la      1-2 años después de        Verificar si los productores   Entrevistas indivi-
+    innovación tecnológica   que se difundió la inno-   incluyeron en sus sistemas     duales o grupales,
+                             vación tecnológica         de producción la innovación    censos
+                                                        tecnológica
+
+
+
+ Proceso 2: Transferencia de conocimientos y competencias
+mediante actividades de capacitación
+
+   La capacitación no formal o educación de adultos es considerada como la
+formación de capacidades entre los productores para que puedan resolver pro-
+blemas relacionados con la producción, la competitividad, la organización o el
+cuidado del medio ambiente mediante charlas, presentaciones, talleres, cursos
+cortos, seminarios, paneles y mesas redondas, entre otras actividades.
+
+     Se evalúa el programa de capacitación con el fin de determinar:
+
+•          El grado de satisfacción por la capacitación recibida.
+•          El grado de aprendizaje entre los productores.
+•          La aplicación de lo aprendido para resolver problemas en sus unidades
+           de producción.
+•          El desempeño de los facilitadores, conferencistas o extensionistas.
+
+     Métodos para evaluar la capacitación
+
+   En el corto plazo, el proceso de determinar el grado de satisfacción y el
+desempeño de los facilitadores, los técnicos o los extensionistas se inicia me-
+diante la formulación de instrumentos tipo encuesta que permitan obtener la
+opinión de los productores acerca de la capacitación.
+
+   A largo plazo, el grado de aprendizaje y la aplicabilidad de lo aprendido a la
+realidad de sus unidades de producción pueden ser de mucha utilidad para veri-
+ficar los resultados de la capacitación.
+
+
+                                                                                               MODULO 5      77
+         Tipo de estudio                   Momento                          Propósito                      Instrumento
+     Satisfacción por la           Durante la capacitación        Determinar el grado de             Encuesta diseñada para
+     capacitación recibida                                        satisfacción de los usuarios       este fin
+                                                                  por la capacitación recibida
+     Grado de aprendizaje          Al final de la actividad       Determinar cuántos pro-            Preguntas sobre los
+     entre los productores         de capacitación                ductores están utilizando la       temas desarrollados
+                                                                  innovación tecnológica
+                                                                                                     Explicación de los con-
+                                                                                                     ceptos aprendidos
+     Aplicación de lo apren-       Después de la capaci-          Verificar si los producto-         Visitas, entrevistas
+     dido                          tación                         res han logrado aplicar lo         individuales o grupales,
+                                                                  aprendido a sus unidades           censos
+                                                                  de producción
+     Desempeño de los              Durante y al final de la       Verificar el desempeño de          Hojas de cotejo entre
+     facilitadores, los confe-     capacitación                   facilitadores, extensionistas      visitas y cuestionarios
+     rencistas o los exten-                                       y técnicos
+     sionistas
+
+
+                         Proceso 3: Establecimiento de agrupaciones, redes de
+                       cooperación y consorcios de trabajo entre los productores,
+                       los extensionistas y las instituciones
+
+                           El objetivo de la asociatividad y el fortalecimiento de la organización de los
+                       productores se centra en hacer en conjunto lo que no se ha podido lograr de
+                       manera individual. A un pequeño productor en forma individual se le hace más
+                       difícil gestionar apoyos, accesar servicios como almacenaje y transporte, la com-
+                       pra de insumos o materias primas y la transformación de sus bienes primarios
+                       agregándoles valor en el acopio, la selección y el empaque.
+
+                             Organizarse para realizar de manera coordinada acciones relativas a
+                         producción, procesamiento, comercialización y venta favorece el uso racional
+                         de los recursos y contribuye al desarrollo familiar y al bienestar comunitario.
+
+                          Las organizaciones de productores pueden tener diversos grados de funciona-
+                       lidad y de reconocimiento. En el medio rural, encontramos desde organizaciones
+                       consolidadas con un marco jurídico, como las cooperativas y asociaciones de
+                       desarrollo comunal, hasta grupos de productores con organización más informal.
+
+                            Se evalúa la sostenibilidad de una organización para determinar:
+
+                       1.        Los actores principales del territorio.
+                       2.        Si está formalmente establecida.
+                       3.        Si cuenta con una estructura claramente definida.
+                       4.        Si tiene capacidad para identificar necesidades y preparar proyectos.
+
+
+78
+       Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+  Tipo de estudio      Momento                 Propósito                           Verificar
+ Coherencia del        Durante la     Lograr que exista un grupo de    Número de organizaciones e insti-
+ consorcio             ejecución      organizaciones unidas para       tuciones que están participando
+                       del proyecto   alcanzar un objetivo de apoyo
+                                      a los productores                Capacidad de escribir y presentar
+                                                                       perfiles de proyectos
+
+                                                                       Capacidad para obtener fondos
+                                                                       para realizar proyectos
+
+                                                                       Establecer un mecanismo para
+                                                                       determinar los aportes de cada
+                                                                       uno de los actores
+ Estatus legal         Durante el     Determinar si el grupo está      Estatus legal y reglamentos de
+                       proyecto       legalmente constituido y si      funcionamiento
+                                      cuenta con una organización
+                                      para la operación
+ Estructura orga-      Durante el     Verificar la existencia de una   Si cuenta con una estructura para
+ nizacional para su    proyecto       estructura organizativa básica   su funcionamiento
+ funcionamiento
+ Capacidad para        Durante el     Determinar si el consorcio       Capacidad de identificar necesida-
+ identificar necesi-   programa       identificó necesidades y for-    des y elaborar proyectos
+ dades y preparar                     muló proyectos para presentar
+ proyectos                                                             Logros alcanzados
+
+  Buenas prácticas al realizar la evaluación del programa de extensión
+
+   Hasta la fecha, la evaluación ha sido una característica propia de cada pro-
+yecto, básicamente para cumplir con un requisito establecido y completar
+informes —generalmente voluminosos— para las élites técnico-administra-
+tivas. Ante esa situación, se propone realizar un cambio en la evaluación, de
+modo que se asuman posturas más razonables y constructivistas, debido a
+que, si bien se estudian procesos sociales, económicos y ecológicos comple-
+jos, el evaluador asume el rol de facilitar los procesos de evaluación y llega
+a un compromiso por consenso con respecto a las técnicas e instrumentos
+que van a ser aplicados.
+
+   Se trata de evaluaciones en las que se incluye la formación de equipos de
+trabajo evaluadores-participantes, para recolectar y analizar la información y
+preparar informes de cada una de las dimensiones para construir los efectos
+e impactos de los procesos de extensión. Se trata de llegar a un compromiso
+con el que se obtiene e interpreta información entre el evaluador (facilitador)
+y los grupos de productores seleccionados para este fin. Los resultados son
+sometidos a los participantes, hasta llegar a un nivel adecuado de claridad y de
+consenso, para finalmente ser presentados a los niveles técnico-administrativos
+de los programas, no para cumplir con un requisito, sino para mejorar el progra-
+ma de extensión del próximo periodo.
+
+                                                                                               MODULO 5     79
+                        Las buenas prácticas para la evaluación del programa de extensión se pueden
+                     resumir de la siguiente manera:
+
+                     1.        Establecer equipos de trabajo evaluadores–productores de los procesos
+                               de extensión.
+                     2.        Establecer un modelo con indicadores e instrumentos de evaluación en
+                               forma participativa, considerando aspectos básicos de la cultura en la que
+                               se desarrolla el programa.
+                     3.        Identificar posibles barreras, así como asuntos no resueltos en evaluacio-
+                               nes anteriores.
+                     4.        Establecer mecanismos de participación-negociación-consenso entre
+                               evaluadores y evaluados.
+                     5.        Recolectar y analizar la información en forma participativa.
+                     6.        Presentar los resultados de la evaluación con los ajustes discutidos, ana-
+                               lizados y consensuados entre los participantes.
+
+                        El fin último de cualquier proceso de evaluación en esta dimensión será, no
+                     cumplir con requisitos, sino verificar si realmente se cumplieron los objetivos
+                     que se propusieron en el plan anual de extensión, si se realizaron los procesos
+                     apropiadamente, si se lograron cambios en las comunidades, si se está promo-
+                     viendo el desarrollo de la región y si se está contribuyendo al desarrollo del país.
+
+
+                     Bibliografía
+
+                     Balarezo, S. 1994. Lecciones de la experiencia en seguimiento y evaluación: fac-
+                        tores positivos y negativos en su formulación y evaluación. Quito, EC, FIDA,
+                        Oficina del IICA en Ecuador.
+
+                     Feistein, O. 1994. Seguimiento y evaluación: aprendizajes de la experiencia y algu-
+                         nas interrogantes. Quito, EC, FIDA, Oficina del IICA en Ecuador.
+
+                     Fleitman, J. 2002. Evaluación integral. México DF, MX, McGraw Hill.
+
+                     Frank, O; Alves, R. 2010. Resistencia al cambio en extensión. San Luis, AR, INTA.
+
+                     Pichardo, A. 1989. Evaluación de impacto social. San José, CR, Editorial Universi-
+                        dad de Costa Rica.
+
+
+
+
+80
+     Buenas prácticas de extensión para capacitar, organizar y transferir tecnologías a los productores de café.
+Stufflebeam, DL. 1987. The CIPP model for evaluation. Boston, US, Kluwr-Nijhoff.
+
+Swann, P. 2009. The economics of innovation: an introduction. Cheltenham, UK,
+  Edward Elgar Publishing Limited.
+
+Swanson, E; Bentz, R; Sofranko, A. 1997. Improving agricultural extension. Roma,
+  IT, FAO.
+
+UNDP (United Nations Development Programme). 2006. Sharing innovative ex-
+  periences. Penang, MY, Jutapreint.
+
+Worthen, B; Sanders, J. 2000. Educational evaluation: alternative approaches and
+  practical guidelines. Nueva York, US, Longan Inc.
+
+
+
+
+                                                                                   MODULO 5   81
+ Impreso en la imprenta del IICA
+Sede Central, San José, Costa Rica
+     Tiraje: 500 ejemplares
+Buenas prácticas de extensión
+Las buenas prácticas de extensión (BPE) comprenden una serie de actividades,
+técnicas y actividades de extensión aplicadas a los procesos de transferencia
+de innovaciones tecnológicas, capacitación y fortalecimiento de las redes
+y consorcios de trabajo entre productores, extensionistas y organizaciones
+públicas y privadas, con el fin de promover el desarrollo sostenible.
+
+Los principios que rigen las BPE son los siguientes:
+
+•     Dar participación a los productores para determinar problemas y
+      necesidades, establecer objetivos y metas y evaluar los resultados.
+•     Fortalecer los procesos organizacionales.
+•     Valorizar el conocimiento local y el autoaprendizaje para la solución de
+      problemas.
+•     Promover una agricultura amigable con el medio ambiente.
+•     Formar equipos de trabajo.
+•     Estimular el emprendimiento entre los productores.
+•     Promover la formación de cadenas de valor entre los productores.
+
+Las BPE se constituyen en el núcleo de la extensión moderna, al integrar
+bajo un solo concepto el cumplimiento de las exigencias relativas a prácticas
+agronómicas, mercado, capacitación, organización y cuidado del medio
+ambiente.
+
+Esperamos que con una nueva forma de trabajo centrada en el desarrollo
+de procesos identificados en forma participativa y en la aplicación de BPE
+con los productores se puedan mejorar los programas de extensión de los
+institutos del café.
+
+
+
+
+      INSTITUTO INTERAMERICANO DE COOPERACIÓN PARA LA AGRICULTURA
+                    Sede Central. Apdo. Postal 55-2200 San José,
+                  Vázquez de Coronado, San Isidro 11101, Costa Rica.
+                      Tel.: (506) 2216-0222 • Fax: (506) 2216-0233
+            Dirección electrónica: iicahq@iica.int • Sitio web: www.iica.int
+

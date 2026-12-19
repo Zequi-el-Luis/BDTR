@@ -1,0 +1,793 @@
+                         CAJA DE
+                         HERRAMIENTAS
+                         PARA UNA
+                         MESOAMÉRICA
+                         SIN HAMBRE
+
+
+
+
+GESTIÓN MUNICIPAL EN SEGURIDAD
+ALIMENTARIA Y NUTRICIONAL Y
+AGRICULTURA FAMILIAR
+LA EXPERIENCIA DE EL SALVADOR
+ Gestión municipal en seguridad alimentaria
+     y nutricional y agricultura familiar
+        La experiencia de El Salvador
+
+
+
+Organización de las Naciones Unidas para la Alimentación y la Agricultura
+                          San Salvador, 2022
+Cita requierida:
+FAO. 2022. Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar: La experiencia de El Salvador.
+San Salvador. https://doi.org/10.4060/cb9667es
+
+
+
+
+Las denominaciones empleadas en este producto informativo y la forma en que aparecen presentados los datos que con-
+tiene no implican, por parte de la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO), juicio
+alguno sobre la condición jurídica o nivel de desarrollo de países, territorios, ciudades o zonas, ni sobre sus autoridades, ni
+respecto de la demarcación de sus fronteras o límites. La mención de empresas o productos de fabricantes en particular,
+estén o no patentados, no implica que la FAO los apruebe o recomiende de preferencia a otros de naturaleza similar que
+no se mencionan.
+
+ISBN: 978-92-5-136101-6
+© FAO, 2022
+
+
+
+
+Algunos derechos reservados. Esta obra se distribuye bajo licencia Creative Commons Atribución-NoComercial-Comparti-
+rIgual 3.0 Organizaciones intergubernamentales (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/
+igo/deed.es).
+
+De acuerdo con las condiciones de la licencia, se permite copiar, redistribuir y adaptar la obra para fines no comerciales, siem-
+pre que se cite correctamente, como se indica a continuación. En ningún uso que se haga de esta obra debe darse a entender
+que la FAO refrenda una organización, productos o servicios específicos. No está permitido utilizar el logotipo de la FAO. En
+caso de adaptación, debe concederse a la obra resultante la misma licencia o una licencia equivalente de Creative Commons.
+Si la obra se traduce, debe añadirse el siguiente descargo de responsabilidad junto a la referencia requerida: “La presente
+traducción no es obra de la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO). La FAO no se
+hace responsable del contenido ni de la exactitud de la traducción. La edición original en español será el texto autorizado”.
+
+Todo litigio que surja en el marco de la licencia y no pueda resolverse de forma amistosa se resolverá a través de mediación
+y arbitraje según lo dispuesto en el artículo 8 de la licencia, a no ser que se disponga lo contrario en el presente documento.
+Las reglas de mediación vigentes serán el reglamento de mediación de la Organización Mundial de la Propiedad Intelectual
+http://www.wipo.int/amc/en/mediation/rules y todo arbitraje se llevará a cabo de manera conforme al reglamento de arbi-
+traje de la Comisión de las Naciones Unidas para el Derecho Mercantil Internacional (CNUDMI).
+
+Materiales de terceros. Si se desea reutilizar material contenido en esta obra que sea propiedad de terceros, por ejemplo,
+cuadros, gráficos o imágenes, corresponde al usuario determinar si se necesita autorización para tal reutilización y obtener la
+autorización del titular del derecho de autor. El riesgo de que se deriven reclamaciones de la infracción de los derechos de
+uso de un elemento que sea propiedad de terceros recae exclusivamente sobre el usuario.
+
+Ventas, derechos y licencias. Los productos informativos de la FAO están disponibles en la página web de la Organización
+(http://www.fao.org/publications/es) y pueden adquirirse dirigiéndose a publications-sales@fao.org. Las solicitudes de uso
+comercial deben enviarse a través de la siguiente página web: www.fao.org/contact-us/licence-request. Las consultas sobre
+derechos y licencias deben remitirse a: copyright@fao.org.
+
+
+
+Fotografía de portada: ©FAO
+     Índice
+
+Abreviaturas y siglas                                                                VI
+
+Agradecimientos                                                                      VII
+
+Introducción                                                                         1
+
+
+
+Marco de acción para la gestión municipal en seguridad alimentaria y nutricional y   2
+agricultura familiar
+
+Etapas para el diseño e implementación del modelo de gestión municipal               3
+
+  Fase 1. Acercamiento a los gobiernos locales                                       3
+
+  Fase 2. Construcción de una agenda común                                           4
+
+  Fase 3. Compromiso político e institucional para la inversión en seguridad         4
+  alimentaria y nutricional y agricultura familiar
+
+  Fase 4. Implementación del modelo de gestión municipal en seguridad alimen-        5
+  taria y nutricional y agricultura familiar
+
+  Fase 5. Seguimiento a la implementación del modelo de gestión municipal            6
+
+
+
+Principales resultados del modelo de gestión municipal en seguridad alimentaria y    7
+nutricional y agricultura familiar
+
+Principales aprendizajes de la implementación del modelo de gestión municipal        9
+
+Conclusiones y recomendaciones                                                       10
+
+  Conclusiones                                                                       10
+
+  Recomendaciones                                                                    11
+                           Agradecimientos
+                      Este documento ha sido elaborado en el marco del
+                      programa “Mesoamérica sin Hambre AMEXCID-
+                      FAO”, iniciativa conjunta del Gobierno de México,
+                      a través de la Agencia Mexicana de Cooperación
+                      Internacional para el Desarrollo (AMEXCID), y
+                      la Organización de las Naciones Unidas para la
+                      Alimentación y la Agricultura (FAO).
+
+                      El Programa trabaja de la mano de autoridades e ins-
+                      tituciones de Belice, Colombia, Costa Rica, El Salvador,
+                      Guatemala, Honduras, Nicaragua, Panamá y la Repú-
+                      blica Dominicana en el diseño de políticas públicas en
+                      torno a la seguridad alimentaria y nutricional, y la va-
+                      lidación e implementación de soluciones innovadoras
+                      de desarrollo para garantizar una vida digna para la
+                      población más vulnerable.
+
+                      La presente publicación es parte de la colección “Caja
+                      de herramientas para una Mesoamérica sin hambre”,
+                      de la cual forman parte guías metodológicas, sistema-
+                      tizaciones y documentos de análisis en los cuales se
+                      recoge la experiencia del Programa en los países de
+                      intervención, y que pueden contribuir a implementar
+                      estrategias multisectoriales para combatir el hambre
+                      y la pobreza, y generar más y mejores oportunidades
+                      en el área rural.
+
+                      La elaboración de este documento ha sido posible
+                      gracias al trabajo conjunto entre los gobiernos locales
+                      y el personal técnico a nivel territorial, las institucio-
+                      nes públicas y el equipo de “Mesoamérica sin Hambre
+                      AMEXCID-FAO” en El Salvador; el apoyo brindado
+                      por la Agencia Mexicana de Cooperación Internacio-
+                      nal para el Desarrollo (AMEXCID); la coordinación y
+                      orientación técnica desde la Oficina Subregional de
+                      la FAO para Mesoamérica; así como la participación
+                      y colaboración de comunidades rurales, protagonistas
+                      del Programa.
+
+
+
+
+© FAO/Eduardo Cálix
+                                                                              © FAO
+
+
+
+
+Abreviaturas y siglas
+AMEXCID    Agencia Mexicana de Cooperación Internacional para el Desarrollo
+ASITECHI   Asociación Intermunicipal de la Sierra Tecapa Chinameca
+           Centro Nacional de Tecnología Agropecuaria y Forestal
+  CENTA
+           “Enrique Álvarez Córdova”
+CONASAN    Consejo Nacional de Seguridad Alimentaria y Nutricional
+           Organización de las Naciones Unidas para la Alimentación
+    FAO
+           y la Agricultura
+  FODES    Fondo para el Desarrollo Económico y Social de los Municipios
+    MAG    Ministerio de Agricultura y Ganadería
+  MARN     Ministerio de Ambiente y Recursos Naturales
+ MICSUR    Microrregión Cacahuatique Sur
+                             Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar
+
+
+
+
+     Introducción
+De acuerdo con las cifras de la Secretaría Técnica y         Gotera en Morazán; San Miguel, en el departamento
+de Planificación de la Presidencia de la República de        de San Miguel; y Usulután y Jucuarán, del departamen-
+El Salvador, en 2014 aproximadamente un tercio de la         to de Usulután.
+población salvadoreña vivía en condiciones de pobre-
+za. En las zonas rurales la pobreza es mayor, alcanzan-      Todos estos territorios comparten características si-
+do casi un 60% de la población.                              milares de pobreza, como resultado de varias caren-
+                                                             cias relacionadas con un bajo grado de diversificación
+En el área rural de los departamentos de la zona             en la producción de alimentos, escasas iniciativas eco-
+oriental del país, la situación se ve agravada por los       nómicas familiares (especialmente dirigidas a la mujer),
+efectos de la variabilidad climática, que implica sequías    limitados servicios de transferencia de tecnología, dé-
+y cambios en la frecuencia, duración e intensidad de         bil organización para la producción y la comercializa-
+las lluvias, afectando directamente la labor de las fa-      ción, falta de acciones que contribuyan a la seguridad
+milias que viven de la producción de alimentos en la         alimentaria y nutricional, y degradación del medio am-
+zona.                                                        biente.
+
+“Mesoamérica sin Hambre AMEXCID-FAO” es una                  Para contribuir al fortalecimiento de la seguridad ali-
+iniciativa de cooperación sur-sur triangular nacida de       mentaria y nutricional, el programa “Mesoamérica sin
+un acuerdo de colaboración entre el Gobierno de              Hambre AMEXCID-FAO” en conjunto con los go-
+México, a través de la Agencia Mexicana de Coopera-          biernos locales desarrolló un modelo de gestión que
+ción Internacional para el Desarrollo (AMEXCID), la          permite articular esfuerzos para ampliar la inversión
+Organización de las Naciones Unidas para la Alimen-          municipal y las acciones en seguridad alimentaria y nu-
+tación y la Agricultura (FAO) y nueve países mesoa-          tricional y agricultura familiar.
+mericanos: Belice, Colombia, Costa Rica, El Salvador,
+Guatemala, Honduras, Nicaragua, Panamá y la Repú-            En este documento se pretende describir la ruta segui-
+blica Dominicana.                                            da, los resultados obtenidos y las lecciones aprendidas
+                                                             en la implementación de este modelo de gestión, que
+El Programa inició su implementación en El Salvador          constituye la primera experiencia de este tipo desa-
+en enero de 2015 y ha centrado sus esfuerzos en              rrollada en el oriente de El Salvador. El documento se
+acompañar procesos de fortalecimiento de políticas y         divide en tres partes: la primera describe el marco de
+marcos institucionales que permitan mejorar la segu-         acción de la gestión municipal en seguridad alimentaria
+ridad alimentaria y nutricional de la población y ase-       y nutricional y agricultura familiar en el marco del pro-
+gurar una atención diferenciada a la agricultura familiar.   grama “Mesoamérica sin Hambre AMEXCID-FAO”;
+A nivel territorial, el Programa se ha enfocado en el        la segunda expone los principales resultados obteni-
+oriente del país, dadas las especiales condiciones de        dos con el modelo; y finalmente se recogen lecciones
+vulnerabilidad ambiental, social y económica de esta         aprendidas, conclusiones y recomendaciones.
+zona.
+                                                             Se espera que las lecciones aprendidas de este pro-
+“Mesoamérica sin Hambre AMEXCID-FAO” se ha                   ceso contribuyan a facilitar información de referencia
+concentrado en tres departamentos (Usulután, San             a alcaldes municipales e instituciones a nivel local, y a
+Miguel y Morazán), específicamente en 21 municipios          impulsar la implementación de este tipo de iniciativas,
+que forman parte del Corredor Seco Centroamerica-            fruto del grado de coordinación, compromiso y siner-
+no: 14 municipios de la Sierra Tecapa Chinameca; tres        gia que se ha logrado en los territorios.
+de la microrregión Cacahuatique Sur; San Francisco
+
+
+
+                                                                                                                    1
+        Mesoamérica sin Hambre AMEXCID-FAO
+
+
+
+
+             Marco de acción para la gestión
+             municipal en seguridad alimentaria
+             y nutricional y agricultura familiar
+        “Mesoamérica sin Hambre AMEXCID-FAO”, en                     cíficamente a contribuir a la seguridad alimentaria y
+        concordancia con la labor de la FAO en El Salvador,          nutricional y al desarrollo rural, así como para contri-
+        colaboró con las autoridades locales en la imple-            buir a la ampliación y diversificación de dichas accio-
+        mentación de actividades de capacitación, asistencia         nes. Veintiún gobiernos locales respondieron en 2015
+        técnica y transferencia de tecnologías que facilitan la      a este llamado.
+        diversificación de la producción, el fortalecimiento de
+        la resiliencia de la agricultura familiar, el acceso a una   Respetando la autonomía de las municipalidades y su
+        alimentación más diversa y saludable, y la mejora de         marco financiero y territorial, los alcaldes y sus conce-
+        los ingresos y la calidad de vida de la población rural.     jos determinaron los montos de inversión a ejecutar
+                                                                     durante su gestión. Si bien algunas municipalidades ya
+        Estas acciones se desarrollaron en el marco de un            estaban invirtiendo recursos en seguridad alimentaria
+        modelo de gestión municipal para la mejora de la se-         y nutricional y agricultura familiar, el modelo imple-
+        guridad alimentaria y nutricional y el fortalecimiento       mentado en el marco de “Mesoamérica sin Hambre
+        de la agricultura familiar, como base para asegurar la       AMEXCID-FAO” ofrecía un marco excepcional para
+        sostenibilidad de esta intervención en los territorios y     unificar, coordinar y ampliar el alcance de las acciones,
+        siendo los gobiernos locales uno de los pivotes cen-         ya que todas partían de una necesidad común: erradi-
+        trales para la construcción de dicho modelo.                 car el hambre. Así, a pesar de las diferencias políticas y
+                                                                     territoriales, y de las limitaciones presupuestarias, cada
+        En este contexto, el modelo de gestión surgió con el         uno de los gobiernos locales se sumó con un alto gra-
+        objetivo de asegurar la designación por parte de las         do de interés y compromiso a este proceso, en el que
+        municipalidades de un porcentaje de su presupuesto           pueden distinguirse diversas etapas.
+        para la implementación de acciones destinadas espe-
+
+
+
+
+        2
+
+
+© FAO/Andrea Galdamez
+                             Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar
+
+
+
+
+     Etapas para el diseño e implementación
+     del modelo de gestión municipal
+Partiendo de la identificación de necesidades y la coor-     ese primer momento una buena oportunidad para
+dinación en los territorios, “Mesoamérica sin Hambre         canalizar el diálogo con los alcaldes, y se trabajó con-
+AMEXCID-FAO” desarrolló una intensa labor a escala           juntamente para identificar oportunidades de mejora
+municipal, orientada a apoyar a los gobiernos locales        de las condiciones de producción y consumo de los
+para establecer las condiciones adecuadas para la im-        alimentos.
+plementación de acciones en favor de la seguridad ali-
+mentaria y nutricional, así como de la mejora de la re-      En esta primera etapa, se inició el acercamiento con la
+siliencia y el nivel de vida de los productores agrícolas.   Asociación Intermunicipal de la Sierra Tecapa-China-
+                                                             meca (ASITECHI) y con la Microrregión Cacahuatique
+Esta labor resultó en la construcción empírica de un         Sur (MICSUR). Además, cuatro municipios más mos-
+modelo de gestión para la seguridad alimentaria y nu-        traron su interés en trabajar coordinadamente para
+tricional a nivel municipal, que sentó las bases para la     contribuir a erradicar el hambre: San Miguel, Jucuarán,
+sostenibilidad de las acciones impulsadas por el Pro-        Usulután y San Francisco Gotera.
+grama e implementadas por los gobiernos locales con
+recursos propios.                                            Se realizó una presentación sobre el Programa a los
+                                                             alcaldes, exponiendo claramente sus objetivos, alcance
+El modelo tenía tres pilares básicos: (i) la creación o el   y resultados esperados, y se planteó la propuesta de
+fortalecimiento de una unidad departamental de se-           invertir en acciones de manera conjunta para mejorar
+guridad alimentaria y nutricional o de medio ambiente        la seguridad alimentaria y nutricional de la población
+para el apoyo a la agricultura familiar, que cumpliera       del oriente de El Salvador.
+todos los requisitos jurídicos y administrativos para ser
+parte integral del organigrama de la alcaldía municipal      A través de una serie de reuniones, se recogieron las
+y contara con su propio presupuesto y recursos hu-           inquietudes y sugerencias de los alcaldes municipales.
+manos; (ii) la contratación de al menos un profesional       Delegados de la Representación de la FAO en el país
+del ámbito agropecuario y forestal para el apoyo en          y de “Mesoamérica sin Hambre AMEXCID-FAO” rea-
+extensión agrícola a las familias productoras; y (iii) la    lizaron una importante labor de sensibilización con los
+adquisición de insumos básicos para facilitar la produc-     alcaldes para trabajar bajo un modelo de gestión con
+ción familiar.                                               recursos propios. Aunque esta forma de trabajo fue
+                                                             bien recibida, se planteaba un reto importante: con-
+A continuación, se describe el proceso para la cons-         vencer a los concejos plurales de aprobar una gober-
+trucción del modelo de gestión:                              nanza municipal para la inversión en seguridad alimen-
+                                                             taria y nutricional y agricultura familiar.
+FASE 1. ACERCAMIENTO A LOS
+                                                             Las elecciones para alcaldes y diputados correspon-
+GOBIERNOS LOCALES
+                                                             dientes al período 2015-2018 se celebraron en marzo
+Como se ha señalado, tomando en consideración los            de 2015, por lo que fue necesario sensibilizar a las
+altos índices de pobreza y vulnerabilidad de los mu-         nuevas autoridades y asegurar el compromiso de los
+nicipios del oriente de El Salvador y su pertenencia         municipios de invertir en seguridad alimentaria y nu-
+al Corredor Seco Centroamericano, se decidió con-            tricional.
+centrar en esta zona los esfuerzos del programa “Me-
+soamérica sin Hambre AMEXCID-FAO” en el país.                A esto se sumó la entrada en vigor de las reformas al
+Las mancomunidades y asociaciones ofrecieron en              Código Electoral para la implementación de Concejos
+
+
+                                                                                                                   3
+Mesoamérica sin Hambre AMEXCID-FAO
+
+
+
+
+Municipales Plurales, a partir de las elecciones legislati-   Los municipios priorizaron la atención a diversas pro-
+vas de dicho año. La reforma, aprobada por medio del          blemáticas, como el limitado número de extensionis-
+Art. 264 del Código Electoral, estableció la asignación       tas capaces de brindar asistencia técnica a los pro-
+de los cargos de alcalde y síndico municipal al partido       ductores para la mejora de sus procesos productivos,
+político que hubiera obtenido la mayoría de votos. De         la escasa diversificación productiva y la poca o nula
+acuerdo con esta normativa, si el partido obtiene más         vinculación comercial, entre otros.
+del 50% de los votos, le corresponde una cantidad de
+regidores en proporción al número de votos obteni-            Así, los gobiernos locales definieron tres acciones es-
+dos. Si obtiene menos del 50%, se le asigna el número         tratégicas:
+de regidores que, junto al alcalde y síndico, constituyan
+                                                              a) la contratación de un profesional en áreas agro-
+mayoría simple. La distribución del resto de concejales
+                                                                  pecuarias y forestales para el apoyo a las familias
+se realiza de manera proporcional entre los demás
+                                                                  agricultoras;
+partidos contendientes.
+                                                              b) la compra de insumos básicos de contrapartida
+La implementación de la reforma preparó el camino                para atender a las familias vinculadas al programa
+para el diálogo, la concertación y el debate como me-            “Mesoamérica sin Hambre AMEXCID-FAO”; y
+canismos para la toma de decisión de los gobiernos            c) la creación o el fortalecimiento de una unidad de
+locales en diversos temas, incluyendo la seguridad ali-           seguridad alimentaria y nutricional o de medio am-
+mentaria y nutricional. Por otro lado, esta nueva reali-          biente para el apoyo a la agricultura familiar, que
+dad llevó a ampliar la labor de acercamiento y sensibi-           cumpliera con todos los requisitos jurídicos y ad-
+lización a miembros de los concejos municipales, con              ministrativos necesarios para ser parte del orga-
+el fin de garantizar un respaldo unánime al compromi-             nigrama de la alcaldía municipal, funcionando bajo
+so adquirido por los gobiernos locales.                           su propio presupuesto y con su propio recurso
+                                                                  humano.
+Los concejos municipales analizaron todo el marco
+normativo y de desarrollo territorial que les permi-
+tiera la incorporación del gobierno local a las accio-        A estas acciones se sumó el Ministerio de Agricultura
+nes implementadas en el marco de “Mesoamérica sin             y Ganadería (MAG), a través del Centro Nacional de
+Hambre AMEXCID-FAO”. Así, se identificó el marco              Tecnología Agropecuaria y Forestal (CENTA), con-
+jurídico del Fondo para el Desarrollo Económico y             tribuyendo con un equipo de extensionistas para la
+Social de los Municipios (FODES) como principal               asistencia técnica de más de mil familias productoras.
+fuente de financiamiento de las acciones en seguridad         La coordinación con el CENTA permitió ampliar la
+alimentaria y nutricional, además de los instrumentos         cobertura de la atención a la agricultura familiar.
+de planificación local como los planes de desarrollo
+municipal, entre otros.                                       FASE 3. COMPROMISO POLÍTICO E INS-
+                                                              TITUCIONAL PARA LA INVERSIÓN EN
+FASE 2. CONSTRUCCIÓN DE                                       SEGURIDAD ALIMENTARIA Y NUTRICIO-
+UNA AGENDA COMÚN                                              NAL Y AGRICULTURA FAMILIAR
+Luego de una serie de reuniones con ASITECHI, la              Para concretar el compromiso político e institucional,
+MICSUR y las municipalidades de San Miguel, San               los gobiernos locales acordaron al interior de sus con-
+Francisco Gotera, Usulután y Jucuarán, se acordó tra-         cejos municipales asignar una partida presupuestaria
+bajar en la construcción de una agenda común para el          anual destinada principalmente a la seguridad alimen-
+impulso de la seguridad alimentaria y nutricional y el        taria y nutricional y a fortalecer la agricultura familiar.
+desarrollo rural a través de la mejora de la actividad        Durante 2015 se celebró la vinculación oficial de los
+productiva de la población.                                   gobiernos locales aglutinados en ASITECHI y MICSUR
+                                                              al programa “Mesoamérica sin Hambre AMEXCID-
+
+4
+                             Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar
+
+
+
+
+FAO”, y paulatinamente se fueron vinculando el resto         seguridad alimentaria y nutricional según las priorida-
+de las municipalidades hasta sumar un total de 21            des que se enumeran a continuación:
+territorios comprometidos con la erradicación del
+                                                             • Facilitar la producción de alimentos por parte de
+hambre.
+                                                               las familias, priorizando el bienestar y la salud;
+
+La asesoría técnica en el marco de “Mesoamérica sin          • promover el compromiso político para mejorar las
+Hambre AMEXCID-FAO” facilitó el intercambio de                 condiciones de nutrición de las familias;
+conocimientos entre las municipalidades a partir de la       • impulsar el desarrollo rural territorial;
+presentación de casos concretos e historias de éxito.
+El impacto de las acciones iniciales del Programa en la      • favorecer la continuidad de las acciones y su soste-
+zona sur del departamento de Morazán contribuyó a              nibilidad;
+la sensibilización del resto de ediles para dar un salto     • contribuir a la resiliencia de las comunidades ante
+cualitativo en el apoyo a la agricultura familiar, pasando     los efectos del cambio climático;
+de la entrega exclusiva de insumos agrícolas a la gene-
+                                                             • aportar a la salud de los habitantes;
+ración de todo un marco político e institucional para
+transversalizar la seguridad alimentaria y nutricional       • replicar los avances observados en otros muni-
+en las agendas de los gobiernos locales y convertir la         cipios cercanos con respecto a la producción de
+inversión en la lucha contra el hambre en un modelo            hortalizas en el corredor seco;
+de gestión.                                                  • capacitar a las familias en el uso de tecnologías para
+                                                               la producción y diversificación de alimentos;
+Ejemplo de los frutos de estas acciones es la conso-
+lidación de la Microrregión Cacahuatique Sur, confor-        • posicionar la seguridad alimentaria y nutricional
+mada por los municipios de Guatajiagua, Sensembra y            como área estratégica en los municipios con una
+Yamabal, como una organización gestora de fondos de            adecuada gobernanza para este fin;
+cooperación para los tres municipios, lo cual permitió       • reducir la vulnerabilidad social y ambiental de los
+la inversión de recursos propios del municipio de Sen-         territorios caracterizados por ser polos de pobre-
+sembra en la construcción del sistema de captación             za y migración; e
+y aprovechamiento de agua lluvia con planta purifi-
+                                                             • incrementar el impacto en materia de seguridad
+cadora en el Centro Escolar Caserío El Guarumal en
+                                                               alimentaria a partir del desarrollo de acciones con-
+2018 y la elaboración del Plan municipal de seguridad
+                                                               juntas y tomando en consideración las problemáti-
+alimentaria y nutricional de Yamabal en 2019.
+                                                               cas en común.
+
+
+FASE 4. IMPLEMENTACIÓN DEL MODE-                             En el marco del modelo de gestión, los municipios de
+                                                             Nueva Granada, Estanzuelas, Alegría,Yamabal, Sensem-
+LO DE GESTIÓN MUNICIPAL EN SEGU-
+                                                             bra, San Buenaventura y San Miguel, además de invertir
+RIDAD ALIMENTARIA Y NUTRICIONAL Y
+                                                             en la producción de hortalizas y frutas, diversificaron
+AGRICULTURA FAMILIAR                                         la producción incluyendo aves de doble propósito, es-
+Los alcaldes encontraron en el modelo de gestión mu-         tanques para tilapia, cría de conejos y productos ami-
+nicipal una estrategia para alcanzar mejores resultados      gables para el medio ambiente para ser utilizados en
+y fomentar la coordinación y la generación de siner-         la producción de alimentos.
+gias entre diversos actores.
+                                                             Entre las acciones implementadas se incluyeron, ade-
+Considerando las particularidades de cada municipio          más, iniciativas relacionadas con la vinculación de los
+y sus realidades, los gobiernos locales decidieron in-       productores a los mercados y su participación en
+vertir en acciones con el potencial de contribuir a la       ferias de emprendedores. Un caso emblemático lo
+
+
+                                                                                                                   5
+         Mesoamérica sin Hambre AMEXCID-FAO
+
+
+
+                                                                     a) Formación continua por parte de “Mesoamérica
+                                                                        sin Hambre AMEXCID-FAO” y el CENTA sobre
+         constituye el programa “San Miguel Productivo”, en el          temas de producción agrícola, transferencia tec-
+         departamento de San Miguel, que atendió a más de               nológica, actualización de instrumentos y formatos
+         9 000 productores de granos básicos y de los cuales            de seguimiento del trabajo en campo, registro en
+         aproximadamente el 20% también recibió insumos                 sistema informático y comunicación para el desa-
+         para la producción de hortalizas.                              rrollo;
+                                                                     b) intercambio de experiencias entre extensionistas,
+         FASE 5. SEGUIMIENTO A LA IMPLEMEN-                             planteamiento de necesidades y validación de re-
+         TACIÓN DEL MODELO DE GESTIÓN MU-                               sultados; y
+         NICIPAL
+                                                                     c) gestión de la información en el sistema de moni-
+         “Mesoamérica sin Hambre AMEXCID-FAO” traba-                    toreo.
+         jó de manera conjunta con los ediles para llegar a
+         acuerdos y tomar decisiones estratégicas en los de-         Ante el limitado recurso humano, se contó con el
+         partamentos en materia de seguridad alimentaria y           apoyo de ASITECHI y MICSUR, y su capacidad e in-
+         nutricional y agricultura familiar, exponer los avances y   fraestructura, para el monitoreo y seguimiento a los
+         dificultades encontradas en el camino y dar seguimien-      21 municipios, permitiendo disponer de un mecanis-
+         to al trabajo en los municipios en cuanto a cobertura       mo de atención más ágil.
+         de familias, adquisición y resguardo de equipos (como
+         incubadoras), principales resultados observados y           De forma complementaria, se realizaron giras de ob-
+         continuidad de la inversión, entre otros temas.             servación por parte del equipo de “Mesoamérica sin
+                                                                     Hambre AMEXCID-FAO” para constatar los avances
+         A nivel técnico, se estableció como mecanismo de            reportados por los extensionistas e identificar buenas
+         seguimiento de las acciones en campo la realización         prácticas.
+         de reuniones periódicas con el personal extensionista
+         contratado por los gobiernos locales, durante las cua-
+         les se abordaron los siguientes aspectos:
+
+
+
+
+         6
+
+
+
+© FAO/Karla Velasquez
+                             Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar
+
+
+
+
+     Principales resultados del modelo de ges-
+     tión municipal en seguridad alimentaria y
+     nutricional y agricultura familiar
+El modelo de gestión promovió la inversión en se-           • Creación de estanques acuícolas para la cría de ti-
+guridad alimentaria y nutricional y agricultura familiar      lapia.
+en los municipios bajo un modelo de gobernanza te-
+                                                            • Entrega de insumos y asistencia técnica para el cul-
+rritorial que facilita la coordinación, articulación y el
+                                                              tivo de huertos para el consumo familiar.
+desarrollo de sinergias, y que ha resultado en la movi-
+lización de más de 800 000 dólares estadounidenses          • Asistencia técnica y desarrollo de vínculos comer-
+para el desarrollo de acciones orientadas a la lucha          ciales entre grupos de interés e instituciones del
+contra el hambre.                                             gobierno para la producción y distribución de se-
+                                                              milla de frijol, frutas y hortalizas, contribuyendo así
+Este modelo de gestión es un ejemplo de cómo el               a dinamizar la economía y favorecer las compras
+compromiso político con la erradicación del hambre            locales, a través de programas gubernamentales
+y la pobreza se puede concretar en esfuerzos coor-            que incentivan la producción asociativa.
+dinados, asignación de recursos suficientes y una im-       • Mejoras en la seguridad semillera de los agricul-
+plementación adecuada, según criterios técnicos vali-         tores familiares del Corredor Seco y fomento de
+dados.                                                        la asociatividad, a través del establecimiento de
+                                                              bancos comunitarios de semilla de frijol de buena
+Gracias a la inversión de recursos propios de las             calidad.
+municipalidades, las intervenciones institucionales en
+el marco del programa “Mesoamérica sin Hambre               • Establecimiento de parcelas de validación de semilla
+AMEXCID-FAO” han superado el alcance esperado                 de frijol de una nueva variedad (CENTA- Enrique
+durante la etapa de planificación, permitiendo los si-        Álvarez Córdova, EAC) especialmente adaptada a
+guientes resultados:                                          las características del Corredor Seco, y destinada a
+                                                              la creación de un banco de semillas que permita la
+RESULTADOS EN LA SEGURIDAD ALIMEN-                            transferencia de este material genético.
+TARIA Y NUTRICIONAL DE LAS FAMILIAS                         • Abastecimiento de agua para 150 familias en el
+PRODUCTORAS                                                   municipio de Sensembra y para toda la comunidad
+• Mayor cobertura en la asistencia técnica para las           educativa, gracias a la construcción de un sistema
+  familias agricultoras, gracias a la coordinación inte-      de captación y aprovechamiento de agua de lluvia
+  rinstitucional entre el CENTA y los gobiernos loca-         situado en un centro educativo.
+  les.
+• Disposición y mantenimiento de incubadoras para           RESULTADOS INSTITUCIONALES
+  las familias, a fin de promover y facilitar la repro-     • Profesionalización del equipo de técnicos exten-
+  ducción automatizada de aves.                               sionistas, gracias a procesos de formación continua
+• Instalación de centros de producción urbana y pe-           en diversas temáticas, contribuyendo a mejorar su
+  riurbana.                                                   trabajo con las familias productoras.
+
+• Instalación de Escuelas de Campo, que han favore-         • Coordinación interinstitucional entre los gobiernos
+  cido la producción de hortalizas y vegetales, cons-         locales, el MAG, CENTA, MARN, diversas ONG y
+  tituyendo una iniciativa pionera en su género en el         agencias de cooperación presentes en los territo-
+  municipio de San Miguel.
+
+                                                                                                                   7
+Mesoamérica sin Hambre AMEXCID-FAO
+
+
+
+
+    rios, en favor de la seguridad alimentaria y nutricio-   IMPACTO DE LA INVERSIÓN MUNICIPAL EN
+    nal y el desarrollo territorial.                         LOS TERRITORIOS
+• Introducción de la seguridad alimentaria y nutricio-       Uno de los principales aportes del programa
+  nal y la agricultura familiar en los instrumentos de       “Mesoamérica sin Hambre AMEXCID-FAO” en El
+  planificación territorial.                                 Salvador ha sido la construcción de este modelo
+                                                             de gestión para la movilización de recursos, que
+• Desarrollo de herramientas para el registro y se-          demuestra el compromiso político e institucional de
+  guimiento de las acciones en campo.                        los alcaldes y sus concejos municipales a través del
+• Creación o fortalecimiento de las unidades de              establecimiento de presupuestos específicos para
+  agricultura o seguridad alimentaria en las munici-         contribuir a la seguridad alimentaria y nutricional de
+  palidades contrapartes. Este aspecto en específico         la población.
+  se explorará más detalladamente en el siguiente
+  apartado.                                                  “Mesoamérica sin Hambre AMEXCID-FAO” desa-
+                                                             rrolló un importante y exhaustivo proceso de sen-
+                                                             sibilización e incidencia con las municipalidades, go-
+UNIDADES DE SEGURIDAD ALIMENTARIA Y
+                                                             bernaciones políticas departamentales, instituciones,
+NUTRICIONAL Y MEDIO AMBIENTE
+                                                             asociaciones y productores familiares para facilitar la
+Uno de los resultados más destacados del modelo de
+                                                             aportación de recursos propios que contribuyan a
+gestión municipal tiene que ver con la creación de uni-
+                                                             garantizar la sostenibilidad de las inversiones en los
+dades de seguridad alimentaria y nutricional o medio
+                                                             territorios.
+ambiente, siendo un caso emblemático el del gobier-
+no local de San Miguel, cabecera departamental de
+                                                             Además, se establecieron mecanismos para asegurar
+San Miguel.
+                                                             la transparencia en el uso y destino de los recursos
+                                                             invertidos en seguridad alimentaria y nutricional, por
+Tras su vinculación a “Mesoamérica sin Hambre
+                                                             parte tanto de las comunidades como de las institu-
+AMEXCID-FAO”, el municipio de San Miguel recibió
+                                                             ciones.
+asistencia técnica para el diseño y creación de una uni-
+dad específica de agricultura y seguridad alimentaria y
+                                                             Las familias participantes en el Programa han apren-
+nutricional. Esto supuso un hito en el municipio, que
+                                                             dido a producir y diversificar sus propios alimentos.
+carecía de inversión significativa en este rubro antes
+                                                             Además de producir maíz, frijol y maicillo, granos de
+de la creación de dicha unidad.
+                                                             gran tradición en El Salvador, los productores agrícolas
+                                                             están apostándole a nuevos productos, como las hor-
+El objetivo de la unidad era el de la transferencia de
+                                                             talizas y las frutas, en zonas del Corredor Seco. A esto
+conocimientos a los productores agrícolas, así como la
+                                                             se suma la producción automatizada de aves de doble
+entrega de incentivos, fertilizantes y sobre todo asis-
+                                                             propósito, el cultivo de tilapias y un proyecto piloto
+tencia técnica para fortalecer la capacidad de las co-
+                                                             para la captación y el aprovechamiento de agua de
+munidades de producir sus propios alimentos.
+                                                             lluvia. La combinación de todas estas acciones ofrece
+                                                             nuevas alternativas para ampliar el acceso a alimentos
+En el marco de “Mesoamérica sin Hambre AMEXCID-
+                                                             por parte de las familias de escasos recursos.
+FAO”, se instalaron en San Miguel centros de agricultura
+urbana y periurbana. Además, se implementaron
+                                                             Estas innovaciones productivas están fuertemente vin-
+escuelas de campo, con la participación de cientos
+                                                             culadas a los servicios de extensión, para cuya amplia-
+de familias que han aprendido a producir sus propios
+                                                             ción ha sido decisiva la inversión de los alcaldes (para
+alimentos, a complementar su dieta y a generar
+                                                             la contratación de nuevos técnicos extensionistas) y la
+ingresos para mejorar su acceso a alimentos.
+                                                             disposición del personal del CENTA.
+
+
+
+
+8
+                             Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar
+
+
+
+
+La capacidad instalada del CENTA a través de sus            bién la reactivación del sector agrícola y productivo, al
+oficinas regionales en la zona oriental ha facilitado la    punto de que los jóvenes encuentren en la agricultura
+coordinación y la transferencia tecnológica a las fa-       un medio de vida sostenible en sus comunidades de
+milias. Se han generado espacios de intercambio de          origen, promoviendo el arraigo y el deseo de quedar-
+conocimientos y de experiencias entre los municipios.       se en el país y generar nuevas iniciativas productivas
+La implementación del modelo de gestión en 21 mu-           en el campo.
+nicipios del oriente de El Salvador ha propiciado tam-
+
+
+
+
+     Principales aprendizajes de la implemen-
+     tación del modelo de gestión municipal
+LECCIONES APRENDIDAS
+La implementación del modelo de gestión en el marco         modelo de gestión e inversión y comprometerse a
+del programa “Mesoamérica sin Hambre AMEXCID-               implementarlo. Para ello, es necesario el acercamien-
+FAO” ha permitido extraer diversas lecciones                to de los miembros de los concejos municipales a las
+aprendidas, que se han adquirido en la búsqueda por         familias que participan de estas acciones, para lograr
+construir un modelo de desarrollo territorial que           una intervención pertinente y oportuna, adecuada a
+contribuya a la seguridad alimentaria y nutricional. Con    las necesidades de la población.
+el propósito de recoger el conocimiento generado, se
+presenta a continuación un resumen de las principales
+lecciones:                                                  Acompañamiento y asistencia técnica de la coo-
+                                                            peración contribuyen a maximizar los resultados
+                                                            En este tipo de experiencias es importante el acompa-
+Voluntad política por parte de los gobiernos mu-
+                                                            ñamiento técnico y metodológico, más allá del aporte
+nicipales
+                                                            financiero de un socio cooperante, que contribuya a
+Lograr la adopción por parte de las municipalidades         impulsar acciones estratégicas, tales como el fortaleci-
+de este modelo de gestión e inversión requiere que          miento de marcos normativos.
+alcaldes y concejos municipales reconozcan primero
+la importancia de implementar acciones a nivel muni-
+cipal en torno a la seguridad alimentaria y nutricional     Articulación con otras instituciones
+y el fortalecimiento de la agricultura familiar, así como   Para que exista un verdadero trabajo articulado es
+la necesidad de garantizar el compromiso con estas          necesario involucrar a otras instancias con presencia
+acciones más allá de un periodo de gobierno.                en la zona, de manera que la responsabilidad sea com-
+                                                            partida y distribuida de acuerdo a los mandatos y la
+                                                            naturaleza de cada institución, incluyendo las Gober-
+Acercamiento de los concejos municipales a la
+                                                            naciones Políticas Departamentales, asociaciones de
+población
+                                                            municipios, ONG, Mesas Intersectoriales, el CENTA, el
+Es preciso garantizar el genuino convencimiento del         CONASAN y los propios gobiernos locales.
+gobierno municipal y de su concejo para adoptar este
+
+
+
+
+                                                                                                                   9
+        Mesoamérica sin Hambre AMEXCID-FAO
+
+
+
+             Conclusiones y recomendaciones
+        CONCLUSIONES                                              5. De acuerdo con los alcaldes y sus concejos mu-
+                                                                     nicipales, el modelo de gestión ha constituido una
+        1. Existe el compromiso político e institucional por
+                                                                     estrategia para romper con paradigmas sobre los
+           parte de las municipalidades para el impulso de ac-
+                                                                     enfoques de inversión que tradicionalmente se han
+           ciones conjuntas, bajo la coordinación de una orga-
+                                                                     centrado en la construcción de infraestructura, sa-
+           nización apartidista, que muestre capacidad técnica
+                                                                     neamiento o instalación de servicios.
+           y estratégica en el abordaje de la problemática de
+           inseguridad alimentaria y nutricional.                 6. Para lograr la apropiación del enfoque de derecho
+                                                                     a la alimentación por parte de las municipalidades
+        2. Este modelo de gestión permite dilucidar nuevas
+                                                                     y las familias productoras, se ha implementado un
+           oportunidades para la cooperación internacional,
+                                                                     proceso de sensibilización, ejecución y monitoreo
+           pues evidencia la capacidad de los gobiernos lo-
+                                                                     de acciones, creado desde la entrada en vigencia del
+           cales para invertir recursos propios en las accio-
+                                                                     programa “Mesoamérica sin Hambre AMEXCID-
+           nes de un programa concreto, garantizando así la
+                                                                     FAO”, para facilitar la continuidad del trabajo
+           continuidad del trabajo realizado y ampliando el
+                                                                     coordinado.
+           impacto en las condiciones de vida de las personas.
+                                                                  7. Con los resultados obtenidos en los territorios, y
+        3. La cooperación del Gobierno de México, a través
+                                                                     más allá de la postura político- partidista, los al-
+           de la AMEXCID, y de la FAO ha resultado funda-
+                                                                     caldes han ampliado su visión sobre la asociación
+           mental para el impulso de las acciones en seguri-
+                                                                     municipal como una alternativa para trabajar de
+           dad alimentaria.
+                                                                     manera estratégica y coordinada con municipios
+        4. La labor de coordinación y articulación que ha po-        cercanos, con el mismo enfoque de contribuir a la
+           sibilitado el programa “Mesoamérica sin Hambre            seguridad alimentaria y nutricional.
+           AMEXCID-FAO” durante la ejecución del mode-
+                                                                  8. La capacidad instalada de las mancomunidades ha
+           lo de gestión municipal ha sido fundamental en la
+                                                                     sido aprovechada en el marco del Programa en
+           integración de diversos actores locales e institu-
+                                                                     especial en cuanto a la integración de nuevos ac-
+           cionales que contribuyan a todo un engranaje que
+                                                                     tores, así como la transferencia de metodologías y
+           funcione para superar la inseguridad alimentaria y
+                                                                     experiencias para alcanzar resultados más amplios.
+           nutricional, así como dejar instaladas las capacida-
+           des de los gobiernos locales.
+
+
+
+
+        10
+
+
+© FAO
+                            Gestión municipal en seguridad alimentaria y nutricional y agricultura familiar
+
+
+
+
+RECOMENDACIONES                                           De incidencia técnica a nivel local
+Institucionales                                           • Aunque se han llevado a cabo procesos de forta-
+                                                            lecimiento de las capacidades de los extensionistas
+• Es fundamental contar con un marco normativo
+                                                            contratados por las municipalidades, es importan-
+  institucional que favorezca y respalde la implemen-
+                                                            te ampliar esta formación con capacitaciones en
+  tación de programas y proyectos vinculados a la
+                                                            temas complementarios al área agrícola, lo que
+  seguridad alimentaria y nutricional en los munici-
+                                                            favorecerá un enfoque más integral a la hora de
+  pios. Para lograr su adecuada puesta en marcha, es
+                                                            desarrollar su trabajo.
+  importante contar con una ordenanza municipal
+  que rija el accionar y la disposición de los recur-     • El extensionismo en El Salvador, debido al propio
+  sos a nivel territorial. El compromiso político de        contexto del país, es un ámbito en el que predo-
+  alcaldes y concejos municipales debe trascender           mina la presencia masculina. Ante tal situación, es
+  los cambios de gobierno.                                  importante reconocer y valorar el papel de las mu-
+                                                            jeres en la labor de producir alimentos, así como
+• Es importante establecer un mecanismo de inter-
+                                                            en la asistencia técnica, y asegurar la inclusión de
+  vención y participación que facilite la interacción
+                                                            mujeres entre el personal extensionista.
+  con y entre los alcaldes, gobernaciones políticas
+  departamentales, instituciones gubernamentales y        • El modelo de gestión puede contribuir a generar
+  la sociedad civil, en función de integrar a los dife-     importantes instrumentos metodológicos, tales
+  rentes actores locales en un sistema de coopera-          como planes de desarrollo territorial, sistematiza-
+  ción para la seguridad alimentaria y nutricional.         ciones, planificaciones estratégicas del municipio
+                                                            con enfoque de derecho a la alimentación, marcos
+• La construcción de un modelo de gestión e in-
+                                                            metodológicos para la inversión en los municipios,
+  versión municipal exige que el diseño y la imple-
+                                                            entre otros.
+  mentación atiendan a la realidad específica de cada
+  región, promoviendo la participación de los prin-
+  cipales ejecutores y sujetos involucrados, a fin de
+  generar resultados más eficaces e inclusivos.
+
+
+
+
+                                                                                                             11
+
+
+                                                                                                                   © FAO
+GESTIÓN MUNICIPAL EN SEGURIDAD
+  ALIMENTARIA Y NUTRICIONAL Y
+         AGRICULTURA FAMILIAR
+ LA EXPERIENCIA DE EL SALVADOR
+
+
+
+
+                                                                             CB9667ES/1/05.22
+
+
+
+
+                Representación de la FAO en El Salvador
+ Organización de las Naciones Unidas para la Alimentación y la Agricultura
+                              San Salvador
+

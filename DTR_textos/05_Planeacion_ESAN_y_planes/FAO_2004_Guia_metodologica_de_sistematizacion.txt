@@ -1,0 +1,2630 @@
+Guía Metodológica
+  de Sistematización
+
+      Programa Especial para la Seguridad Alimentaria
+      PESA en Centroamérica
+Organización de las Naciones Unidas para la Agricultura y la Alimentación (FAO)                      Edición: noviembre de 2004
+Viale delle Terme di Caracalla, 00100 Roma, Italia
+Todos los derechos reservados. Se autoriza la reproducción y difusión de material contenido          Diseño gráfico: Comunica
+en este producto para fines educativos u otros fines no comerciales sin previa autorización
+escrita de los titulares de los derechos de autor, siempre que se especifique claramente la          Fotografía: PESA Centroamérica
+fuente.
+Se prohíbe la reproducción del material contenido en este producto informativo para venta u          Impresión: Litografía López
+otros fines comerciales sin previa autorización escrita de los titulares de los derechos de autor.
+Las peticiones para obtener tal autorización deberán dirigirse al Programa Especial para la          Tiraje: 500 ejemplares
+Seguridad Alimentaria (PESA) en Centroamérica, Col. Rubén Darío, Calle Venecia No. 2216,
+Tegucigalpa Honduras, C.A. o por correo electrónico a pesacam@fao.org.hn.
+
+© FAO 2004                                                                                           Impreso y hecho en Honduras
+Sumario
+
+7    Reconocimientos
+
+
+9    Presentación
+
+
+11   Introducción
+
+
+15   Capítulo I: Aspectos conceptuales de la sistematización
+15   ¿Qué entendemos por sistematización?
+15   ¿Cuándo y cómo surge la sistematización de experiencias?
+15   Las primeras propuestas
+16   Definiciones de sistematización
+17   Importancia de la sistematización para los programas de Seguridad
+     Alimentaria y Nutricional (SAN) y de Desarrollo Rural
+19   Hacia una definición propia del concepto de sistematización
+19   La Sistematización y la Comunicación
+20   La sistematización como herramienta de aprendizaje
+22   La sistematización y la generación de conocimientos
+22   Sistematización, investigación y evaluación
+23   Los métodos de sistematización
+
+
+27   Capítulo II: Metodología de la sistematización
+27   ETAPA 1: Planificación del proceso
+27          Paso 1 Delimitación del objetivo
+28          Paso 2 Definición del objeto
+30                  La sistematización de “buenas prácticas”
+31          Paso 3 Precisión del eje de sistematización
+32          Paso 4 Definición del método
+33                  El Plan de Sistematización
+34   ETAPA 2: Recuperación, análisis e interpretación de la experiencia
+34          Paso 1 Recopilación de la información
+35                     La información secundaria
+36                     La información primaria
+36                     La entrevista con profundidad
+38                     Las entrevistas y talleres con grupos focales
+40                     El uso de técnicas participativas para recopilar información
+40          Paso 2 Ordenamiento de la información
+42          Paso 3 Análisis e interpretación crítica de la experiencia
+43          Paso 4 Síntesis de los aprendizajes
+44                     El informe técnico de la sistematización
+46   ETAPA 3: Comunicación de los aprendizajes
+46          Paso 1 Elaborar una estrategia de comunicación
+46                     Las audiencias
+48          Paso 2 Diseñar y elaborar los materiales
+48          Paso 3 Realizar eventos de socialización
+
+
+53   Anexos: Técnicas para la recuperación y análisis de las experiencias
+53   Lluvia de ideas
+54   Árbol de problemas: diagrama de causas y efectos
+55   Líneas de tendencia
+56   Línea del tiempo
+57   Diagrama de organización
+58   La devolución de la información
+
+
+61   Bibliografía
+Gráficos
+18    Gráfico 1. La sistematización como componente del sistema de PSE&S
+20    Gráfico 2. Los procesos de comunicación y sistematización
+22    Gráfico 3. La producción de conocimiento en el proceso de sistematización
+26    Gráfico 4. Esquema general del proceso de sistematización
+41    Gráfico 5. Elaboración de la información
+
+
+
+Cuadros
+16    Cuadro 1. Definiciones de sistematización
+17    Cuadro 2. Utilidad de la sistematización
+19    Cuadro 3. Definición del concepto de sistematización PESA–Centroamérica
+21    Cuadro 4. La sistematización y la concepción moderna del aprendizaje
+23    Cuadro 5. Vinculaciones entre sistematización, investigación y evaluación
+24    Cuadro 6. Métodos de sistematización según diferentes escuelas
+27    Cuadro 7. Etapas del proceso de sistematización
+29    Cuadro 8. Criterios e indicadores para seleccionar experiencias a sistematizar
+32    Cuadro 9. Tipos de sistematización en función del momento de inicio
+33    Cuadro 10. El plan de sistematización: Propuesta de estructura y contenidos
+34    Cuadro 11. Información básica requerida para la reconstrucción de la
+                 experiencia
+35    Cuadro 12. Técnicas de lectura
+35    Cuadro 13. Técnicas para localizar ideas
+36    Cuadro 14. Identificación de los tipos de actores
+37    Cuadro 15. Ejemplo de guía de entrevista
+38    Cuadro 16. Entrevistas con profundidad: Algunas recomendaciones
+39    Cuadro 17. Entrevistas con grupos focales: Algunas recomendaciones
+40    Cuadro 18. Ordenamiento de la información secundaria
+41    Cuadro 19. Ordenamiento de la información primaria
+42   Cuadro 20. Matriz de vaciado de información primaria
+42   Cuadro 21. Matriz de acuerdos y desacuerdos
+44   Cuadro 22. Algunas recomendaciones para la redacción del informe técnico
+45   Cuadro 23. Contenido del informe técnico
+47   Cuadro 24. Las audiencias
+49   Cuadro 25. Características de los tipos de publicaciones según la Serie
+Reconocimientos
+
+
+L      a responsabilidad de realizar esta Guía de Sistematización estuvo a
+       cargo del Sr. Jaime Almenara Merel, como resultado de la consultoría
+       de sistematización para el PESA en Centroamérica. Este documento fue
+dirigido por el Sr. Enrique de Loma-Ossorio Friend, Coordinador Regional del
+PESA, quien además realizó las correcciones y edición final.
+Esta Guía ha contado con la valiosa colaboración conceptual de la Sra. Lydda
+Gaviria, Oficial Técnica de Comunicación de la Organización de las Naciones
+Unidas para la Agricultura y la Alimentación (FAO), y de la Sra. María del Mar
+Martín Manzano, especialista de Comunicación y Sistematización del PESA en
+Nicaragua. Asimismo, es de destacar el apoyo técnico del Sr. Róger Argueta
+Mondragón, especialista de Comunicación del PESA Centroamérica.
+Agradecemos a la Sra. Laura De Clementi, Sr. Compton Paul y Sr. Loy Van
+Crowder, representantes de la FAO en Guatemala, Honduras y Nicaragua
+respectivamente, por su apoyo incondicional para lograr contar con una vi-
+sión armonizada de los conceptos y metodologías de sistematización para
+los Programas PESA de los tres países.
+Esta publicación no hubiese sido posible sin la participación de los directo-
+res y equipos técnicos de los PESA en Guatemala, Honduras y Nicaragua,
+con sus experiencias prácticas y aprendizajes de sistematización, junto a las
+familias involucradas en este Programa. Nuestro reconocimiento al aporte
+de estas familias, protagonistas de las experiencias en curso para mejorar
+su seguridad alimentaria.
+
+
+
+
+                                          Guía Metodológica para la Sistematización de Experiencias   7
+Presentación
+
+
+U        no de los aspectos claves para lograr cam-
+         bios sustanciales en la situación de insegu-
+         ridad alimentaria, y así poder contribuir al
+cumplimiento de los Objetivos del Milenio referidos
+a la reducción a la mitad del hambre en el mundo,
+                                                         conlleva también la realización de proyectos que
+                                                         no consideran, a la hora de su formulación y eje-
+                                                         cución, los aciertos y errores aprendidos en expe-
+                                                         riencias anteriores.
+
+es el incremento de escala de las intervenciones de      Con el fin de contribuir en la gestión de este conoci-
+desarrollo, mediante la coordinación entre institu-      miento, el Programa Especial para la Seguridad Ali-
+ciones nacionales e internacionales involucradas en      mentaria (PESA) de la FAO en Centroamérica, está
+este reto.                                               impulsando las acciones necesarias para conocer,
+                                                         analizar y difundir las experiencias en curso de este
+Para ello es fundamental promover la aplicación, en      Programa, de manera que alimenten las acciones
+gran escala, de las soluciones conocidas que con-        futuras de éste y otros programas de desarrollo di-
+tribuyen a una mayor disponibilidad y acceso de          rigidos a mejorar las condiciones de vida de la po-
+los alimentos, a un mejor consumo y a su adecua-         blación en la región.
+da utilización por parte de las poblaciones en situa-
+ción de inseguridad alimentaria.                         Esta Guía también constituye un documento orien-
+                                                         tador para los equipos del PESA, pues sus conte-
+Una de las mayores limitaciones para lograr esto,        nidos son resultado de la sistematización de las
+es que la información generada por los proyectos         experiencias de la fase piloto de los PESA en Hon-
+de desarrollo, a lo largo de los años, está dispersa     duras, Guatemala y Nicaragua. Por ser resultado
+y sin clasificar; peor aún, con mucha frecuencia no      de la experiencia de sistematización de estos pro-
+ha sido sistematizada ni valorizada, con la dificultad   yectos, se trata de una guía dinámica, en la que se
+adicional de no contar con institucionalidad pública     podrán incorporar sucesivamente otros aspectos,
+y, o privada, que la sustente y la difunda.              fruto de las experiencias de campo, que se consi-
+                                                         deren de interés.
+Esta situación provoca que, aun existiendo expe-
+riencias muy relevantes en los espacios locales, no      Esta publicación podrá ser utilizada como instru-
+hayan sido analizadas en toda su extensión, ni di-       mento de capacitación de las y los técnicos que se
+fundidas entre los tomadores de decisión, técnicos       incorporen al Programa PESA ampliado, así como
+y productores. Por tanto, se quedan en el conoci-        para la formación de las instituciones contraparte,
+miento empírico de unas pocas personas que, difí-        coejecutoras y las alianzas estratégicas que cola-
+cilmente, tienen opciones para incidir en las estra-     boren con el Programa. La metodología propues-
+tegias y políticas nacionales.                           ta permite contar con un esquema armonizado al
+                                                         momento de desarrollar procesos de sistematiza-
+Esta falta de referencias en el conocimiento de mé-      ción en este tipo de proyectos.
+todos y técnicas para la lucha contra el hambre,
+
+
+
+
+                                                         Laura De Clementi
+                                                         Oficial Principal de Seguridad Alimentaria
+                                                         FAO/PESA en Centroamérica
+
+
+
+                                                              Guía Metodológica para la Sistematización de Experiencias   9
+Introducción
+
+
+E       l Programa Especial para la Seguridad Ali-
+        mentaria (PESA) constituye una de las inicia-
+        tivas más importantes para hacer realidad los
+acuerdos asumidos por los gobiernos del mundo en
+la Cumbre Mundial sobre la Alimentación, que se
+                                                         ción. La sistematización permite, además, la retroa-
+                                                         limentación del sistema de planificación, seguimien-
+                                                         to y evaluación. Por todo ello es un instrumento de
+                                                         vital importancia para el Programa PESA.
+
+realizó en Roma en noviembre de 1996, y de la cual       Así, la sistematización de experiencias se ubica como
+Honduras, Guatemala y Nicaragua son signatarios.         un componente más del sistema de planificación,
+En ésta se tomó la decisión de trabajar para poner       seguimiento y evaluación; al igual que estos com-
+fin al hambre y la desnutrición, luchar por mejorar      ponentes, permite tomar decisiones encaminadas a
+la seguridad alimentaria, y concretar el compromiso      corregir errores en la ejecución de los proyectos de
+de disminuir a la mitad, antes del 2015, la dramática    desarrollo. Sin embargo, a diferencia de aquéllos,
+cifra de personas que sufren hambre.                     cuyo interés se centra en medir resultados y logros
+                                                         para recomendar modificaciones y proponer mejo-
+En Centroamérica, los PESA se pusieron en marcha a       ras, la sistematización se interesa en “recuperar” las
+finales de 1999, desarrollados por los gobiernos de      experiencias vividas para analizarlas e interpretarlas
+Guatemala, Honduras y Nicaragua, con la asistencia       crítica y ordenadamente, y extraer lecciones que per-
+técnica de la FAO y el financiamiento de la Agencia      mitan mejorar la práctica.
+Española de Cooperación Internacional (AECI). Du-
+rante los primeros años, el PESA se centró en de-        La iniciativa de sistematización en el PESA surge de
+sarrollar iniciativas piloto con el fin de mejorar las   la necesidad de los equipos nacionales y de los par-
+condiciones de seguridad alimentaria de las pobla-       ticipantes de intercambiar y dar a conocer las expe-
+ciones más vulnerables de estos países, mediante         riencias que venían desarrollando, tanto en relación
+la demostración, validación y difusión de técnicas y     con la innovación tecnológica y las buenas prácticas
+métodos adaptados a las condiciones existentes.          en el campo de la producción agropecuaria y el ma-
+                                                         nejo de los recursos naturales, como en lo referente
+Las múltiples experiencias desarrolladas en los tres     a aspectos de gestión, organización y participación
+países han aportado aprendizajes; tanto para los         comunitaria; todo ello, dentro de las estrategias en-
+equipos técnicos que participaron en su ejecución,       caminadas a aumentar la disponibilidad, el acceso
+como para los beneficiarios. Sin embargo, mientras       y la utilización de alimentos, con el fin de reducir
+esos aprendizajes no sean analizados, contrastados       los niveles de inseguridad alimentaria.
+con la realidad que se encontró antes de la inter-
+vención y con los conocimientos que se tenía so-         La propuesta conceptual y metodológica de la sis-
+bre experiencias similares, sólo quedarán en la me-      tematización en los PESA se inició con una serie de
+moria de ciertas personas, en algunos informes u         actividades formativas de los equipos técnicos para
+otros documentos técnicos que, por sus caracterís-       conocer distintas opciones, entre las que destacan
+ticas, no darán cuenta de su riqueza.                    las experiencias con el grupo Alforja de Costa Rica,
+                                                         y con el Centro Nacional de Educación para el Tra-
+La sistematización –en tanto proceso de reflexión y      bajo (CENET) de Honduras.
+análisis crítico de las experiencias en manos de sus
+propios actores– permite descubrir, a partir de la       Posteriormente, en noviembre de 2003, se realizó
+identificación de los aciertos y errores de los pro-     en Managua, Nicaragua, el primer Taller Regional
+yectos y de los participantes, los elementos claves      de Sistematización y Comunicación, organizado
+que influyeron en la obtención de determinados re-       por la Coordinación del Programa PESA en Centro-
+sultados; y, por tanto, compartir las lecciones que      américa. Aquí se revisaron diversas concepciones y
+pueden ayudar a mejorar las prácticas de interven-       enfoques metodológicos, se presentaron los avan-
+
+
+
+                                                              Guía Metodológica para la Sistematización de Experiencias 11
+ces realizados por los PESA nacionales y, en lo que     la aplicación del método propuesto, a fin de que
+a sistematización se refiere, se presentó y discutió    sus usuarios, es decir, los equipos de los PESA cen-
+una propuesta metodológica que, finalmente, fue         troamericanos y otras iniciativas similares, puedan
+adoptada; ésta se basa en una concepción y en una       contar con una herramienta que, además de guiar-
+metodología propias, adaptadas a las característi-      los en la práctica de la sistematización, contribuya
+cas y necesidades de los PESA en la región.             a la apropiación de su metodología.
+En la propuesta metodológica, el proceso de siste-      Esta Guía Metodológica consta de dos capítulos:
+matización se divide en tres grandes etapas: la pri-    el primero aborda los aspectos conceptuales de la
+mera de planificación de la sistematización; la se-     sistematización (enfoques, definiciones, relaciones
+gunda de recuperación, análisis e interpretación de     con otras áreas afines o complementarias, etc.); y,
+la experiencia; y, la tercera, de comunicación de los   el segundo, presenta los aspectos metodológicos.
+aprendizajes. Para cada una de ellas se establecen      En éste se incluyen todos los pasos y fases posibles,
+“pasos metodológicos”, y se señalan aspectos a te-      lo que no significa que deberán seguirse rigurosa-
+ner en cuenta para su ejecución.                        mente en todos los casos, pues ello dependerá de
+                                                        cada situación en particular. Como toda guía, su
+Esta Guía Metodológica, además de incorporar            contenido es referencial y deberá usarse con cierto
+los aspectos conceptuales y metodológicos adop-         margen de flexibilidad, adaptándolo a los objeti-
+tados en dicho taller y, en particular, las diversas    vos que nos planteemos para cada proceso de sis-
+etapas y pasos metodológicos que se definieron,         tematización.
+pretende aportar algunos elementos adicionales;
+especialmente, aspectos prácticos que posibiliten
+Capítulo I
+Aspectos conceptuales de la sistematización
+
+¿Qué entendemos por sistematización?
+
+
+E     l concepto de sistematización no es nuevo;
+      su aparición y desarrollo ha estado ligado
+      al desarrollo del método científico y, en los
+últimos años, sus usos más frecuentes han estado
+asociados, básicamente, a dos campos:
+                                                        información, bajo determinados criterios, catego-
+                                                        rías, relaciones, etc. Su materialización más exten-
+                                                        dida es la creación de las bases de datos.
+                                                        La sistematización de experiencias se refiere a las
+                                                        experiencias vistas como procesos que se desarro-
+• La sistematización de información o sistematiza-      llan en un periodo determinado, en las que intervie-
+  ción de datos; y,                                     nen diferentes actores, en un contexto económico
+• La sistematización de experiencias.                   y social, y en el marco de una institución determi-
+                                                        nada.
+La sistematización de información se refiere al or-
+denamiento y clasificación de todo tipo de datos e
+
+
+
+
+¿Cuándo y cómo surge la sistematización de experiencias?
+
+
+L     a inquietud por sistematizar surgió como
+      una preocupación de los profesionales que
+      trabajan con grupos sociales en la ejecución
+de proyectos o programas que buscan contribuir a
+mejorar las condiciones de vida de esos grupos.
+                                                        En esta búsqueda de cómo recuperar y aprender
+                                                        de las experiencias surgieron, hacia principios de
+                                                        la década de 1980, las primeras propuestas de sis-
+                                                        tematización, junto con diversas formas de investi-
+                                                        gación y evaluación, que enfatizan en la participa-
+Estos profesionales comenzaron a sentir la nece-        ción de los actores involucrados.
+sidad de recuperar y comunicar experiencias so-         En pocos años, y a partir de experiencias muy varia-
+bre las que venían trabajando desde hacía algunos       das, se generaron muchas propuestas: las guías y
+años, y que generaban aprendizajes que no esta-         métodos para el diagnóstico y la planificación par-
+ban siendo intercambiados ni acumulados. Por tan-       ticipativa, y la sistematización de experiencias, son
+to, tampoco estaban siendo aprovechados en toda         algunas de ellas.
+su dimensión.
+
+
+
+
+Las primeras propuestas
+
+
+A      inicios de la década de 1980, en el Centro
+       de Estudios del Tercer Mundo (CEESTEM), en
+       México, un equipo constituido para sistema-
+tizar experiencias de educación popular pretendió
+establecer clasificaciones y tipologías para comparar
+                                                        raba y ordenaba una gran cantidad de casos, según
+                                                        criterios predefinidos.
+                                                        En Chile, en 1984, el Centro de Estudios de la Edu-
+                                                        cación (CIDE) y la Facultad Latinoamericana de Cien-
+experiencias. La persona o el equipo encargado de la    cias Sociales (FLACSO) se unieron para sistemati-
+sistematización era un agente externo, que recupe-      zar experiencias de educación popular, tomando
+
+
+
+
+                                                             Guía Metodológica para la Sistematización de Experiencias 15
+como punto de partida la metodología del CEES-                 nicación de las experiencias vividas. En este caso,
+TEM. Así, se propusieron identificar y caracterizar            se considera que la persona o el equipo que parti-
+los tipos de procesos y de relaciones que se gene-             cipó directamente en la intervención, es el indica-
+raban a partir de la intervención entre el profesio-           do para realizar la tarea. En esta nueva concepción,
+nal y el poblador.                                             surgida en el seno del grupo Alforja, en Centroamé-
+                                                               rica, se busca la construcción de conocimientos a
+Posteriormente, una nueva corriente concibió la sis-           través de la confrontación de las experiencias sis-
+tematización como una forma de producción de                   tematizadas.
+conocimientos basada en la recuperación y comu-
+
+
+
+
+Definiciones de sistematización
+                                                               Y, por otro lado, ambas definiciones plantean la
+      Cuadro 1. Definiciones de sistematización
+                                                               idea de organizar, de ordenar: prácticas, conoci-
+  La sistematización es un         Interpretación crítica de
+                                                               mientos, ideas, datos, etc., que hasta entonces se
+  proceso de reflexión que         una o varias experiencias   encontraban dispersos y que serán fundamentales
+  pretende ordenar u or-           que, a partir de su orde-   para reconstruir la experiencia. Y, finalmente, en
+  ganizar lo que ha sido la        namiento y reconstruc-      ambos casos se pretende descubrir o explicar la ló-
+  marcha, los procesos, los        ción, descubre o explici-   gica y el curso del trabajo realizado.
+  resultados de un pro-            ta la lógica del proceso,
+  yecto, buscando en tal           los factores que han in-    Un aspecto que no aparece en estas definiciones,
+  dinámica las dimensio-           tervenido en él, cómo se    pero que subyace en la concepción de cada una de
+  nes que pueden expli-            han relacionado entre sí    ellas, se refiere a: ¿Quién debe realizar la sistemati-
+  car el curso que asumió          y por qué lo han hecho      zación? Según Martinic, la sistematización se consi-
+  el trabajo realizado.            de ese modo.                dera como una actividad externa al equipo ejecutor
+     Sergio Martinic, 1984                  Oscar Jara, 1994
+                                                               del proyecto. Para Jara, en cambio, la sistematiza-
+                                                               ción debe ser realizada por miembros del equipo;
+Citado por: Ada Ocampo y Julio Berdegué en Sistematización     es decir, por personas que han intervenido directa-
+de Experiencias Locales de Desarrollo Agrícola y Rural. Guía   mente en la experiencia, ya que ellas tienen la vi-
+Metodológica - FIDA, 2000.                                     sión interna de lo que ha sido la intervención.
+
+
+
+D        os de las definiciones más conocidas son las          En el caso concreto del Programa PESA, la sistema-
+         de Sergio Martinic y Óscar Jara. El primero           tización debe ser, ante todo, un proceso participa-
+         era miembro del grupo chileno que trabajó             tivo, por lo que se considera que deberán realizarla
+sobre el tema en 1984. Óscar Jara es el director del           los actores directos de la experiencia; es decir, los
+Centro de Estudios y Publicaciones Alforja, red de             miembros del equipo que participaron en su ejecu-
+centros de educación popular de Centroamérica                  ción, así como las familias y los grupos participan-
+que, desde 1984, impulsa la sistematización de                 tes en el proyecto. De ser necesario, se podrá con-
+las experiencias de sus integrantes. En estas dos              tar con la participación de un facilitador.
+definiciones hay algunos elementos en común. Por
+                                                               Al constituir un proceso participativo, la sistematiza-
+un lado, ambas coinciden en que se trata de una
+                                                               ción supone un acercamiento hacia todos los invo-
+reflexión crítica, lo cual exige al equipo que hará
+                                                               lucrados en la intervención, especialmente hacia los
+la sistematización plantearse una serie de pregun-
+                                                               beneficiarios. Brinda, por tanto, la oportunidad de
+tas sobre la experiencia: ¿Qué se hizo? ¿Por qué se
+                                                               analizar junto a ellos, mediante el testimonio, cuá-
+hizo? ¿Por qué se hizo de esa manera y no de otra?
+                                                               les fueron los factores que contribuyeron positiva o
+¿Qué resultados se obtuvieron? ¿Para qué sirvieron
+                                                               negativamente al desarrollo de la intervención.
+esos resultados? ¿A quiénes sirvieron?, etc.
+
+
+
+
+16 Guía Metodológica para la Sistematización de Experiencias
+Importancia de la sistematización para los programas de
+Seguridad Alimentaria y Nutricional (SAN) y de Desarrollo Rural
+
+
+L     a contribución de la sistematización al de-         En el caso de los programas de SAN y de Desarro-
+      sarrollo es fundamental; permite recuperar          llo Rural, la sistematización se justifica por las si-
+      y revalorar las experiencias, y contribuye a        guientes razones:
+comprender los factores que determinan el éxito o
+                                                          • Por la visión de los programas: Desde una vi-
+fracaso de la intervención.
+                                                          sión convencional, los proyectos son instrumentos
+En el cuadro 2 se aprecian algunas razones que            a través de los cuales se ejecutan políticas o estra-
+justifican la sistematización y dan cuenta de su          tegias previamente definidas. En la visión del PESA,
+utilidad.                                                 los proyectos son instrumentos para apoyar la defi-
+                                                          nición de un programa nacional y contribuir al di-
+     Cuadro 2. Utilidad de la sistematización             seño de políticas. Y, para ello, resulta esencial ob-
+                                                          tener y conocer las soluciones, documentarlas y
+ • Contribuye a mejorar las estrategias, enfoques y       difundirlas.
+   metodologías.
+                                                          • Porque se requiere traspasar niveles, de lo mi-
+ • Retroalimenta las intervenciones de los equipos y      cro a lo macro: La experiencia exitosa que no se
+   de la institución y permite introducir correcciones.   difunde ni adopta queda para unos pocos: para los
+ • Favorece el desarrollo profesional de los equipos y    técnicos que participaron en ella y para las familias
+   de la institución.                                     que fueron directamente beneficiadas. Se necesita
+                                                          trascender ese nivel y difundir resultados a amplios
+ • Aporta documentación al sistema de información         sectores vinculados a la problemática de la insegu-
+   integral de la institución.
+                                                          ridad alimentaria.
+ • Ayuda a la producción de nuevos conocimientos.
+
+
+                                                               Guía Metodológica para la Sistematización de Experiencias 17
+• Porque un sistema completo de planificación,                    bado su adaptación a las características del medio y
+seguimiento y evaluación participativa requiere                   que han sido adoptadas por las y los productores lo-
+de la sistematización: La sistematización retroali-               cales, la sistematización contribuye a la generación
+menta el proceso de análisis para la planificación,               de conocimientos y tecnologías propias, reduciendo
+el seguimiento y la evaluación; aporta insumos que                así la dependencia de modelos externos.
+permiten la toma de decisiones adecuadas, y posibi-
+lita que los técnicos y productores puedan superar                Al generar conocimientos, las experiencias no que-
+las dificultades con base en la experiencia. Aporta,              dan sólo en la memoria de los técnicos o de las
+además, con relación a otros métodos o herramien-                 familias participantes, sino que retroalimentan a
+tas de seguimiento, aspectos cualitativos difícilmen-             otros actores interesados e implicados en la segu-
+te mensurables, que sólo son apreciables en un con-               ridad alimentaria.
+texto integrador como el de la sistematización.                   • Porque se deben articular alianzas para adoptar
+El gráfico 1 ilustra el papel de la sistematización               y masificar las soluciones conocidas: Las alianzas
+dentro de este proceso y su rol como componente                   surgen del conocimiento del quehacer de las insti-
+del sistema de planificación, seguimiento, evalua-                tuciones. La sistematización de experiencias y su di-
+ción y sistematización (PSE&S).                                   fusión permite llegar a aquellos organismos e insti-
+                                                                  tuciones con quienes interesa establecer alianzas.
+  Gráfico 1. La sistematización como componente                   • Porque interesa incrementar la eficiencia de la
+  del sistema de PSE&S                                            inversión y el impacto: Incontables experiencias
+                                                                  de desarrollo terminan sin dejar rastro del proce-
+                                                                  so vivido con la gente. Esto hace que se repitan los
+                                                                  errores en futuras intervenciones.
+       Planificación                       Seguimiento
+                                                                  • Porque las experiencias relevantes deben de ser
+                                                                  divulgadas y ampliamente conocidas: Como dice
+                                                                  el adagio, “lo que no se cuenta NO EXISTE”.
+                                                                  • Porque se debe contribuir a sensibilizar a los
+                                                                  gobiernos centroamericanos sobre el proble-
+     Sistematización                        Evaluación            ma de la inseguridad alimentaria y las solucio-
+                                                                  nes existentes: El primer paso para priorizar una
+                                                                  estrategia de trabajo es reconocer la existencia del
+                                                                  problema. Ésta es una tarea fundamental del PESA
+Fuente: Taller Regional de Planificación, Seguimiento y Evalua-   en relación con los gobiernos, para la cual la difu-
+ción PESA, Septiembre 2003. Guatemala.                            sión de sus experiencias desempeña un importan-
+                                                                  te papel.
+• Porque la ejecución de los programas necesita
+generar aprendizajes en los técnicos y en las fa-                 • Porque se busca compartir experiencias entre
+milias beneficiarias: El aprendizaje, desde el aná-               los países centroamericanos y enriquecer el acer-
+lisis crítico de la experiencia, permite comprender               vo técnico-metodológico: El conocimiento de las
+nuestra práctica, tanto a partir de los aciertos como             experiencias y su intercambio entre los países que
+de los errores, y contribuye a mejorar los resulta-               afrontan circunstancias similares, promueve el es-
+dos del Programa.                                                 tablecimiento de vínculos que facilitan la articula-
+                                                                  ción de soluciones comunes en distintos ámbitos
+• Porque se pretende contribuir a construir cono-                 (nacional, regional y global).
+cimiento basado en la experiencia: Al promover y
+difundir los resultados de experiencias que han pro-
+
+
+
+
+18 Guía Metodológica para la Sistematización de Experiencias
+Hacia una definición propia del concepto de sistematización
+
+
+E      n el Taller Regional de Sistematización y
+       Comunicación ya mencionado, después de
+       analizar las diversas concepciones sobre la
+sistematización de experiencias y de identificar los
+elementos operativos que el concepto debería con-
+                                                                      Cuadro 3. Definición del concepto de
+                                                                      sistematización PESA–Centroamérica
+
+                                                                La sistematización es un proceso ordenado de:
+
+tener para los PESA en Centroamérica, se adoptó la              • Reconstrucción de las experiencias.
+definición que aparece en el cuadro 3.                          • Generación de conocimientos a través de la re-
+En esta definición se han rescatado las ideas cla-                flexión crítica de los actores y actrices que partici-
+                                                                  pan en ellas.
+ve que conlleva para el PESA el proceso de siste-
+matización:                                                     • Comunicación de los aprendizajes resultantes, tan-
+1. Se trata de un proceso ordenado.                               to hacia adentro del programa como hacia su en-
+                                                                  torno.
+2. Implica la reconstrucción de las experiencias.
+                                                                Además, forma parte del sistema de planificación,
+3. Permite la generación de conocimiento.                       seguimiento, evaluación y sistematización (PSE&S)
+4. Se trata de una reflexión crítica.                           del programa.
+5. Supone la comunicación de los aprendizajes.
+   Y, por último,
+6. Forma parte del sistema de PSE&S del PESA.
+
+
+
+
+La Sistematización y la Comunicación1
+
+
+L      a sistematización es, ante todo, un acto co-
+       municativo; y, al igual que todo acto comuni-
+       cativo –entendido como el acto de compartir
+información, o sea, como un proceso de transmisión
+de información de doble vía– genera una respuesta;
+                                                              Se aprecia, por un lado, que la sistematización des-
+                                                              encadena procesos de comunicación entre los di-
+                                                              versos actores que participan (o participaron) en la
+                                                              experiencia; es a través de ella que esos actores pue-
+                                                              den conocer la experiencia y aprender de ésta. En
+es decir, implica una retroalimentación o retorno de          tal caso, la intención comunicativa de unos y otros
+la información, la cual valida la comunicación.               es la de conocer el proceso de desarrollo de la ex-
+En este sentido, se constata que existe una doble             periencia. Para ello, se debe poner en marcha una
+relación entre sistematización y comunicación. La             estrategia de comunicación que nos permita inter-
+comunicación, como la sistematización, son proce-             cambiar información detallada sobre la experien-
+sos donde se comparte información, conocimien-                cia con los actores que participaron directamen-
+tos y prácticas. Asimismo, desde la sistematización           te en ella.
+deben plantearse las estrategias de comunicación              Así, la comunicación representa un vehículo o me-
+para dar a conocer, difundir y socializar los resulta-        dio para conseguir los objetivos de la sistematiza-
+dos, teniendo en cuenta los mensajes construidos,             ción. Para ello será necesario recopilar toda la infor-
+los interlocutores con quienes se compartirán los             mación existente que pueda ayudar a comprender
+resultados y los medios de los cuales disponemos.             y conocer. Se promoverán también actos de comu-
+
+
+1 El desarrollo de este apartado se ha inspirado en los conceptos elaborados y presentados por Mª del Mar
+Martín, especialista en comunicación del PESA Nicaragua, en el Taller Regional de Sistematización y Comunica-
+ción realizado en Managua, en noviembre de 2003.
+
+
+                                                                    Guía Metodológica para la Sistematización de Experiencias 19
+nicación que sirvan para conocer, desde puntos de                   vés de la producción de documentos, publicaciones
+vista diferentes y a través de distintos medios, la                 y otros materiales de comunicación (impresos o au-
+misma realidad.                                                     diovisuales), o mediante la organización de eventos
+                                                                    de socialización y retroalimentación. En este caso,
+El gráfico 2 ilustra el paralelismo entre los procesos              la intención comunicativa será la de dar a conocer
+de comunicación y de sistematización, que permi-                    esos resultados, con el fin de propiciar el intercam-
+ten conocer y aprender de la experiencia.                           bio de experiencias con personas e instituciones ex-
+Por otro lado, la sistematización implica necesaria-                ternas al programa y compartir estos resultados con
+mente la puesta en marcha de estrategias de comu-                   los protagonistas de las experiencias.
+nicación para divulgar sus resultados, ya sea a tra-
+
+                           Gráfico 2. Los procesos de comunicación y sistematización2
+
+
+
+      Comunicación
+
+
+                         Interlocutor                            Medio                       Interlocutor
+
+
+
+     Sistematización
+
+                                           Información         Escritos,            Decodifica      Sistematización
+                     Experiencia           primaria y          gráficos, videos,    Interpreta      (y “devolución” a
+                                           secundaria          grabaciones, etc.    Comparte        los participantes)
+
+
+
+
+La sistematización como herramienta de aprendizaje3
+
+
+S      i consideramos la sistematización como un
+       proceso que posibilita la comprensión integral
+       de la experiencia, mediante su recuperación
+y análisis, comprenderemos su funcionalidad como
+herramienta de aprendizaje.
+Por tanto, existe una estrecha vinculación entre la
+sistematización de experiencias y el aprendizaje. El
+proceso de sistematización presenta un doble interés:
+aprender de las experiencias y aprender a sistema-
+tizar, lo cual es una necesidad para los equipos téc-
+nicos, que deberán incorporar este componente
+como parte de sus actividades cotidianas.
+
+
+
+2 En la comunicación para el desarrollo, la comunicación se realiza entre interlocutores; es el modelo Interlocutor – Medio
+– Interlocutor.
+3 Conceptos elaborados y presentados por Mª del Mar Martín, especialista en comunicación del PESA Nicaragua, en el Taller
+Regional de Sistematización y Comunicación realizado en Managua, en noviembre de 2003.
+
+
+20 Guía Metodológica para la Sistematización de Experiencias
+Por otro lado, se constatan similitudes entre la sis-            la sistematización se puede concebir como herra-
+tematización y el proceso de aprendizaje en el ser               mienta moderna e integrada en las más actualiza-
+humano. Las personas aprenden básicamente a tra-                 das concepciones del aprendizaje, como se mues-
+vés de tres momentos; pasan del conocimiento a                   tra en el cuadro 4.
+la asimilación, y de ésta a la utilización. En una ex-
+periencia de intervención, por ejemplo, la adop-                 Para la concepción tradicional del aprendizaje, era
+ción de una tecnología, pasa por momentos simi-                  importante investigar métodos de enseñanza. Hoy
+lares: En un primer momento, los agricultores y las              en día, se comprende la necesidad de investigar
+agricultoras toman contacto con los nuevos cono-                 cómo es el proceso de aprendizaje; es decir, cómo
+cimientos y los aprehenden (‡ conocimiento); en                  se aprende, para determinar cómo enseñar.
+un segundo momento, después de haber hecho al-                   La sistematización es una herramienta que permi-
+gunas pruebas y de haber cometido algunos erro-                  te analizar el proceso de adopción y de aprendiza-
+res, inician una fase de interiorización (‡ asimila-             je en los usuarios y usuarias. Ofrece, por tanto, la
+ción); y, en un tercer momento, tras haber logrado               oportunidad de adecuar la intervención al proceso
+manejarlos o aplicarlos, integran los conocimientos              real de adquisición.
+(‡ utilización).
+                                                                 En el esquema tradicional, el error era intolera-
+A manera de ejemplo, una productora que inicia                   ble porque se consideraba que generaba hábitos
+con nuevas semillas de una hortaliza, tras conocer               incorrectos. Para la nueva pedagogía, el error es
+su manejo, tendrá que interiorizarlo y llevarlo a la             un síntoma que se debe analizar y tener en cuen-
+práctica. Pero se podrá considerar que lo ha inte-               ta para adecuar el método de enseñanza al proce-
+grado a su cotidianeidad hasta que haya converti-                so de aprendizaje. El error indica cómo funciona el
+do en hábito la siembra, cultivo, cosecha y consu-               proceso mental de adquisición, que antes se con-
+mo de esa nueva hortaliza.                                       sideraba universal, y hoy se conoce que es indivi-
+Estos mismos hitos se identifican en cualquier pro-              dual y creativo.
+ceso de aprendizaje: el contacto con el nuevo co-                Por esta razón, la sistematización de los errores es
+nocimiento, su asimilación y su incorporación al                 tan importante como la de los aciertos. Así, la sis-
+hábito. Y la sistematización puede funcionar como                tematización se convierte en una herramienta de
+refuerzo del aprendizaje, puesto que constituye un               aprendizaje para todos los involucrados: desde los
+acto reflexivo que fortalece el proceso de asimila-              beneficiarios, hasta las instituciones.
+ción e interiorización del nuevo conocimiento. Así,
+
+                      Cuadro 4. La sistematización y la concepción moderna del aprendizaje
+
+        Concepción                                                                                NUEVA
+                                               TRADICIONAL
+          Criterio                                                                          (‡Sistematización)
+
+         Priorización            Investiga cómo enseñar.                         Investiga como aprender.
+
+           Actitud               Enseña / corrige / evalúa / marca objeti-       Detecta necesidades e intereses / los
+                                 vos y contenidos. Los tutores guían el          participantes guían su aprendizaje y
+                                 aprendizaje en función de lo que con-           deciden qué quieren aprender y cómo.
+                                 sideran deben enseñar.
+
+         Concepción              Intolerancia ante el error, porque ge-          El error como parte del proceso mental
+          del error              nera hábitos incorrectos.                       de adquisición / del error se aprende.
+
+Fuente: Presentación de Mª del Mar Martín, especialista en comunicación - PESA Nicaragua, en el Taller Regional de Sistematiza-
+ción y Comunicación. Managua, nov. 2003.
+
+
+
+
+                                                                       Guía Metodológica para la Sistematización de Experiencias 21
+                                                                 Gráfico 3. La producción de conocimiento en el
+                                                                 proceso de sistematización
+La sistematización y la generación
+de conocimientos                                                 Visualizar
+
+
+
+
+T
+                                                                 Observar                 UNA PRÁCTICA
+       oda intervención sobre una realidad deter-
+                                                                 Estudiar
+       minada genera, por sí misma, un tipo de                                            • Comprendiéndola
+       conocimiento en quien la desarrolla. Esto es                                       • Distinguiendo sus compo-
+lo que llamamos comúnmente experiencia, la cual                                             nentes
+está relacionada con el sentido común.                                                    • Identificando sus relaciones
+La sistematización permite transformar la expe-                                           • Reconociendo su funciona-
+                                                                                            lidad e impacto
+riencia en conocimiento ordenado, fundamenta-
+do, transmisible a otros.
+
+
+De lo que se trata es de organizar los co-                                                     PARA
+
+nocimientos producidos en la práctica;
+contrastarlos con lo que se sabía de ante-                       • Aprehenderla, interiorizarla
+mano y con el conocimiento acumulado                             • Apropiarla a nivel mental
+(teoría).                                                        • Producir conocimiento
+
+
+                                                                                                  • Mejorarla,
+En el gráfico 3 se ilustra la generación de conoci-
+                                                                                                    transformarla
+mientos dentro del proceso de sistematización.                       CON EL FIN DE
+                                                                                                  • Generar pautas
+                                                                                                  • Reproducirla
+
+                                                               Fuente: CENET. 1er Taller de Sistematización. PESA Honduras y
+                                                               Sistema de Extensión Lempira (SEL), septiembre, 2003.
+
+
+
+
+Sistematización, investigación y evaluación
+
+
+E       ntre estas tres formas de aproximación a la            terios de diferenciación el objeto de conocimiento,
+        realidad existe también una estrecha vincu-            el interés principal y la finalidad de cada una de
+        lación. Así como las evaluaciones contienen            ellas.
+informaciones y valoraciones que pueden ser muy
+útiles para un proceso de sistematización, los re-
+sultados de una sistematización también pueden                 La sistematización busca reconstruir y re-
+nutrir una evaluación con importantes insumos. Por             flexionar sobre la experiencia tal como se
+otra parte, el uso de algunos métodos y técnicas               dio y no como hubiéramos querido que se
+de investigación es indispensable en los procesos
+de sistematización.                                            diera. En este aspecto se distancia de la
+                                                               evaluación, ya que no busca comprobar
+Pero, al mismo tiempo, hay diferencias que las dis-
+tinguen claramente. En el cuadro 5 se aprecian al-             ni valorar el logro de los objetivos, metas
+gunas de éstas; para ello, se han tomado como cri-             y resultados propuestos.
+
+
+
+
+22 Guía Metodológica para la Sistematización de Experiencias
+                     Cuadro 5. Vinculaciones entre sistematización, investigación y evaluación
+
+                                Sistematización                     Investigación                      Evaluación
+
+ Objeto de              Una práctica social o experiencia     Un aspecto o dimensión           Los resultados y logros
+ conocimiento           de intervención en la cual se han     de la realidad social            de un proyecto desde
+                        jugado roles protagónicos.            frente al cual el investi-       una perspectiva ajena al
+                                                              gador se sitúa externa-          proceso.
+                                                              mente.
+
+ Interés Principal      Rescatar el proceso, dar cuenta       Comprobar o descartar            Medir los resultados ob-
+                        de cómo se actuó, analizar los        hipótesis, clarificar su-        tenidos, el cumplimien-
+                        efectos de la intervención en las     puestos, analizar y des-         to de los objetivos, la
+                        familias, las relaciones que se ge-   cribir hechos, explicar re-      adecuación de los méto-
+                        neraron entre los diversos acto-      laciones causa-efecto.           dos, la eficiencia en el
+                        res del proceso, los factores que                                      uso de los recursos, el
+                        intervinieron para lograr o no los                                     impacto provocado.
+                        resultados.
+
+ Finalidad              Aprender de la experiencia para       Generar conocimiento             Recomendar modifica-
+                        mejorar la práctica.                  científico a partir de la        ciones y proponer mejo-
+                                                              realidad estudiada.              ras.
+
+
+
+
+Los métodos de sistematización
+
+
+P      ara lograr transformar la experiencia en cono-         el planteamiento básico de algunos métodos de
+       cimiento, al igual que para cualquier propósi-         sistematización, según diferentes escuelas o líneas
+       to riguroso de producción de conocimientos,            de pensamiento.
+se requiere trabajar con un método; es decir, con
+                                                              El recuadro da una idea de la diversidad de enfo-
+una herramienta que nos ayude a hacer mejor las
+                                                              ques metodológicos; pero, al mismo tiempo, revela
+cosas y que nos permita llegar más fácilmente al
+                                                              que existen fuertes similitudes entre unos y otros.
+resultado que buscamos.
+                                                              Las diferencias no son significativas, pues se refie-
+En el campo de la sistematización de experiencias             ren, por un lado, a la terminología empleada; y, por
+existe una gran cantidad de enfoques y de pro-                otro, así explicitan o no determinados momentos
+puestas metodológicas. En el cuadro 6 se aprecia              del proceso. Y, por último, se relacionan también
+                                                              al orden en que se ejecutan determinadas etapas.
+                                                              Pero, en esencia, todos ellos plantean como ele-
+                                                              mentos claves la recuperación de las experiencias y
+                                                              la reflexión crítica sobre las mismas para, finalmen-
+                                                              te, llegar a unas conclusiones que se traducirán en
+                                                              lecciones aprendidas.
+                                                              No existen métodos universales ni únicos, como
+                                                              tampoco existe un método de sistematización váli-
+                                                              do para todas las experiencias. Lo que existen son
+                                                              pautas y lineamientos que deben ser adaptados al
+                                                              tipo de experiencia que se desee sistematizar. El mé-
+                                                              todo a elegir debe ser interpretado y modificado en
+                                                              función del producto que queremos alcanzar.
+
+
+                                                                    Guía Metodológica para la Sistematización de Experiencias 23
+                                                                                                             Cuadro 6. Métodos de sistematización según diferentes escuelas
+
+                                                                 CELATS               Recuperación y or-       Delimitación del objeto y     Recuperación de       Análisis: operación     Síntesis: respues-      Exposición
+                                                                                      denamiento de la         objetivos de la sistemati-    la experiencia        de las preguntas y      ta a las pregun-
+                                                                 (1985)               experiencia              zación                        desde el objeto       recuperación de la      tas.
+                                                                                                                                                                   información
+
+                                                                 Taller Permanen-     Delimitación del         Diseño del proyecto           Reconstrucción        Análisis: hipótesis     Síntesis: respues-      Exposición
+                                                                 te CEAAL-PERU        objeto y objetivos                                     de la experiencia     explícitas, periodos    ta a las pregun-
+                                                                                      de la sistematiza-                                     desde el objeto       de la experiencia,      tas
+                                                                 (1988)               ción                                                                         formulación de
+                                                                                                                                                                   preguntas a cada
+                                                                                                                                                                   etapa y a todo el
+                                                                                                                                                                   proceso
+
+                                                                 Escuela para el      Delimitación de la       Descripción de la expe-       Registro ordena-      Periodos de la ex-      Análisis y conclu-      Redacción
+
+
+
+
+24 Guía Metodológica para la Sistematización de Experiencias
+                                                                 Desarrollo           experiencia a siste-     riencia a sistematizar        do de la expe-        periencia y tipifica-   sión
+                                                                                      matizar (tiempo y                                      riencia (cuadro       ción de etapas
+                                                                 (1991)               espacio) y del obje-                                   cronológico)
+                                                                                      to y objetivos
+
+                                                                 ALFORJA – Oscar      El punto de parti-       Las preguntas iniciales:      Recuperación del      La reflexión de         Los puntos de
+                                                                 Jara                 da: Haber partici-       ¿Para qué queremos sis-       proceso vivido:       fondo: ¿por qué         llegada: Formu-
+                                                                                      pado en la expe-         tematizar? (delimitar el      Reconstruir la        pasó lo que pasó?       lar conclusiones
+                                                                 (1994)               riencia. Tener re-       objetivo)                     historia, ordenar     Analizar, sinteti-      y comunicar
+                                                                                      gistros de la expe-                                    y clasificar la in-   zar e interpretar       aprendizajes
+                                                                                      riencia                  ¿Qué experiencias quere-      formación             críticamente el
+                                                                                                               mos sistematizar? (el ob-                           proceso
+                                                                                                               jeto)
+
+                                                                                                               ¿Qué aspectos centrales
+                                                                                                               nos interesa sistemati-
+                                                                                                               zar? (el eje de sistemati-
+                                                                                                               zación)
+
+                                                               Adaptado de: Marfil Francke y Ma. de la Luz Morgan. “La Sistematización: apuesta por la generación de conocimientos a partir de las Experiencias de Promoción”.
+                                                               Escuela para el Desarrollo, Lima, 1995.
+Capítulo II
+
+
+
+
+ Guía Metodológica para la Sistematización de Experiencias 25
+                                                                                  Gráfico 4. Esquema general del proceso de sistematización
+
+
+
+                                                                   ETAPAS                                PASOS                                     PRODUCTOS
+
+
+
+
+                                                                                                Delimitación del objetivo
+
+
+                                                                                                  Definición del objeto
+                                                                                                                                                       Plan de
+                                                               1. Planificación                                                                    Sistematización
+                                                                                                    Precisión del eje
+
+
+                                                                                                 Definición del método
+
+
+
+
+26 Guía Metodológica para la Sistematización de Experiencias
+                                                                                            Recopilación de la información
+                                                                                                      y devolución
+
+                                                                                            Ordenamiento de la información
+                                                               2. Recuperación,
+                                                                                                                                                  Informe Técnico
+                                                                   análisis e
+                                                                interpretación               Análisis e interpretación crítica
+
+
+                                                                                               Síntesis de los aprendizajes
+
+
+
+
+                                                                                              Estrategia de comunicación
+
+                                                                                                                                                     Documento
+                                                                  3. Plan de                    Diseño y elaboración de                       de estrategia y materiales
+                                                                Comunicación                           materiales                                     de difusión
+
+                                                                                                Eventos de socialización
+Metodología de la sistematización
+
+
+C       omo resultado del análisis de los diversos
+        enfoques metodológicos de sistematiza-
+        ción4, se ha optado por dividir el proceso
+en tres grandes etapas, como se presenta a con-
+tinuación:
+
+ Cuadro 7. Etapas del proceso de sistematización
+
+ Etapa 1      Planificación de la sistematización.
+
+ Etapa 2      Recuperación, análisis e interpretación
+              de la experiencia.
+
+ Etapa 3      Comunicación de los aprendizajes.
+
+
+Para cada una de estas etapas se han establecido
+los tipos de productos esperados al finalizarla, los
+correspondientes pasos metodológicos a ser ejecu-
+tados, así como los elementos a tener en cuenta en
+la ejecución de cada uno de ellos.
+
+
+
+
+ETAPA 1: Planificación del proceso
+
+
+E     sta etapa corresponde al diseño del proceso
+      de sistematización; su producto deberá ser
+      un documento que describa el Plan de Sis-
+tematización.
+                                                             Para esta etapa se proponen cuatro pasos meto-
+                                                             dológicos:
+                                                             1. Delimitación del objetivo.
+                                                             2. Definición del objeto.
+Para llegar a ello, y por tratarse de una etapa de           3. Identificación del eje de sistematización.
+formulación, lo cual implica la reflexión grupal, lo         4. Definición del método a utilizar.
+más recomendable es realizar un taller en el que
+participe todo el equipo: tanto los responsables o           A continuación se describe cada uno de ellos.
+directivos del proyecto, como el personal técnico.
+Hay que tener en cuenta que uno de los rasgos más             Paso 1 Delimitación del objetivo
+importantes de los procesos de sistematización es
+su carácter participativo. En algunos casos cabría           Este primer paso consiste en definir el o los resul-
+plantearse la posibilidad de que participen algunos          tados que se esperan obtener con la sistematiza-
+representantes de las familias participantes.                ción en términos de productos, así como la utilidad
+
+
+
+4 Análisis realizado durante el Taller Regional de Sistematización y Comunicación de los PESA de Centroamérica, noviem-
+bre de 2003.
+
+
+                                                                   Guía Metodológica para la Sistematización de Experiencias 27
+que ésta tendrá para la institución y, eventualmen-            PESA, que tiene entre sus responsabilidades la trans-
+te, fuera de ella.                                             ferencia y adopción de tecnología a los pequeños
+                                                               productores, está interesada en conocer experien-
+Para ello, el equipo, junto con los actores directos           cias de extensión rural que permitan abarcar un ma-
+de la experiencia, deberán plantearse estas pregun-            yor número de familias. En este caso, el objetivo de
+tas básicas:                                                   la sistematización podría ser: Obtener de las expe-
+• ¿Para qué sistematizar?                                      riencias de extensión del PESA elementos para
+                                                               mejorar los sistemas de extensión actualmente
+• ¿Qué producto queremos obtener?
+                                                               en marcha por parte del Gobierno.
+• ¿Qué utilidad tendrá para nosotros y para las ins-
+  tituciones y familias participantes?
+                                                               Paso 2 Definición del objeto
+• ¿Para quién más podría ser útil?
+                                                               Una vez definido el objetivo de la sistematización,
+La formulación del objetivo deberá responder a al-             debemos definir su objeto; es decir, la o las expe-
+gunas de esas preguntas, la mayoría de las cuales              riencias que queremos sistematizar. En este caso,
+tienen que ver con la utilidad de la sistematización.          las preguntas a plantearse son las siguientes:
+Sin embargo, hay que tener en cuenta que, si bien
+ésta resulta evidente, en la medida que nos propor-            • ¿Qué experiencia vamos a sistematizar?
+ciona aprendizajes para la retroalimentación y nos
+permite mejorar nuestras prácticas, también es cier-           • ¿Sistematizaremos toda la experiencia, o sólo un
+to que tiene algunas limitaciones. En este sentido,              aspecto o parte de la misma?
+cabe mencionar que la sistematización se realiza so-           • ¿Abarcaremos sólo un período o una etapa de-
+bre una experiencia en particular, lo que limita las             terminada?
+posibilidades de efectuar generalizaciones. Este as-
+pecto la diferencia de la investigación científica.            • ¿Con cuáles criterios seleccionaremos la experien-
+                                                                 cia y qué ponderación le daremos a cada uno de
+En términos generales, para formular el objetivo de              éstos?
+la sistematización, hay que tener presentes los ob-
+jetivos del proyecto o experiencia a sistematizar.             Es importante delimitar adecuadamente la experien-
+                                                               cia, no sólo en el tiempo, sino también en el espa-
+Para el Programa PESA, un ejemplo de objetivo de               cio. Procuraremos no abarcar demasiado, a riesgo
+sistematización podría ser el siguiente: Una insti-            de quitarle profundidad a nuestro análisis. En este
+tución gubernamental involucrada en el Programa                punto, la sistematización puede ser utilizada para
+                                                               analizar una experiencia determinada a lo largo del
+                                                               proceso que presenta alguna peculiaridad y que se
+                                                               quiere comprender de forma integral.
+                                                               Para el Programa PESA hay tres criterios generales
+                                                               que deben estar siempre presentes en la selección
+                                                               de las experiencias a sistematizar:
+                                                               • Que contribuyan a mejorar la seguridad alimen-
+                                                                 taria.
+                                                               • Que respondan a las necesidades y demandas de
+                                                                 la población.
+                                                               • Que contribuyan a la generación de estrategias y
+                                                                 políticas locales o nacionales.
+
+
+
+
+28 Guía Metodológica para la Sistematización de Experiencias
+Por otra parte, existen unos criterios universales que         Si el proyecto ya terminó, sabremos los resultados
+pueden ser útiles para seleccionar las experiencias            y el impacto que ha tenido, lo cual nos dará todos
+a sistematizar:                                                los elementos para su selección en función de es-
+                                                               tos criterios; pero, si el proyecto aún está en cur-
+• Relevancia                                                   so, tendremos que basarnos en ciertos indicios que
+• Validez                                                      nos permitan estimar el impacto que tendrá en re-
+• Aplicabilidad                                                lación con ellos. Para definir el grado de incidencia
+                                                               que cada uno de estos criterios puede tener respec-
+• Innovación
+                                                               to a una experiencia determinada, algunas de las
+• Sostenibilidad                                               preguntas siguientes podrían ser útiles, a manera
+                                                               de indicadores (Véase el cuadro 8).
+
+                  Cuadro 8. Criterios e indicadores para seleccionar experiencias a sistematizar
+
+ Relevancia              • ¿Tiene significación, valor, importancia?
+
+                         • ¿Sobresale, resulta, es esencial?
+                         • ¿Para quién?
+
+                         • ¿Para qué?
+
+                         • ¿En qué contexto?
+
+ Validez                 • ¿Hay correspondencia entre los resultados obtenidos y los objetivos que estaban pro-
+                           puestos?
+
+                         • ¿El método logra propósitos originales?
+
+                         • ¿Es posible obtener resultados parecidos en condiciones similares?
+
+ Aplicabilidad           • ¿Es aprovechable?
+
+                         • ¿Tiene utilidad?
+
+                         • ¿Ofrece soluciones?
+
+                         • ¿Es posible replicarla? ¿Con qué costo?
+
+ Innovación              • ¿Modifica actuaciones rutinarias?
+
+                         • ¿Enriquece teoría y práctica?
+
+                         • ¿Facilita avances y evolución?
+
+                         • ¿Presenta nuevas alternativas?
+
+ Sostenibilidad          • Las tecnologías, métodos o procesos promovidos, ¿han sido integrados por los produc-
+                           tores?
+
+                         • ¿Es posible que sus efectos perduren a largo plazo?
+
+                         • ¿Implican dependencia o generan recursos para la autosuficiencia?
+
+Fuente (parcial): CENET. 1er Taller de Sistematización. PESA Honduras y Sistema de Extensión Lempira (SEL), septiembre de
+2003.
+
+
+
+
+                                                                    Guía Metodológica para la Sistematización de Experiencias 29
+Aparentemente, estos criterios sólo serían útiles              ejecutado acciones que pueden haber influido ne-
+cuando se trata de experiencias exitosas o que han             gativamente en los resultados del proyecto, la sis-
+destacado por alguno de esos aspectos, lo cual es              tematización puede aportar igualmente lecciones
+cierto, pero justificable en la medida que, en la ma-          enriquecedoras; en este caso, identificar los facto-
+yoría de los casos, se tratará de sistematizar este            res o motivos del fracaso nos ilustrará acerca de lo
+tipo de experiencias. En el caso de las experiencias           que no debe hacerse en determinadas situaciones
+fracasadas, o en las que ha habido errores o se han            o bajo ciertas condiciones.
+
+
+    La sistematización de “buenas prácticas”
+
+
+
+    E       n el caso específico de la sistematización         La FAO define el concepto de buenas prácti-
+            de experiencias basadas en la aplicación           cas como:
+            de “buenas prácticas” agrícolas, fores-            “La aplicación del conocimiento disponible a
+    tales, pecuarias y otras (actividades rurales no           la utilización sostenible de los recursos natura-
+    agrícolas, agroindustria, …), la aplicación del            les básicos para la producción, en forma bené-
+    criterio validez no sólo deberá considerar la va-          vola, de productos agrícolas alimentarios y no
+    lidación técnica de las mismas, la cual, si bien es        alimentarios inocuos y saludables, a la vez que
+    necesaria, se rige por pautas y normas técnicas            procuran la viabilidad económica y la estabili-
+    estándar que, por lo general, no toman en cuen-            dad social”5.
+    ta las condiciones socioeconómicas de la pobla-
+    ción local. También deberá considerar aspectos             La experiencia de los PESA en Centroamérica ha
+    como el grado de aceptación de la tecnología,              permitido definir algunas orientaciones para se-
+    la capacidad local para su adopción, el costo, la          leccionar este tipo de prácticas, entendidas como
+    accesibilidad de los insumos necesarios para su            procesos o tecnologías exitosas y fácilmente re-
+    aplicación, su armonización con ciertas prácticas          plicables:
+    tradicionales, etc.                                        • Que contribuyan a reducir la vulnerabilidad y
+                                                                  a diversificar riesgos frente a condiciones cli-
+                                                                  matológicas adversas.
+                                                               • Que mejoren ingresos que permitan aumentar
+                                                                 el acceso a alimentos (relacionadas o no con
+                                                                 la agricultura).
+                                                               • Que hayan surgido como respuesta a deman-
+                                                                 das de la población participante.
+                                                               • Que sean sencillas y de bajo costo, que se co-
+                                                                 rrespondan con la disponibilidad de activos y
+                                                                 recursos de la población participante; que su
+                                                                 adopción y sostenibilidad no dependa predo-
+                                                                 minantemente de recursos extraordinarios.
+                                                               • Que hayan sido identificadas, probadas y vali-
+                                                                 dadas por la propia población para contribuir
+                                                                 a su seguridad alimentaria y nutricional.
+
+
+
+
+5   FAO. Las Buenas Prácticas Agrícolas. Programa 21, Roma, junio de 2002.
+
+
+30 Guía Metodológica para la Sistematización de Experiencias
+   • Que fortalezcan las organizaciones de pro-
+     ducción e incrementen la participación de las
+     comunidades más pobres en las instituciones
+     descentralizadas del Estado.
+   • Que no consuman demasiado tiempo de tra-
+     bajo y, por tanto, permitan a los miembros
+     de la familia dedicarse a otras actividades que
+     producen alimentos o generan ingresos.
+   Las buenas prácticas a sistematizar siempre de-
+   berán considerar la perspectiva de las familias
+   participantes, tomando en cuenta que la expe-
+   riencia elegida responda afirmativamente a las
+   siguientes cuestiones:6
+   • ¿Percibe la familia una necesidad de cambiar
+     su estrategia, sistema o práctica?
+   • ¿Percibe la familia ventajas o beneficios en
+     el cambio? ¿Tiene valor de uso para las fa-
+     milias?
+   • ¿Tiene la familia los recursos necesarios para
+     adoptar el sistema o prácticas alternativas?
+
+
+Para el ejemplo de extensión agropecuaria que men-            Las respuestas a estas preguntas son fundamenta-
+cionamos en el paso 1, el objeto de sistematización           les, ya que permitirán orientar todo el trabajo si-
+podría ser: La experiencia de asistencia técnica              guiente; en particular, el proceso de recopilación de
+grupal a través de escuelas de campo desarro-                 la información, dirigiéndolo hacia el enfoque que
+llada por el PESA en las áreas del trópico seco en            interesa destacar. A su vez, permitirá reconstruir la
+los últimos tres años.                                        experiencia en función del mismo.
+                                                              El eje permite precisar el enfoque de la sistemati-
+Paso 3 Precisión del eje de sistematización                   zación. Una misma experiencia puede ser sistema-
+                                                              tizada desde varios ejes, conforme a lo que más
+Una vez seleccionada y definida la experiencia a sis-
+                                                              interese o se requiera. Se debe formular de mane-
+tematizar, debemos plantearnos las preguntas:
+                                                              ra coherente al objetivo y al objeto de la sistemati-
+• ¿Por qué queremos sistematizar esta experiencia             zación; su definición facilita de manera práctica el
+  y no otra?                                                  proceso, y evita que las personas que estén siste-
+                                                              matizando se pierdan, incorporando aspectos su-
+• ¿Cuál será el enfoque central, el hilo conductor            perfluos de la experiencia.
+  que atraviese el análisis de toda la experiencia?
+                                                              El procedimiento recomendado7 para definir el eje
+• ¿Qué aspectos centrales de esa experiencia nos              de sistematización es el siguiente:
+  interesa sistematizar?
+
+
+
+6 Shirar, A. J. (2001) The Dynamics of Agricultural Intensification and Resources Conservation in the Buffer Zone of the
+Mayan Biosphere Reserve, Petén, Guatemala. Human Ecology 29 (1):27-48.
+7 Adaptado de J.A. Berdegué, A. Ocampo y G. Escobar. 2000. Sistematización de experiencias locales de desarrollo agrí-
+cola y rural. Guía metodológica. Fidamérica-Preval.
+
+
+                                                                    Guía Metodológica para la Sistematización de Experiencias 31
+1. Establecer el motivo por el cual existe interés en              Paso 4 Definición del método
+esta experiencia; tanto si se trata de una experiencia
+positiva o fracasada, e interesa conocer las causas               En este momento del proceso las preguntas perti-
+de los aciertos o errores, como si es una experien-               nentes son las siguientes:
+cia en curso en la que se han detectado elementos                 • ¿Qué método vamos a elegir?
+innovadores e interesa analizarlos.
+                                                                  • ¿Qué pasos vamos a seguir?
+En el caso del ejemplo, se trataría de establecer el
+motivo por el cual la experiencia de las escuelas                 • ¿En qué momento vamos a hacer la sistemati-
+de campo es innovadora.                                             zación?
+
+2. Cuestionarse sobre cuál aspecto específico ha                  • ¿Quién o con quiénes se va a sistematizar?
+podido ser exitoso o fracasado, o bien, en qué as-
+                                                                  • ¿Cómo vamos a hacer la sistematización?
+pecto ha sido innovador.
+                                                                  Las dos primeras preguntas, sobre el método a ele-
+En el caso del ejemplo, podríamos decir que: La me-
+                                                                  gir y los pasos a seguir, podrían ser innecesarias en
+todología de escuelas de campo es innovadora,
+                                                                  este caso. Hay que tener en cuenta que ello ya está
+pues ha logrado que los hombres y las mujeres
+                                                                  definido en la propuesta metodológica y en los diver-
+que han participado en la experiencia se encuen-
+                                                                  sos pasos que se proponen en la presente Guía cuyo
+tren preparados para afrontar, a través del análi-
+                                                                  propósito es, justamente, proporcionar a los equipos
+sis colectivo y participativo, las dificultades exis-
+                                                                  de los PESA centroamericanos un método adaptado
+tentes en la comunidad.
+                                                                  a sus necesidades y a sus particularidades.
+Así, la sistematización debería centrarse en este eje
+                                                                  La tercera pregunta, referida al momento de iniciar
+y no en otro. Si a medida que se va desarrollando el
+                                                                  la sistematización, constituye un aspecto importan-
+proceso se encuentra que existe otro punto de vista
+                                                                  te a considerar en esta fase del proceso. Existen bá-
+para analizar esta experiencia, deberá desarrollarse
+                                                                  sicamente tres posibilidades que dan lugar a una
+otro ejercicio de sistematización. Se recomienda evi-
+                                                                  tipología de los procesos de sistematización en fun-
+tar la sistematización de una experiencia a través de
+                                                                  ción del momento (véase el cuadro 9).
+varios ejes, pues llevaría a confusión.
+
+                        Cuadro 9. Tipos de sistematización en función del momento de inicio
+
+  Retrospectiva            • Se realiza cuando la experiencia ya ha sido concluida.
+
+                           • Implica el rescate y reconstrucción de la experiencia.
+
+                           • Sus resultados se orientan a mejorar futuras intervenciones similares.
+
+  Correctiva               • Se inicia durante la ejecución de la experiencia; implica hacer “un alto en el camino” para
+                             analizarla y rescatar lo aprendido.
+
+                           • Sus resultados buscan rectificar o reorientar las acciones en curso para mejorar la inter-
+                             vención.
+
+  Prospectiva              • Se realiza desde el inicio de la experiencia.
+
+                           • Supone el desarrollo sistemático de la experiencia.
+
+Fuente: CENET. Taller de Sistematización. PESA Honduras y Sistema de Extensión Lempira (SEL), septiembre de 2003.
+
+
+
+
+32 Guía Metodológica para la Sistematización de Experiencias
+En todas ellas se deberán desarrollar tareas de do-              Siempre se deberán aprovechar las fortalezas de las
+cumentación y recopilación de información, simul-                diferentes personas que intervengan en momen-
+táneamente al desarrollo de la experiencia.                      tos específicos. Por ejemplo, es posible que algunas
+                                                                 personas, con escasas habilidades para la escritura,
+Hay una cuarta modalidad, poco común —pero no                    sean buenas para realizar entrevistas cualitativas o
+por ello menos interesante—: es la llamada sistema-              para analizar la información.
+tización reactiva, la cual se realiza cuando ha trans-
+currido cierto tiempo de concluida la experiencia.               En cuanto a cómo hacer la sistematización, nos re-
+Su particularidad radica en que, a la información                mite al tema de la operación del método. Es decir,
+sobre el desarrollo de la experiencia, se agrega in-             a la definición de aspectos como: en qué plazos se
+formación sobre el impacto que ha tenido en la po-               va a hacer la sistematización, con qué recursos se
+blación beneficiaria o en la zona, lo cual ofrece la             va a contar, etc. Todo lo anterior deberá estar de-
+posibilidad de identificar los elementos claves que              bidamente especificado en el documento, produc-
+incidieron en los efectos a largo plazo.                         to de esta etapa de diseño. Éste es el denominado
+                                                                 Plan de Sistematización, sobre el cual se presentan
+En lo que se refiere a quiénes y con quiénes se hará             algunas consideraciones a continuación.
+la sistematización, es fundamental la participación
+tanto de los miembros del equipo ejecutor, como
+                                                                 El Plan de Sistematización
+de los actores directos de la experiencia; es decir, de
+representantes de las familias participantes.                    Este documento deberá contener una descripción
+                                                                 detallada de cómo se ejecutará y qué se logrará
+Con relación a la participación del equipo ejecutor,
+                                                                 mediante la sistematización de la experiencia. Para
+se sugiere que no se involucre a todos los miembros
+                                                                 su elaboración y presentación, proponemos la es-
+del equipo que participó o que participa en la expe-
+                                                                 tructura y los contenidos siguientes (Véase el cua-
+riencia; por un lado, porque no es adecuado desli-
+                                                                 dro 10):
+gar a todo un equipo de sus actividades en curso y,
+por otro, porque no todos tendrán, necesariamente,
+las aptitudes, conocimientos y habilidades para la
+redacción y la comunicación, cualidades indispen-
+sables para la tarea de sistematización.
+
+                  Cuadro 10. El plan de sistematización: Propuesta de estructura y contenidos
+
+  • Introducción y Justificación: Antecedentes de la experiencia, breve resumen de la misma (dónde y cuándo
+    se desarrolló, quiénes participaron, con qué objetivos, estrategia de la intervención, principales resultados,
+    logros y limitaciones) y explicación del porqué de la necesidad de sistematizarla.
+
+  • Objetivos: Síntesis de lo que se espera alcanzar con la sistematización en términos de resultados: productos,
+    procesos, aprendizajes, etc., y a quién o a quiénes beneficiará; priorización de objetivos y articulación entre
+    éstos.
+
+  • Metodología: Presentación y fundamentación del método elegido para la sistematización; descripción de
+    actividades (pasos y fases que se seguirán) y procedimientos (técnicas e instrumentos), fuentes de información
+    que serán usadas; definición de responsabilidades, etc.
+
+  • Recursos: Estimación de los materiales y recursos humanos y financieros que serán necesarios para el buen
+    cumplimiento de la actividad.
+
+  • Cronograma: Distribución de las actividades en el tiempo, dentro de un plazo adecuado para realizar el pro-
+    ceso.
+
+Fuente: M. Francke y M. L. Morgan. La Sistematización: apuesta por la generación de conocimientos a partir de las Experiencias
+de Promoción. Escuela para el Desarrollo, Lima, 1995.
+
+
+
+
+                                                                       Guía Metodológica para la Sistematización de Experiencias 33
+ETAPA 2: Recuperación, análisis e interpretación de la experiencia
+
+
+É
+       sta es la etapa de sistematización de la ex-            Para ello, es importante que en este momento to-
+       periencia propiamente dicha. Su producto                memos en cuenta los ejes de sistematización esta-
+       final será un documento que, esencialmente,             blecidos anteriormente para, en función de ellos,
+dará cuenta de la experiencia sistematizada y de los           plantearnos las preguntas más pertinentes en esta
+aprendizajes obtenidos de ella, tanto para el equi-            fase:
+po ejecutor, como para las familias participantes
+en el proyecto. Dicho documento, que constituirá               • ¿Qué información secundaria está disponible?
+el informe técnico, deberá desarrollar claramente              • ¿Qué información primaria requerimos?
+cuatro aspectos fundamentales:
+                                                               • ¿Qué técnicas e instrumentos usaremos para ob-
+• La situación inicial (antes de la intervención).               tener la información primaria?
+• El proceso de intervención.
+• La situación final o actual y,
+• Las lecciones aprendidas.
+
+Para esta etapa se han propuesto los cuatro pasos
+siguientes:
+1. Recopilación de la información.
+2. Ordenamiento de la misma.
+3. Análisis e interpretación crítica de la experiencia.
+4. Síntesis de los aprendizajes.
+
+
+Paso 1 Recopilación de la información
+Éste es un momento crucial del proceso, ya que a
+través de la recopilación obtendremos todos los                De toda la información que nos interesa recoger,
+elementos que nos permitirán reconstruir la expe-              hay algunos aspectos esenciales para reconstruir la
+riencia en toda su dimensión. Por tanto, de ello de-           experiencia que no deberán dejarse de lado (Véa-
+penderá la validez de nuestro análisis y la interpre-          se el cuadro 11).
+tación que hagamos de la experiencia.
+
+                 Cuadro 11. Información básica requerida para la reconstrucción de la experiencia
+
+  • ¿Cuál era la situación inicial, antes de la intervención? (¿Qué problemas motivaron la intervención?)
+
+  • ¿Qué objetivos se plantearon y qué acciones se tomaron para resolver esos problemas?
+
+  • ¿Qué factores del contexto dificultaron el proceso?
+
+  • ¿Qué factores del contexto favorecieron el proceso?
+
+  • ¿Cuáles han sido las principales etapas o momentos del proceso?
+
+  • ¿Cuál es la situación actual? (¿Qué cambios se produjeron y qué impacto han tenido?)
+
+  • ¿Qué recomendaciones surgen para el futuro?
+
+
+
+
+34 Guía Metodológica para la Sistematización de Experiencias
+La información secundaria                                        La recopilación de la información más adecuada
+                                                                 para la sistematización de una experiencia requiere
+Esta información abarca todo tipo de documentos,
+                                                                 de técnicas analíticas que permitan ubicar rápida-
+escritos o no; disponibles en el proyecto (informes,
+                                                                 mente los contenidos y los datos que se necesitan.
+diagnósticos, líneas de base, reportes técnicos, ayu-
+                                                                 Algunas de las técnicas para el tratamiento de la in-
+da memorias, planes operativos, cuadernos de cam-                                                                8
+                                                                 formación se describen en los cuadros 12 y 13 .
+po, memorias de talleres, evaluaciones, estudios,
+publicaciones, encuestas, datos estadísticos, mate-
+rial fotográfico, videos, entrevistas grabadas, etc.);                        Cuadro 12. Técnicas de lectura
+como fuera de él, es el caso de personas o institu-
+ciones que han participado de alguna manera y que                     Tipo de lectura                     Objetivo
+podrían disponer de documentos adicionales a los
+                                                                   Lectura de explora-          Conocer sobre la experien-
+que el proyecto posee. Tampoco hay que olvidar la
+                                                                   ción                         cia.
+bibliografía general y otras publicaciones y materia-
+les relacionados con el tema de la experiencia.                    Lectura de búsqueda          Localizar información es-
+                                                                   de datos                     pecífica y datos.
+Se deberá prestar especial atención a la información
+que permita analizar aspectos claves de los actores                Lectura crítica              Comprender sobre la expe-
+involucrados en la situación inicial, en el proceso                                             riencia.
+de intervención y en la situación actual. Si bien será
+                                                                 Fuente: Presentación sobre técnicas para el manejo de la infor-
+necesario recurrir a documentación sobre todas las               mación, recopilada en la sistematización realizada por María
+etapas del proceso de ejecución de la experiencia,               del Mar Martín en Taller de sistematización PESA Nicaragua,
+este tipo de información será particularmente útil               mayo de 2004.
+para describir la situación inicial. También es impor-
+tante la información sobre las actividades que reali-
+zaron personas que ya no forman parte del proyec-
+to, o que ya no se encuentran en la zona.
+
+
+                                        Cuadro 13. Técnicas para localizar ideas
+
+         Anotaciones                                    Subrayado                                      Acotaciones
+
+  Las ideas principales en el       Localiza ideas que se pueden jerarquizar por
+                                                                                             Símbolos para señalar
+  margen                            colores
+
+  “Apropiación de la incor-         Ej: “Hacer abono orgánico cuesta demasiado               fl Importante
+  poración del rastrojo al          trabajo, el agricultor debe ser hábil e inteligen-
+  suelo”.                           te, e integrar la materia orgánica en el terreno         ? Dudas
+                                    con todo lo que es desperdicio y que quede y             + Ampliar
+                                    ahí le está integrando la materia orgánica, una
+                                    abonera no es preciso porque ahí en el terreno
+                                    le está integrando la materia orgánica”.
+
+Fuente: Presentación sobre técnicas para el manejo de la información, recopilada en la sistematización realizada por Mª del Mar
+Martín en Taller de sistematización PESA Nicaragua, mayo de 2004.
+
+
+
+
+8 Las técnicas de lectura y de localización, descritas en los cuadros 12 y 13, son igualmente aplicables al tratamiento
+y procesamiento de información primaria, por lo que se recomienda su utilización.
+
+
+                                                                       Guía Metodológica para la Sistematización de Experiencias 35
+La información primaria                                        que tuvieron relación con la experiencia (autorida-
+                                                               des municipales, líderes de la comunidad, de ONG,
+Es importante identificar claramente los diversos
+                                                               de entidades gubernamentales, de proyectos, di-
+actores involucrados (Véase el cuadro 14). Ésto per-
+                                                               rigentes o representantes de asociaciones y gru-
+mitirá establecer una lista de potenciales informan-
+                                                               pos locales, instituciones religiosas, etc.) y, entre
+tes, sobre la cual después se podrá decidir a quié-
+                                                               los ‘testigos’ de la experiencia, el cura, el maestro
+nes entrevistar, según los criterios de selección que
+                                                               o la maestra, otros líderes locales, algunos padres
+se establezcan.
+                                                               de familia, etc.
+                                                               Para obtener de los informantes información con-
+  Cuadro 14. Identificación de los tipos de actores
+                                                               fiable, pertinente, de calidad y lo suficientemente
+      Actores directos                Actores indirectos       profunda, las técnicas a utilizar para la recopilación
+                                                               de la información deben ser las más adecuadas.
+  Son las personas o gru-          Son las personas o gru-     Existen dos técnicas comúnmente utilizadas, cuan-
+  pos que:                         pos que:                    do se trata de obtener información cualitativa: las
+                                                               entrevistas con profundidad y los talleres con gru-
+  • Han recibido los bene-         Aunque no pueden ser
+                                                               pos focales.
+    ficios o perjuicios di-        considerados actores di-
+    rectos de la experien-         rectos, sus acciones y
+    cia.                           decisiones han tenido       La entrevista con profundidad
+                                   una influencia impor-
+  • Han participado en la          tante en el desarrollo de   Es una entrevista individual o familiar, cuya carac-
+    toma de decisiones de          la experiencia; o bien      terística principal es que tiene la apariencia de una
+    la experiencia.                han sido, de alguna ma-     conversación, por lo que debe darse en un ambien-
+  • Han aportado recursos          nera, testigos especiales   te distendido y de cordialidad. Se estructura sobre
+    materiales, humanos            de la misma y su punto      la base de una guía de entrevista, la cual puede
+    o financieros, utiliza-        de vista puede ser de       consistir en un listado de temas, a partir del cual se
+    dos durante la expe-           interés para la sistema-    formularán las preguntas, o bien en un cuestiona-
+    riencia.                       tización.                   rio, que estará conformado básicamente por pre-
+                                                               guntas abiertas.
+Fuente: Adaptado de J.A. Berdegué, A. Ocampo y G. Escobar.
+2000. Sistematización de experiencias locales de desarrollo    La guía de la entrevista responderá al eje de la sis-
+agrícola y rural. Guía metodológica. Fidamérica-Preval.        tematización, y no incluirá muchos otros temas re-
+                                                               lacionados con la experiencia. Debe abarcar los tres
+La selección de los informantes debe ser cuidado-
+                                                               momentos básicos de ésta: la situación inicial, la
+sa. Los informantes elegidos deberán ser personas
+                                                               fase de intervención y la situación actual, así como
+representativas de las características del grupo so-
+                                                               las lecciones aprendidas o recomendaciones para
+cial estudiado y, de preferencia, tener facilidad para
+                                                               el futuro. Aunque admite la posibilidad de formu-
+expresar sus opiniones e ideas. Además, existen in-
+                                                               lar nuevas preguntas, siempre y cuando esto se jus-
+formantes claves que, forzosamente, deberán ser
+                                                               tifique en la línea del trabajo prevista, no se debe
+entrevistados, ya sea por el papel que han jugado,
+                                                               olvidar que se trata de recoger información cuali-
+o por el grado de participación que han tenido en
+                                                               tativa.
+el proyecto, por su liderazgo reconocido en la co-
+munidad, etc.                                                  En torno a lo anterior, se deberá respetar un orden
+                                                               cronológico: no saltar etapas, y procurar agotar la
+Según la clasificación señalada en el cuadro 14, en
+                                                               primera, antes de pasar a la siguiente, a fin de evi-
+el caso del PESA, entre los actores directos habría
+                                                               tar confusiones.
+que considerar a las familias y grupos participan-
+tes en el proyecto; al gobierno de cada país y, en             Una regla general para elaborar las preguntas, es ve-
+la medida de sus aportes a la experiencia, al perso-           rificar si se han cubierto las seis preguntas básicas:
+nal directivo, técnico y administrativo que partici-           ¿Qué? ¿Quién? ¿Cómo? ¿Cuándo? ¿Dónde? ¿Por
+pó, a la FAO y el donante. Entre los actores indi-             qué? Éstas nos permiten ubicar los temas, (objetos,
+rectos, básicamente se incluiría a los actores locales         individuos, acciones, procesos, etc.) en el tiempo y
+
+
+
+36 Guía Metodológica para la Sistematización de Experiencias
+en el espacio, así como las razones, circunstancias,             tionarios con preguntas cerradas (en los que se mar-
+procedimientos, etc. A éstas pueden añadirse otras,              can las respuestas), y su aplicación muchas veces se
+simplemente agregando algunas preposiciones bá-                  asemeja más a un interrogatorio que a una entrevis-
+sicas; por ejemplo: ¿De qué? ¿Con qué? ¿Para qué?                ta. La entrevista con profundidad, por el contrario,
+¿De quién? ¿Para quién?, etc.                                    parte de un enfoque horizontal y participativo, co-
+                                                                 municación de doble vía, propia del modelo I ↔ M
+En el cuadro 15 se incluye un ejemplo simplificado               ↔ I (Interlocutor ↔ Medio ↔ Interlocutor); su idea
+de guía de entrevista.                                           principal es crear un clima de confianza que gene-
+Es importante notar que la entrevista con profundi-              re un diálogo, a fin de compartir y analizar, junto
+dad se diferencia considerablemente de la encuesta               con el entrevistado, para aprender y compartir de
+cuantitativa. Esta última se basa en el uso de cues-             su experiencia y obtener información.
+
+
+                                       Cuadro 15. Ejemplo de guía de entrevista
+
+  Nombre del entrevistado:
+
+  Nombre del entrevistador:
+
+  Fecha:                               Lugar:                                    Comunidad:
+
+
+
+  Tema                                              Preguntas
+
+  Situación inicial                                 Ejemplo: ¿Qué cultivos sembraba antes de que comenzara este
+                                                    proyecto?
+
+
+
+
+  Proceso de intervención                           Ejemplo: ¿Qué acciones han desarrollado en los últimos tres años
+                                                    que le han permitido las innovaciones productivas?
+
+
+
+
+  Situación final                                   Ejemplo: ¿Cómo planifica actualmente su producción?
+
+
+
+
+  Lecciones aprendidas                              Ejemplo: ¿Qué cambiaría y qué no cambiaría de la asistencia téc-
+                                                    nica que ha recibido a través de las escuelas de campo?
+
+Fuente: Adaptado de J.A. Berdegué, A. Ocampo y G. Escobar. 2000. Sistematización de experiencias locales de desarrollo agrícola
+y rural. Guía metodológica. Fidamérica-Preval.
+
+
+
+
+                                                                        Guía Metodológica para la Sistematización de Experiencias 37
+Para lograr estas condiciones, es necesario tener en cuenta algunas recomendaciones que se apuntan en
+el cuadro 16.
+
+                         Cuadro 16. Entrevistas con profundidad: Algunas recomendaciones
+
+  a) Explicar claramente, antes del día de la entrevista y nuevamente al momento de realizarla, el objetivo que se
+     persigue. Hay que destacar la importancia y el valor de la información que brinde la persona entrevistada,
+     como protagonista de la experiencia, así como el carácter reservado o anónimo de la misma.
+
+  b) Fijar la cita para la entrevista en el lugar, día y hora que mejor se acomode a la persona entrevistada, especi-
+    ficando el tiempo que durará (de preferencia no más de una hora), a fin de no interferir con sus actividades y
+    no dar la sensación de que se le quitará parte de su tiempo que, para él o ella, es importante.
+
+  c) Acordar entrevistas únicamente con las personas que están dispuestas a brindarlas; frente a personas que se
+     muestran desconfiadas o reticentes, es mejor no insistir.
+
+  d) Realizar la entrevista entre dos personas: mientras una hace las preguntas (conversa con el entrevistado) la
+    otra escribe las respuestas; de esta manera se registra más información y, al mismo tiempo, se mantiene el
+    carácter de conversación que debe tener la entrevista.
+
+  e) Usar una grabadora para registrar las entrevistas puede ser muy útil, ya que permite captar la totalidad de las
+     respuestas; también es recomendable usar una cámara fotográfica para documentarlas. Sin embargo, hay que
+     tener en cuenta que hay personas que se sienten incómodas cuando se les graba o fotografía, por lo que se
+     sugiere consultar antes al entrevistado para contar con su consentimiento. Se le asegurará que su uso será
+     restringido y que, en todo caso, los únicos beneficiados serán ellos mismos. Independientemente de ello, para
+     el caso de la grabadora, se recomienda usar la más pequeña y discreta posible.
+
+  f) Denotar en todo momento una actitud amistosa, cordial, relajada y de cierta familiaridad, de manera que el
+     entrevistado se encuentre en buena disposición para brindar la información. La empatía con el entrevistado
+     es clave para lograr una mayor riqueza informativa.
+
+  g) Por tratarse de una experiencia vivida tanto por los miembros del equipo del proyecto como por los benefi-
+    ciarios, es recomendable que la entrevista la haga una o un técnico que conozca al agricultor o persona be-
+    neficiaria, lo que reforzará el necesario ambiente de confianza. Esta recomendación excluye, obviamente, los
+    casos en que hayan existido situaciones que generen desconfianza entre agricultor y técnico.
+
+  h) En general, las preguntas deben ser abiertas y, siempre que sea posible, estar seguidas de un ¿por qué? Pre-
+    guntar los porqués puede ser clave para identificar los mecanismos o las motivaciones que llevan a las perso-
+    nas a actuar de una manera determinada y no de otra.
+
+  i) Respetar el tiempo fijado para la entrevista. Si no es posible, y previendo la necesidad de tiempo adicional,
+     señalarlo a la persona entrevistada, y preguntarle si estaría dispuesta a continuar o, en su defecto, pedir una
+     nueva cita para continuar en otro momento.
+
+Fuente: Elaboración propia.
+
+Las entrevistas y talleres con grupos focales                  trucción. Asimismo, requieren de una guía de en-
+                                                               trevista o cuestionario base, el cual debe reunir, en
+Se trata de grupos de discusión organizados alrede-
+                                                               una serie de preguntas abiertas, los principales te-
+dor de una temática —en este caso la experiencia
+                                                               mas a tratar.
+que queremos reconstruir—que permiten obtener
+gran cantidad de información colectiva, y lo sufi-             En este caso, la participación de dos personas es esen-
+cientemente profunda, en corto tiempo.                         cial; una moderará y conducirá la discusión, mientras
+                                                               que la otra hará el papel de relator o relatora. Toma-
+Al igual que las entrevistas con profundidad, las
+                                                               rá nota de las respuestas y del comportamiento glo-
+entrevistas con grupos focales deben basarse en el
+                                                               bal del grupo, en términos de reacciones, actitudes,
+modelo de comunicación de doble vía (I ↔ M ↔ I);
+                                                               formas de comunicación no verbal, etc., que suelen
+son momentos de reflexión, discusión crítica y cons-
+                                                               aportar información adicional interesante.
+
+
+38 Guía Metodológica para la Sistematización de Experiencias
+                                                             pel del moderador es manejarlas, procurando con-
+                                                             frontar las opiniones y haciendo que todos y todas
+                                                             participen, a fin de lograr una mayor profundidad
+                                                             en la información.
+                                                             Si bien la técnica de la entrevista con grupos foca-
+                                                             les ofrece grandes ventajas, en algunos casos pue-
+                                                             de opacar las opiniones personales sobre ciertos
+                                                             temas, cosa que no ocurre en las entrevistas indi-
+                                                             viduales, donde quien entrevista puede controlar
+                                                             mejor estas situaciones; de allí que ambas técnicas
+                                                             resultan complementarias. También es posible de-
+                                                             tectar, en talleres con grupos focales, informantes
+Muchas veces pueden salir a luz actitudes y senti-           con habilidad para expresarse, si interesa tener pa-
+mientos (afectos, prejuicios, hostilidad, simpatías,         labras textuales que pueden utilizarse después en
+etc.) entre los participantes; algunos tienden a aca-        diversos documentos. Aquí también es necesario
+parar el uso de la palabra, otros tratan de imponer          tener en cuenta algunas recomendaciones, como
+sus puntos de vista, etc. Todas estas situaciones son        las señaladas en el cuadro 17.
+normales dentro de un grupo de discusión; el pa-
+
+                      Cuadro 17. Entrevistas con grupos focales: Algunas recomendaciones
+
+  1. Todas las recomendaciones sugeridas para las entrevistas con profundidad son también válidas para las en-
+     trevistas con grupos focales, adaptándolas en algunos casos, si fuese necesario.
+
+  2. En la selección de participantes se debe procurar que haya una cierta homogeneidad en el grupo, ya sea con
+     relación al sexo, edad, rango, etnia, etc., según el caso, a fin de lograr un ambiente de confianza y de soltura
+     que permita a sus integrantes expresarse con libertad. Sin embargo, hay casos en los que puede requerirse la
+     participación tanto de hombres como de mujeres, o bien de jóvenes como de personas mayores; por ejemplo,
+     cuando se quiere confrontar puntos de vista sobre ciertos temas. En estos casos, debe procurarse que en la
+     composición de los grupos estén igualmente representados unos y otros (50 % de cada uno).
+
+  3. Sin embargo, hay casos en los que se sabe que pueden abordarse temas sensibles como, por ejemplo, los
+     relacionados con las inequidades de género, o con cuestiones étnicas. Entonces se recomiendan las reuniones
+     en grupos separados, ya sea de mujeres solas o de hombres solos, o bien grupos de una etnia, a fin de evitar
+     discusiones que desviarían el sentido de la reunión, o que opaque la visión de las mujeres o de cualquier otro
+     grupo.
+
+  4. Es importante que el moderador se esfuerce por adaptar su lenguaje al del grupo y tomar en cuenta rasgos
+     culturales que pueden ser importantes para propiciar una mayor participación.
+
+  5. En la entrevista grupal, el moderador debe procurar buscar el consenso entre los participantes, a fin de llegar
+     a acuerdos específicos sobre cada tema tratado y formular las conclusiones.
+
+Fuente: Elaboración propia.
+
+
+
+
+                                                                   Guía Metodológica para la Sistematización de Experiencias 39
+El uso de técnicas participativas para recopilar                    • ¿Cómo organizamos la información en forma cla-
+información                                                           ra y práctica?
+Adicionalmente, existen algunas técnicas que pue-                   • ¿Con base en cuáles elementos o categorías?
+den ser aplicadas dentro de los grupos focales, que                 • ¿Cuáles son los consensos y disensos en cada uno
+resultan muy útiles para recoger información valio-                   de los temas?
+sa sobre lo que los participantes piensan acerca de
+la experiencia analizada o en proceso de recupera-                  Aquí también es importante tener en cuenta los
+ción, y que forman parte de los llamados métodos                    ejes de sistematización, así como los tres momen-
+de investigación participativa.                                     tos claves de la experiencia (situación inicial, proce-
+                                                                    so de intervención y situación actual).
+Entre esas técnicas cabe mencionar la lluvia de
+ideas, cuyo uso puede ser interesante sobre todo                    En cuanto a la información secundaria, se sugiere
+para iniciar la discusión; el árbol de problemas, que               que al revisar la documentación se elabore un cua-
+permite establecer relaciones de causa-efecto; las                  dro en el que se precise la fuente (título del docu-
+líneas de tendencia permiten graficar los cambios                   mento), descripción de los temas tratados de inte-
+que ha habido en temas claves o específicos; la lí-                 rés para la sistematización y su ubicación (en qué
+nea del tiempo está especialmente indicada para re-                 páginas, capítulos, etc.); para qué aspecto o parte
+construir la cronología de la experiencia a sistemati-              de la misma será útil, dónde se encuentra la docu-
+zar. El diagrama de organización permite identificar                mentación y quién será el responsable de obtener-
+la acción de las instituciones y las interacciones en-              la (Véase el cuadro 18).
+tre ellas. Y, por último, el mapeo participativo del                Cuando la información secundaria es muy abundan-
+espacio permite localizar y delimitar los diferentes                te, se sugiere el sistema de ordenamiento por medio
+usos del espacio. En el Anexo 1, se señalan algunas                 de fichas, tal y como se observa en el gráfico 4.
+características, usos y procedimientos a seguir para
+cada una de las técnicas mencionadas.                               En cuanto a la información primaria, se propone
+                                                                    que cada entrevistador repase la información ob-
+Las técnicas grupales deberán tener en cuenta que,                  tenida de cada entrevista y vaya anotando las prin-
+posteriormente, habrá que realizar un ordenamien-                   cipales ideas en un cuadro similar al de la guía de
+to de la información en función de las respuestas                   entrevistas. Ver cuadro 19.
+dadas a la situación inicial, al proceso de interven-
+ción, a la situación actual y a las lecciones aprendi-              Como instrumento para este ordenamiento, se pro-
+das (ver la siguiente sección).                                     pone el uso de una matriz de doble entrada (cua-
+                                                                    dro 20), en la que se consignará lo esencial de las
+                                                                    respuestas de cada entrevistado (columnas) a cada
+Paso 2 Ordenamiento de la información
+                                                                    una de las preguntas planteadas durante la entre-
+Una vez obtenida la información necesaria, se re-                   vista (filas). Ésto, además de permitir vaciar orde-
+quiere proceder a su ordenamiento. Esta sección da                  nadamente la información recogida, también faci-
+respuesta a las preguntas siguientes:                               litará su análisis e interpretación.
+
+                                 Cuadro 18. Ordenamiento de la información secundaria
+
+                                                        Para qué parte: situación
+                      Información de interés                                                              Responsable de
+  Documento                                             inicial, proceso de inter-    ¿Dónde está?
+                      con la ubicación (págs.)                                                            obtenerla
+                                                        vención, situación final…
+
+
+
+
+Fuente: Adaptado de la presentación sobre técnicas para el manejo de la información recopilada, en la sistematización realizada
+por María del Mar Martín en Taller de sistematización PESA Nicaragua, mayo de 2004.
+
+
+40 Guía Metodológica para la Sistematización de Experiencias
+                                         Gráfico 5. Elaboración de la Información
+
+
+                                                               • De fuentes: Organizar las fuentes consultadas.
+            FICHAS
+                                                               • Temáticas: Organizar la información por
+          Sirven para                        Tipos               temas.
+      ordenar y clasificar
+        la información                                         • De citas: Organizar las citas por temas.
+                                                               • De ideas: Recordar ideas y sugerencias.
+
+
+
+                CUERPO                                                                                      CABECERA
+     • Se lee y resume el texto.                                                                             Criterio de
+                                                                                                            clasificación
+     • Se extraen las ideas que
+       interesan.
+     • Se intercalan citas textuales
+       que ilustran las ideas.
+
+
+
+                   NOTAS
+    Comentarios personales e ideas                                                                      FUENTE DE
+      para posterior elaboración                                                                       INFORMACIÓN
+
+Fuente: Adaptado de la presentación sobre técnicas para el manejo de la información recopilada en la sistematización realizada
+por María del Mar Martín en Taller de Sistematización PESA, Nicaragua. Mayo 2004.
+
+
+                               Cuadro 19. Ordenamiento de la información primaria
+
+ Nombre del entrevistado:
+
+ Nombre del entrevistador:
+
+ Fecha:                         Lugar:                                 Comunidad:
+
+ Tema                                     Preguntas
+
+ Situación inicial                        Ejemplo: Tan sólo sembraba maíz y sorgo, que perdía los años de falta de
+                                          lluvia.
+
+ Proceso de intervención                  Ejemplo: Con las escuelas de campo hemos conseguido manejar la hume-
+                                          dad del suelo y las plagas entre todos. También contamos con riego.
+
+ Situación final                          Ejemplo: Nos ponemos de acuerdo para regar y decidir qué sembrar, para
+                                          poder llevar siempre productos al mercado y consumir variedad.
+
+ Lecciones aprendidas                     Ejemplo: Algunos técnicos “de universidad” nos dicen lo que tenemos que
+                                          hacer, sin escuchar lo que sabemos hacer.
+
+                                          Antes sembrábamos sin mirar al mercado, ahora decidimos qué sembrar
+                                          para poder vender a mejor precio.
+Fuente: Adaptado de J.A. Berdegué, A. Ocampo y G. Escobar. 2000. Sistematización de experiencias locales de desarrollo agrícola
+y rural. Guía metodológica. Fidamérica-Preval.
+
+
+                                                                       Guía Metodológica para la Sistematización de Experiencias 41
+                                  Cuadro 20. Matriz de vaciado de información primaria
+
+                                                                   Entrevistados
+
+                                         1              2      3           4         5           6         Etc.
+
+ Situación inicial
+
+ Pregunta 1…..
+
+ Proceso de Intervención
+
+ Pregunta # …..
+
+ Situación final
+
+ Pregunta # ….
+
+ Lecciones aprendidas
+
+ Lección # ….
+
+Fuente: Idem.
+
+
+Este tipo de matriz facilita el análisis de la informa-        trevistada), hacer comparaciones, identificar rela-
+ción, pues permite una doble lectura: vertical, que            ciones de causa-efecto, etc., lo que dará las claves
+ofrece una visión rápida de las respuestas de cada             necesarias para abordar el paso siguiente.
+entrevistado, caso por caso, y una lectura horizon-
+tal, que da una visión global de las respuestas del
+                                                                Paso 3 Análisis e interpretación crítica de
+conjunto de entrevistados con relación a cada pre-
+                                                                       la experiencia
+gunta o aspecto del tema.
+                                                               Previamente al análisis e interpretación, se debe
+En este punto también interesa conocer los acuerdos
+                                                               corroborar la información recopilada y comple-
+o desacuerdos principales que han surgido en las en-
+                                                               tarla. En este momento, la participación de repre-
+trevistas. Para ello se podrá utilizar el cuadro 21.
+                                                               sentantes de las familias o grupos participantes es
+Estos instrumentos permiten establecer relaciones              fundamental; por tratarse también de un ejercicio
+entre las diversas respuestas, cruzar variables (con           grupal, lo más recomendable es ejecutar este paso
+relación a criterios como la edad, el sexo, el nivel           dentro de un taller de devolución de la informa-
+de instrucción, la actividad, etc. de la persona en-           ción. Ver anexo 1.
+
+
+                                       Cuadro 21. Matriz de acuerdos y desacuerdos
+
+                                        Ideas sobre las que hay acuerdos                 Desacuerdos
+
+  Situación inicial
+
+  Proceso de intervención
+
+  Situación final
+
+  Lecciones aprendidas
+Fuente: Idem.
+
+
+
+
+42 Guía Metodológica para la Sistematización de Experiencias
+En este taller, los actores involucrados continúan            de elementos) y la reflexión (identificación de pro-
+el proceso de identificación y definición de los co-          blemas y definición de alternativas), que responda
+nocimientos que han generado de manera indivi-                a algunas otras interrogantes, como:
+dual y colectiva durante el desarrollo del proyecto.          • ¿Qué etapas y cambios ha habido en la expe-
+Las técnicas a utilizar permitirán construir una vi-            riencia?
+sión conjunta de la situación inicial, el proceso de
+intervención, la situación actual y, sobre todo, de           • ¿Qué elementos claves potenciaron y debilitaron
+las lecciones aprendidas.                                       la experiencia?
+
+Entre las opciones metodológicas, se sugieren las             • ¿Qué factores influyeron en los diferentes niveles
+siguientes etapas9:                                             de la experiencia?
+
+1. Información de los resultados del análisis de fuen-        • ¿Qué lecciones aprendidas quedan de la experien-
+   tes secundarias, las entrevistas individuales y de           cia (deseadas o no)?
+   las reuniones con grupos focales. En este pun-
+                                                              El planteamiento de estas interrogantes debe lle-
+   to los participantes deberán plantear sus opi-
+                                                              varnos a una reflexión crítica y profunda de la ex-
+   niones.
+                                                              periencia.
+2. Definición de los acuerdos principales en torno
+  a la situación inicial, el proceso de intervención y
+                                                               Paso 4 Síntesis de los aprendizajes
+  situación actual en torno a la experiencia.
+                                                              Como resultado del análisis y de la reflexión crítica
+3. Discusión sobre los desacuerdos de estos prime-
+                                                              efectuados en el paso anterior, este paso consiste
+  ros temas, buscando la resolución de las diferen-
+                                                              en extraer las conclusiones que, se sugiere, se for-
+  cias a través de un comité de mediadores.
+                                                              mulen en términos de “lecciones aprendidas”.
+4. Lectura de las conclusiones.
+                                                              Este momento debería darse en el marco del taller
+Además de contrastar y validar la información reco-           antes mencionado, pues es aquí donde se generan
+gida en el terreno, se deberá profundizar en el aná-          los nuevos conocimientos, a partir del análisis de
+lisis e interpretación de los resultados obtenidos al         la práctica desarrollada. Las lecciones aprendidas
+interior del equipo técnico. Este paso se deberá dar          no son simples resultados de una experiencia, sino
+mediante un taller de interpretación basado en el de-         producto de la reflexión sobre la misma.
+bate, la indagación (cuantificación y descubrimiento
+                                                              Para formular esas lecciones aprendidas, algunas
+                                                              preguntas pertinentes podrían ser:
+                                                              • ¿Qué puede sugerirse acerca del enfoque, el mé-
+                                                                todo, las estrategias, los resultados, el uso de los
+                                                                recursos aplicados en la experiencia?
+                                                              • ¿Qué se debería hacer diferente? ¿Qué se debe-
+                                                                ría hacer de la misma forma? ¿Qué elementos
+                                                                nuevos habría que incorporar en intervenciones
+                                                                futuras?
+                                                              • ¿Qué sugerencias hay para la sostenibilidad?
+                                                              • ¿Qué dudas o inquietudes quedan abiertas?
+
+
+
+
+9 Adaptado de J.A. Berdegué, A. Ocampo y G. Escobar. 2000. Sistematización de experiencias locales de desarrollo agrícola
+y rural. Guía metodológica. Fidamérica-Preval.
+
+
+                                                                    Guía Metodológica para la Sistematización de Experiencias 43
+El informe técnico de la sistematización                       co, los elementos que contiene cada una de ellas
+                                                               y algunas indicaciones sobre el contenido de esos
+Al finalizar esta etapa de reconstrucción, análisis e
+                                                               elementos.
+interpretación de la experiencia, debe redactarse un
+documento que será el producto o resultado de la               Algunas consideraciones adicionales sobre el infor-
+sistematización: el informe técnico. Este informe es           me técnico conciernen a su extensión. Es difícil pre-
+el texto que servirá de base para divulgar la expe-            cisar el número de páginas, ya que ello dependerá,
+riencia sistematizada.                                         en gran medida, de la magnitud de la experiencia
+                                                               sistematizada, pero se recomienda ser concisos, sin-
+Para preparar este informe, se considera la estruc-            téticos y puntuales; aportar la información perti-
+tura siguiente10:                                              nente y relevante, y no recargar innecesariamente
+1. Los elementos preliminares                                  el texto. El cuerpo central del informe no debería
+2. El cuerpo central del informe                               exceder de 25 ó 30 páginas.
+3. Los elementos auxiliares.
+                                                               Por otro lado, se deberán tener en cuenta algunas
+En el cuadro, adjunto en la siguiente página, se               reglas básicas de redacción. Véase el cuadro 22.
+consignan las partes integrantes del informe técni-
+
+
+                    Cuadro 22. Algunas recomendaciones para la redacción del informe técnico
+
+  • Hacer revisar la primera versión del documento por otras personas; un punto de vista diferente puede revelar
+    ciertas fallas, carencias, etc., que nosotros no vemos.
+
+  • Esforzarse por sintetizar las ideas, conceptos y otras informaciones, procurando decir lo esencial.
+
+  • Tratar de ser objetivo; evitar las apreciaciones y juicios personales.
+
+  • Seguir una estructura coherente, como la propuesta en el cuadro sobre el contenido del informe técnico.
+
+
+
+
+10    Propuesta presentada por CENET en el Taller de sistematización de PESA en Honduras, en septiembre de 2003.
+
+
+44 Guía Metodológica para la Sistematización de Experiencias
+                                         Cuadro 23. Contenido del informe técnico
+
+       Partes             Elementos
+                                                                                   Contenido
+    integrantes          componentes
+
+                                                Nombre y signatura del proyecto y de la institución nacional responsable de
+                      Portada, cubierta
+                                                la ejecución del PESA, título del informe, logos de las organizaciones de apo-
+                      o tapa
+                                                yo técnico y financiero.
+
+                                                A la información anterior incorporar los autores, la fecha y lugar de edición.
+                      Página de título
+                                                Hacer mención de los derechos de autor de la FAO.
+  Elementos preli-
+  minares                                       Identificación y propósito de la sistematización; valor que se atribuye a la ex-
+                      Prólogo o prefacio        periencia; el eje de sistematización; breve descripción de la misma y sus resul-
+                                                tados; explicación de cómo se estructura el informe.
+
+                      Índice general            Lista de contenidos numerados, ordenados y paginados.
+
+                      Índices auxiliares        Listas ordenadas de cuadros, gráficos, mapas, ilustraciones, etc.
+
+                                                Descripción del problema que, por su impacto, interés u otras razones, se
+                      El problema               consideró necesario atender a través de la experiencia sistematizada (situa-
+                                                ción inicial).
+
+                                                Descripción del contexto en que se situó el proyecto (exterior al área de cober-
+                      El contexto               tura); descripción del área de influencia; caracterización de la población meta;
+                                                resumen del marco institucional en que se inserta la experiencia.
+
+                                                Conceptualización del proyecto al momento de su diseño; fundamentos teó-
+                      Planteamiento teóri-
+                                                ricos en los que se sustentó la experiencia; metodología adoptada para pasar
+                      co-metodológico
+                                                del problema a la solución.
+
+                                                Procesos y actividades realizadas por el equipo ejecutor, junto con la pobla-
+                                                ción atendida; modificaciones en la ejecución; desempeño del equipo técni-
+                      Análisis del desarro-
+                                                co; comportamiento de la población meta; cumplimiento de los supuestos
+                      llo de la experiencia
+                                                teóricos y propuestas metodológicas o de las reformulaciones para adecuar
+  Cuerpo central
+                                                teoría y práctica; aciertos y errores.
+  del informe
+                                                Resultados logrados de los propuestos originalmente; resultados imprevistos
+                                                que se lograron y por qué; cómo se alcanzaron; qué factores influyeron a fa-
+                                                vor o en contra; papel de la metodología y de las modificaciones introducidas
+                      Los resultados
+                                                para su logro; del equipo; de la población meta; de otros actores; contribu-
+                                                ción de los resultados a la solución del problema; nuevas necesidades surgi-
+                                                das; sostenibilidad; condiciones para ello.
+
+                                                Factores que afectaron positiva o negativamente la experiencia: a nivel institu-
+                      Los factores              cional (recursos asignados, cambios en las políticas y prioridades, organiza-
+                      influyentes               ción, etc.) y del entorno (situación social, económica y política del país y de la
+                                                zona, condiciones socioeconómicas, climáticas, geográficas, etc.).
+
+                                                Conclusiones sobre los objetivos y resultados, sobre: la teoría, estrategia y me-
+                      Conclusiones y reco-
+                                                todología; la población meta; el apoyo institucional; los factores influyentes;
+                      mendaciones
+                                                las proyecciones o posibilidades de réplica (‡ Lecciones aprendidas).
+
+                      Apéndices                 En general información que no conviene recargar en la parte central del in-
+                      o Anexos                  forme (estadísticas adicionales, instrumentos, etc.).
+  Elementos auxi-
+  liares              Glosario                  Listado de términos desconocidos para el público destinatario.
+
+                      Bibliografía              Inventario de las fuentes documentales consultadas.
+
+Adaptado y resumido de: Marco A. Martínez, El Informe Técnico, ICADE, Tegucigalpa, 2000.
+
+                                                                          Guía Metodológica para la Sistematización de Experiencias 45
+ETAPA 3: Comunicación de los aprendizajes
+
+
+E     sta última etapa del proceso de sistemati-
+      zación, es la de difusión de sus resultados.
+      Su ejecución deberá permitir obtener estos
+productos:
+                                                               Para cada uno de estos grupos de destinatarios se
+                                                               han definido unos objetivos de comunicación es-
+                                                               pecíficos y orientaciones generales en materia de
+                                                               imagen corporativa. Ver cuadro 24.
+a) Una estrategia de comunicación de resultados.               Del cuadro 24 se desprenden algunas pautas a te-
+b) Materiales impresos y, o audiovisuales.                     ner en cuenta en la estrategia de comunicación que
+c) Socialización de los productos de la sistemati-             se diseñará para cada audiencia. Por ejemplo, en el
+  zación.                                                      caso de familias y grupos participantes, el objeti-
+                                                               vo indica que debemos dar a conocer las opciones
+Para el desarrollo de esta etapa, se proponen los tres         que el PESA ha puesto en marcha (en este caso la
+últimos pasos del proceso, que son los siguientes:             experiencia sistematizada); pero el objetivo plantea
+1. Elaborar una estrategia de comunicación.                    también que se deben comunicar los conocimien-
+2. Diseñar y editar publicaciones y otros materia-             tos en forma adaptada a sus características socio-
+  les de difusión.                                             culturales y productivas; y, por último, el objetivo
+3. Realizar eventos de socialización.                          señala que se debe hacer a través de medios de co-
+                                                               municación sencillos y adaptados. Todos estos as-
+                                                               pectos habrá que tener en cuenta al momento de
+Paso 1 Elaborar una estrategia de                              trazar nuestra estrategia.
+       comunicación
+Una estrategia de comunicación para un proceso
+de sistematización no es otra cosa que un progra-
+ma destinado a dar a conocer los resultados y las
+lecciones aprendidas de la experiencia sistematiza-
+da, a aquellas personas o instituciones que se con-
+sidere puedan tener interés en ellas.
+
+En este momento, se deben plantear las siguien-
+tes preguntas:
+• ¿A qué audiencias dirigirse?
+• ¿Con qué tipo de publicaciones?
+• ¿Con qué formatos?
+
+Las audiencias
+La pregunta es: ¿A quién se comunicarán nuestros re-
+sultados y las lecciones aprendidas? La respuesta ha
+sido considerada en los PESA de Centroamérica, acor-
+dándose tres grandes grupos de destinatarios:
+a) Las familias, grupos y organizaciones partici-
+   pantes.
+b) Las instituciones, agencias donantes, ONG y la
+   FAO.
+c) El público en general.
+
+
+
+
+46 Guía Metodológica para la Sistematización de Experiencias
+                                        Cuadro 24. Las audiencias
+
+    Audiencias                              Objetivos y orientaciones de comunicación
+
+                       • Sensibilizar a los productores sobre la problemática de la inseguridad alimentaria y
+                         sobre el papel del proyecto.
+
+                       • Dar a conocer a los participantes las opciones que el proyecto les ofrece, y la propues-
+                         ta de validación, aplicación y adopción.
+
+                       • Contribuir al empoderamiento y la autoestima de las familias participantes, mediante
+                         la recuperación de las experiencias locales que contribuyen a la seguridad alimentaria
+Familias, grupos y
+                         y en las que ellas participan.
+organizaciones par-
+ticipantes             • Valorar el papel de la mujer y las implicaciones de la inequidad de género en la segu-
+                         ridad alimentaria de la familia.
+
+                       • Comunicar los conocimientos (técnicos y metodológicos) de forma adaptada a las ca-
+                         racterísticas socioculturales y productivas de las familias participantes.
+
+                       • Promover la utilización de medios de comunicación sencillos y adaptados (teatro, fo-
+                         tografía, radio, etc.) que las familias participantes puedan hacer suyos.
+
+                       • Proveer información sobre avances, limitaciones y resultados.
+                       • Contribuir a la formulación de políticas y estrategias de Seguridad Alimentaria y Nu-
+                         tricional (SAN).
+                       • Sensibilizar a los tomadores de decisión para incrementar el perfil de la problemática
+Instituciones, agen-     de SAN.
+cias donantes, ONG
+                       • Difundir la problemática de SAN y el papel que juegan las propuestas del PESA en este
+y la FAO
+                         campo.
+                       • Buscar la articulación e integración de otras instituciones relacionadas con SAN (Alian-
+                         zas Nacionales contra el Hambre).
+                       • Fortalecer la comunicación interna de los equipos nacionales y regionales de PESA.
+
+                       • Dar a conocer la misión y visión del PESA y las propuestas para mejorar la seguridad
+                         alimentaria de la población más vulnerable.
+Público en general
+                       • Visibilizar y sensibilizar sobre la problemática de la inseguridad alimentaria.
+                       • Promover el concepto de que la seguridad alimentaria es una tarea de todos.
+
+
+
+
+                                                               Guía Metodológica para la Sistematización de Experiencias 47
+ Paso 2 Diseñar y elaborar los materiales                      te vinculados con el PESA. Por ejemplo: las familias
+                                                               participantes, el donante, la FAO, los ministerios o
+Las preguntas pertinentes en este momento se re-               secretarías de Agricultura y Ganadería, Salud, Edu-
+fieren, básicamente, al tipo de publicaciones:                 cación, etc.; ofrecen la ventaja de que posibilitan
+• ¿Documentos técnicos?                                        el diálogo y, por tanto, una retroalimentación in-
+• ¿Publicaciones de divulgación?                               mediata.
+• ¿Otros?
+                                                               Los tipos de eventos que pueden organizarse son:
+Para tales efectos, partiendo del documento de li-
+neamientos de publicaciones elaborado por la ofi-              • Talleres de presentación a los actores directos.
+cina del PESA Centroamérica11, se definen cuatro               • Talleres de presentación de resultados.
+tipos de publicaciones, agrupadas por “series”, en             • Conferencias.
+función de sus características, en cuanto a conteni-           • Seminarios.
+dos y destinatarios:                                           Los talleres de presentación a los actores directos
+• Serie: Tecnologías                                           deben realizarse, preferiblemente, en sus propias
+• Serie: Metodologías (Guías y Manuales)                       comunidades. Éstos deben prepararse con antici-
+• Serie: Investigación y Estudios                              pación, ofreciendo a las familias, grupos y organi-
+• Serie: Divulgación.                                          zaciones participantes todo el protagonismo nece-
+                                                               sario en la presentación de los logros obtenidos. Es
+Los productos de la sistematización deberían inser-            un momento clave, pues permite la reflexión de los
+tarse en cualquiera de este tipo de publicaciones,             actores sobre las mejoras acontecidas desde el ini-
+en función del tema de cada experiencia o grupos               cio del proyecto, con el análisis de las razones por
+de experiencias sistematizadas, y de las audiencias a          las cuales sus condiciones de seguridad alimenta-
+que están destinadas. En el cuadro 25 se proponen              ria han mejorado.
+algunas características para cada una de estas series
+de publicaciones, considerando el tipo de documen-             En general, este momento permitirá reforzar la asi-
+tos de que se trata, los objetivos que persiguen, el           milación de la experiencia por parte de las familias
+público destinatario y los contenidos.                         y, por tanto, su apropiación, difusión y aplicación
+                                                               generalizada en el área de actuación del proyecto.
+Cabe señalar que, además de los materiales impre-              Asimismo, permitirá la retroalimentación del pro-
+sos, existen otros formatos que sería interesante              ceso de sistematización, con ideas nuevas que re-
+considerar para divulgar las experiencias sistemati-           formulen o añadan quienes han participado en la
+zadas; por ejemplo, los videos y, en particular, los           experiencia.
+discos compactos (CD), que ofrecen la posibilidad
+de combinaciones multimedia: texto, fotografías,               En cuanto a los otros eventos, dirigidos a institucio-
+video, gráficos, cuadros, etc.                                 nes y otros interlocutores, el protagonismo deberán
+                                                               tenerlo los propios beneficiarios y las instituciones
+                                                               locales y nacionales que han posibilitado la pues-
+Paso 3 Realizar eventos de socialización
+                                                               ta en marcha de la experiencia. Deben ir acompa-
+Otra forma de comunicar los resultados de la sis-              ñados de una estrategia de difusión a través de los
+tematización es mediante la organización de even-              medios de comunicación.
+tos, los cuales están especialmente indicados para
+las personas, grupos o instituciones estrechamen-
+
+
+
+
+11 Lineamientos de publicaciones del PESA Centroamérica, FAO. Mayo 2004. Esta propuesta fue adoptada por los equipos
+técnicos de los PESA en Centroamérica en el Taller Regional de Sistematización y Comunicación, noviembre de 2003.
+
+
+48 Guía Metodológica para la Sistematización de Experiencias
+                                                                                                               Cuadro 25. Características de los tipos de publicaciones según la Serie
+
+                                                                       Serie             Descripción                  Objetivos                   Destinatarios                                   Contenidos
+
+                                                                                       • Publicación       • Divulgar experiencias exitosas     • Profesionales y     • Desarrollo de la tecnología completa, y descripción detallada de
+                                                                                         técnica             y buenas prácticas sobre apli-       técnicos vincula-     su aplicación.
+                                                                                       • Describe ex-        caciones e innovaciones tec-         dos al desarrollo   • Enfoque práctico (no academicista).
+                                                                                         periencias o        nológicas.                           rural.
+                                                                                                                                                                      • Lenguaje claro y sencillo (entre técnico y periodístico) accesible
+                                                                                         prácticas de      • Propiciar el intercambio de ex-    • Familias partici-     a técnicos de campo y productores.
+                                                                                         aplicación de       periencias, entre los PESA y         pantes.
+                                                                 Tecnologías             técnicas que        otras instituciones interesa-                            • Incluye testimonios de las familias.
+                                                                                                                                                • Instituciones de
+                                                                                         han sido vali-      das.                                 desarrollo y co-    • Incluye datos específicos, esquemas, gráficos, cuadros, etc. sim-
+                                                                                         dadas en el       • Servir como material de con-         operación.            ples y sólo si son necesarios.
+                                                                                         terreno y           sulta tanto a técnicos como a
+                                                                                         adoptadas                                              • Público en gene-    • Incluye referencias bibliográficas y anexos.
+                                                                                                             productores.                         ral.
+                                                                                         por las fami-
+                                                                                         lias.
+
+
+                                                                                       • Orienta la me-    • Servir como herramienta de         • Técnicos y pro-     • Desarrollo detallado y didáctico.
+                                                                                         todología           trabajo a técnicos para la pla-      fesionales.         • Enfoque práctico y lenguaje sencillo con ejemplos.
+                                                                                         para el desa-       nificación, seguimiento, eva-      • Instituciones de
+                                                                               Guías     rrollo de pro-      luación, sistematización, ca-                            • Esquemas, gráficos, cuadros y tablas simples.
+                                                                                                                                                  desarrollo y co-
+                                                                                         cesos y técni-      pacitación y asistencia técni-       operación.          • Referencias bibliográficas y anexos.
+                                                                                         cas.                ca.
+                                                               Meto-
+                                                               dolo-
+                                                                                       • Describe la       • Servir como material de con-       • Técnicos y pro-     • Desarrollo simple práctico y didáctico.
+                                                                gías                     aplicación          sulta a técnicos y a familias        fesionales.         • Datos específicos útiles y de aplicación concreta.
+                                                                                         práctica de         participantes, para la aplica-     • Instituciones de
+                                                                            Ma-          procesos y          ción de los procesos y técni-                            • Lenguaje sencillo y directo, accesible a las familias participantes,
+                                                                                                                                                  desarrollo y co-      uso de terminología local.
+                                                                           nuales        técnicas vali-      cas desarrolladas.                   operación.
+                                                                                         dadas en el                                                                  • Ejemplos prácticos y explicación de los por qués.
+                                                                                         terreno.                                               • Familias partici-
+                                                                                                                                                  pantes.             • Testimonios, fotos, ilustraciones, gráficos simples, etc.
+
+                                                                                       • Publicación       • Difundir los resultados de las     • Profesionales       • Desarrollo completo del tema según método científico.
+                                                                                         técnica.            investigaciones y estudios rea-      vinculados al       • Enfoque académico y divulgativo a la vez.
+                                                                                       • Describe re-        lizados por los PESA centro-         desarrollo.
+                                                                                                             americanos en las institucio-                            • Lenguaje claro (más académico que periodístico).
+                                                                Investigación            sultados de                                            • Instituciones de
+                                                                                         investigacio-       nes y públicos especializados.       desarrollo y co-    • Proporcionar toda información adicional específica.
+                                                                  y estudios             nes y estudios                                           operación.          • Esquemas, gráficos, cuadros, tablas, glosario, nomenclatura, etc.
+                                                                                         sobre situa-                                           • Investigadores,
+                                                                                         ciones, proce-                                                               • Referencias bibliográficas usadas y recomendadas, anexos,
+                                                                                                                                                  docentes y estu-      apéndices, etc.
+                                                                                         sos y técnicas.                                          diantes.
+
+                                                                                       • Publicaciones     • Divulgar las experiencias del      • Decidores.          • Información sucinta y esencial sobre el tema.
+                                                                                         de interés ge-      PESA para sensibilizar a diver-    • Familias partici-   • Testimonios y entrevistas elocuentes.
+                                                                                         neral.              sos públicos y motivar a fami-       pantes.
+                                                                 Divulgación                                 lias rurales a participar en sus                         • Ilustraciones, gráficos y cuadros atractivos.
+                                                                                                             proyectos y con las técnicas       • Público en gene-    • Frases en caracteres especiales que resumen las ideas o mensa-
+                                                                                                             propuestas.                          ral.
+
+
+
+
+Guía Metodológica para la Sistematización de Experiencias 49
+                                                                                                                                                                        jes esenciales.
+50 Guía Metodológica para la Sistematización de Experiencias
+         Anexos
+
+
+
+
+Guía Metodológica para la Sistematización de Experiencias 51
+52 Guía Metodológica para la Sistematización de Experiencias
+Técnicas para la recuperación y análisis de las
+experiencias12
+
+Lluvia de ideas
+
+
+E      sta técnica permite obtener de un grupo in-
+       formación pertinente y en forma rápida, ya
+       sea en reuniones o asambleas, o bien en gru-
+pos reducidos especialmente organizados (grupos
+focales). Los temas son abiertos y lo que se busca
+es recolectar todas las ideas y percepciones que los
+participantes tienen sobre un tema.
+
+Usos
+Por permitir generar ideas, su uso es especialmente
+indicado en una fase de introducción al análisis de
+un tema. En el caso de la sistematización de expe-
+riencias, puede ser útil, por ejemplo, para recoger
+información sobre cómo consideraban los benefi-
+ciarios que era su situación antes de la intervención
+del PESA, y cómo ven su situación actual, cómo per-
+ciben los efectos que la intervención ha tenido en
+su actividad productiva, en su economía, etc. Los
+equipos de sistematización también pueden recu-                  • Cerciorarse de que todos entienden bien el
+rrir a la lluvia de ideas en distintas etapas del pro-           tema.
+ceso, por ejemplo, para establecer el eje de siste-
+                                                                 • Señalar las reglas básicas de la lluvia de ideas:
+matización.
+                                                                 – No analizar las ideas durante la lluvia de ideas,
+Material necesario                                                 pues se prolonga el ejercicio y se limita el flujo
+                                                                   de ideas.
+Pizarra, papelones, plumones, tarjetas.
+                                                                 – Todas las ideas son bienvenidas; es importante
+Metodología                                                        tener la mayor cantidad de ideas posibles y no
+                                                                   rechazar ninguna.
+• Escribir en un rotafolio, en una pizarra, o en al-
+gún otro lugar que todos puedan ver, la pregun-                  – No se permite hacer juicios o comentarios críti-
+ta o la cuestión que se analizará mediante la lluvia               cos sobre las ideas de los otros; ésto puede inhi-
+de ideas.                                                          bir a ciertas personas.
+
+12   Para el desarrollo de los anexos se han utilizado diversas fuentes:
+Frans Geilfus. 80 Herramientas para el Desarrollo Participativo: diagnóstico, planificación, monitoreo, evaluación. IICA,
+El Salvador, 1997.
+FAO. Análisis socio-económico y de género (ASEG). Manual para el nivel de campo (Autora principal: Vicky Wilde). Roma,
+2001.
+Mario Ardón Mejía. Guía metodológica para la sistematización participativa de experiencias en agricultura sostenible.
+PASOLAC, El Salvador, 2000.
+Presentación de la Consultora del PESA Guatemala, Jacqueline Bonilla, en el 1er Taller Nacional de Sistematización, Mana-
+gua, febrero 2004.
+Ana de Lara. Documento metodológico para el análisis de problemas. AECI, Honduras. 2003
+
+
+                                                                       Guía Metodológica para la Sistematización de Experiencias 53
+– Se pueden aprovechar las ideas de otros para par-            • El facilitador reúne todas las tarjetas, las mezcla y
+  tir de ellas.                                                las coloca sobre la pizarra, leyendo cada una en voz
+                                                               alta. No se elimina ninguna.
+• La lluvia de ideas puede o no ser estructurada:
+– En una lluvia de ideas no estructurada, cada per-            • Se agrupan las tarjetas que expresan una misma
+  sona presenta una idea a medida que se le ocurre.            idea. Si los participantes están de acuerdo, las tar-
+  Esta modalidad generalmente se utiliza cuando                jetas que repiten la misma idea pueden ser elimi-
+  los participantes son extrovertidos o se conocen             nadas, pero es mejor reemplazarlas por una nueva,
+  y se sienten cómodos entre sí. En las comunida-              con una formulación acordada por todos. Ninguna
+  des donde intervienen los PESA, éste es el caso              tarjeta sale de la pizarra si no hay consenso.
+  más frecuente.                                               • Nuevamente se agrupan las tarjetas que tratan
+– En una lluvia de ideas estructurada, cada cual               ideas relacionadas.
+  aporta una idea por turno (una persona puede                 • Empezar el análisis, decidiendo cómo se va a pro-
+  pasar si no tiene una idea en ese momento). Esta             ceder.
+  modalidad es útil cuando los participantes no se
+  conocen entre sí o no parecen ser muy extroverti-            Para citar un ejemplo, en el caso de los PESA, si el
+  dos. En este caso, todos y todas tendrán la opor-            ejercicio se hizo para recoger las percepciones de la
+  tunidad de hablar.                                           gente sobre la situación inicial, la etapa de interven-
+                                                               ción y la situación actual, probablemente lo más in-
+– Si alguna persona o grupito de personas dominan              dicado será, una vez terminada la etapa inicial, orde-
+  la discusión, se sugiere cambiar la modalidad y pa-          nar las ideas recogidas en un cuadro que dé cabida
+  sar a una lluvia de ideas más estructurada.                  a las otras etapas y hacer una nueva lluvia de ideas
+• Los participantes deben visualizar todas las ideas           para pasar a la etapa siguiente, y así sucesivamente,
+expresadas en tarjetas (una idea por tarjeta, máxi-            hasta completar el cuadro. Al finalizar el ejercicio,
+mo 3 líneas). Los que saben escribir mejor ayudan              debe buscarse el consenso del grupo sobre el con-
+a los demás.                                                   tenido global del cuadro resultante.
+
+
+
+
+Árbol de problemas: diagrama de causas y efectos
+
+Objetivo
+Este ejercicio permite entender mejor la problemá-
+tica, y distinguir entre causas y efectos. A pesar de
+ser relativamente complejo, se puede llegar a defi-
+nir las causas de los principales problemas. No debe
+utilizarse si el grupo no demuestra agilidad e inte-
+rés en la discusión.
+
+Usos
+En el caso de la sistematización de experiencias,
+esta técnica puede ser útil para identificar los pro-
+blemas que existían inicialmente, antes de la inter-
+vención del proyecto, o bien aquellos que, duran-
+te la etapa de ejecución, dificultaron o influyeron
+negativamente en la experiencia, así como identi-
+ficar sus causas y efectos.
+
+
+
+
+54 Guía Metodológica para la Sistematización de Experiencias
+Material requerido                                       debajo, como las raíces, y los efectos por encima,
+Tarjetas, papelón y plumones o pizarra y tiza.           como las ramas. El elemento guía que permite ha-
+                                                         cer este ejercicio es irse preguntando “¿Por qué?”
+                                                         ante cada problema que se ha colocado. La respues-
+Metodología
+                                                         ta será la causa y se colocará inmediatamente por
+• Hacer una lluvia de ideas y pedir a los participan-    debajo de ese problema (facilita partir de la coloca-
+tes que identifiquen todos los problemas con rela-       ción de las tarjetas ya escritas y después ir comple-
+ción al tema que se va a analizar; que escriban cada     tando con causas importantes que estén ausentes
+uno en una tarjeta separada.                             en las tarjetas). Así se irá avanzando en diferentes
+                                                         niveles hacia abajo, preguntándose por las causas
+• Explicar a los participantes que se buscará iden-
+                                                         de las causas. Igualmente se hará hacia arriba en el
+tificar los problemas y sus causas. Dar un ejemplo
+                                                         árbol de problemas, preguntándose: “¿Cuáles son
+sencillo. Pedirles que identifiquen el problema que
+                                                         los efectos?”. Al hacer este ejercicio, se observará
+les parece más importante.
+                                                         que algunos problemas son, a la vez, causa y efec-
+• Identificar el problema focal, es decir, aquel que     to (tendrán problemas por arriba y por debajo) o
+ocupará un lugar central y permitirá ordenar la in-      bien que otros problemas detectados anteriormen-
+formación en función de él. Es el principal problema     te, no están relacionados con el problema focal y
+en torno al que girará el proyecto. Para seleccionar     quedan sueltos.
+el problema focal, se eligen los problemas que pa-
+                                                         • Revisar todas las tarjetas que no han podido ser
+recen principales (se recomienda elegir 5 ó 6 como
+                                                         ubicadas, para ver si no tienen ninguna relación con
+máximo), es decir, con los cuales el resto están re-
+                                                         las tarjetas ya colocadas.
+lacionados por ser causa o consecuencia suya; se
+colocan las tarjetas correspondientes en el centro       • Pedir a los participantes su opinión sobre el ejer-
+del panel o pared.                                       cicio. Anotar el resultado y entregar el papelón o
+                                                         una copia del resultado al grupo.
+• Organizar todos los problemas en torno al pro-
+blema focal, de forma que las causas queden por
+
+
+
+
+Líneas de tendencia
+
+Objetivo                                                 desarrollo cronológico de la experiencia, identifi-
+Esta técnica está basada en representaciones gráfi-      car los momentos de mayor o de menor actividad
+cas simples, que permiten identificar y visualizar los   en el año, etc.
+cambios o acontecimientos más significativos con
+relación al tema que se quiere analizar (por ejem-
+plo, cambios en los rendimientos de cultivos, la po-
+blación de la comunidad, disponibilidad y mane-
+jo del agua, etc.), así como las futuras tendencias.
+Se pueden hacer gráficos para cada línea de ten-
+dencia o, si se quieren relacionar unas con otras,
+se pueden elaborar varias líneas dentro de un mis-
+mo gráfico.
+
+Usos
+En el caso de la sistematización de experiencias, las
+líneas de tendencia pueden ser útiles para planifi-      Un ejemplo de aplicación de esta técnica: una línea de ten-
+car actividades en función del tiempo, graficar el       dencia histórica.
+
+
+
+
+                                                              Guía Metodológica para la Sistematización de Experiencias 55
+Material necesario                                             • Preguntar a los participantes sobre las cantida-
+Papelógrafo o rotafolio, plumones o pizarra y ti-              des o parámetros que corresponden a cada perío-
+zas de colores                                                 do y colocar los puntos de cada valoración con un
+                                                               plumón grueso de un color que resalte.
+Metodología                                                    • Unir los puntos con un plumón grueso de otro
+• Formar grupos de trabajo entre los participan-               color y formar la línea de tendencia.
+tes, procurando combinar personas mayores con                  • Una vez trazada la línea, pedir a los participantes
+jóvenes.                                                       sus comentarios sobre el comportamiento de la lí-
+• Elaborar un gráfico grande en un papelón colo-               nea en relación con cada período; los comentarios
+cando en el eje vertical cantidades, o parámetros              se irán anotando en forma resumida con un plu-
+de medida (por ejemplo, alto, medio y bajo), de-               món más fino, a fin de que queden como aporte
+pendiendo del tema que se va a analizar, y, en el              del grupo.
+eje horizontal los períodos de tiempo que se van a
+considerar.
+
+
+
+
+Línea del tiempo
+
+Objetivo
+Es una representación gráfica que permite señalar
+los acontecimientos claves, tal como los participan-
+tes los recuerdan.
+
+Usos
+Su utilidad radica en que permite hacer la recons-
+trucción cronológica de los acontecimientos, ya sea
+en relación con la comunidad, o con la experiencia
+que se va a sistematizar.
+
+Material necesario
+Pizarra y tiza, o papelón y plumones, tarjetas.
+
+Metodología
+                                                               • Los facilitadores deben iniciar la discusión con
+• Debe retrocederse en el tiempo lo más lejos posi-
+                                                               preguntas sobre cuáles fueron los acontecimientos
+ble, hasta los acontecimientos más antiguos que los
+                                                               o los cambios más importantes, pero dejando que
+participantes puedan recordar. Es importante que
+                                                               sean los participantes quienes lo expresen.
+participen hombres y mujeres de edad avanzada.
+Esta técnica puede ser útil para reconstruir las fases         • A medida que los participantes recuerdan los
+anteriores a la intervención del proyecto.                     acontecimientos, se colocan en una línea vertical
+                                                               que representa la línea del tiempo; los eventos más
+• Organizar uno o varios grupos de trabajo; ésto es
+                                                               antiguos van arriba. Puede ser útil trabajar con tar-
+importante para que los participantes se pongan de
+                                                               jetas, ya que se tendrá que desplazar información
+acuerdo. Explicar el objetivo del ejercicio.
+                                                               para mantenerla en orden cronológico.
+
+
+
+
+56 Guía Metodológica para la Sistematización de Experiencias
+• Colocar todos los comentarios sobre los aconte-         • Si se ha trabajado en grupos, discutir en plenaria
+cimientos al lado de la línea del tiempo; es impor-       el trabajo de cada uno y establecer una línea co-
+tante que estos comentarios no se pierdan; el faci-       mún. Copiar el resultado y explicar a los participan-
+litador deberá promoverlos mediante la discusión.         tes el uso que se le dará.
+• A medida que la línea se completa, discutir con         • Comparar el resultado con otras fuentes de in-
+los participantes las tendencias que se dibujan (por      formación.
+ejemplo, frecuencia creciente de tal o cual tipo de
+acontecimiento).
+
+
+
+
+Diagrama de organización
+
+Objetivo                                                  • Rodear con círculos grandes (u otra figura) las
+Esta técnica permite profundizar en el conocimien-        organizaciones más activas o funcionales e ir esti-
+to de las relaciones entre las organizaciones de la       mando las relaciones entre ellas, según su intensi-
+comunidad y las instituciones. Asimismo, permite          dad, nivel o tipo.
+ver la articulación de la experiencia en el espacio lo-
+cal, regional, nacional e internacional.                  • Ahora dibujar otro cuadro más abajo y hacer lo
+                                                          mismo que antes, pero esta vez con las institucio-
+                                                          nes que están presentes en la comunidad o que tie-
+Usos                                                      nen relación con ella, marcando con círculos más
+• Identificar posibles contrapartes locales y el apo-     grandes las instituciones que más apoyan a la co-
+yo institucional a la comunidad.                          munidad. Se empieza con la institución que tiene
+• Conocer especificidades de las diferentes estruc-       mayor presencia y así sucesivamente, en orden de
+turas.                                                    importancia.
+• Identificar la intensidad de las relaciones entre       • Una vez que se han graficado las instituciones,
+las instituciones y las organizaciones en la comu-        establecer líneas de interacción entre éstas y las or-
+nidad, etc.                                               ganizaciones locales. Estas líneas deben ser de di-
+                                                          ferente tipo (gruesas o delgadas, continuas o pun-
+Material necesario                                        teadas, etc.) según el tipo de relación que tengan
+                                                          o que se quiera ilustrar.
+Pizarra y tiza, o papelón y plumones.
+                                                          • Paralelamente, llenar un cuadro con tres colum-
+Metodología                                               nas, donde se consigne: 1) el nombre de la organi-
+• Conformar un grupo de actores que participaron          zación local o institución externa, 2) sus fines y, 3)
+en la experiencia.                                        las actividades que promueve o ejecuta.
+
+• Dibujar en un papelón un cuadro grande con mar-         El ejercicio puede hacerse también con ayuda de
+cador grueso (dejando un espacio abajo para otro          tarjetas circulares de diferente tamaño, según la
+cuadro similar) y preguntar a los participantes so-       importancia de la organización local. Se superpo-
+bre cuáles son las organizaciones locales más im-         nen en mayor o menor medida para indicar el gra-
+portantes para ellos, en orden de importancia; se         do de relación que existe entre ellas.
+colocan en el cuadro.
+
+
+
+
+                                                               Guía Metodológica para la Sistematización de Experiencias 57
+La devolución de la información
+
+Objetivo
+Contrastar la información obtenida con los actores
+en la experiencia y completarla con las explicaciones
+de los participantes, de manera que permita contar
+con una visión compartida de la situación inicial,
+el proceso de intervención, la situación actual y las
+lecciones aprendidas con la experiencia.
+
+Usos
+Se trata de un taller fundamental en el proceso de
+sistematización, pues permite compartir los cono-
+cimientos generados a partir de información secun-
+daria y primaria, analizarlos, discutirlos y explicitar
+los conocimientos adquiridos por los participantes
+con la experiencia en proceso de sistematización.
+                                                               los hechos (por desinformación de algunas perso-
+                                                               nas, para lo que se recomienda compartir la infor-
+Material necesario                                             mación) o por diferencias de opinión. Para ello, se
+Papelógrafos, tarjetas y rotuladores.                          analizan uno a uno los desacuerdos. Esto requeri-
+                                                               rá de la conformación de un comité de mediado-
+Metodología                                                    res, cuya función será la de escuchar las posiciones
+                                                               y tratar de llegar a un consenso.
+El procedimiento es el siguiente:
+• Iniciar con la presentación de los participantes y           • Los desacuerdos deben leerse para identificar
+objetivos de la reunión.                                       dónde se encuentran las posiciones de disenso.
+                                                               Las partes discrepantes expondrán sus posicio-
+• Compartir la información de los resultados del               nes. Una vez finalizada la presentación, el comité
+análisis de las fuentes secundarias y primarias (en-           de mediadores ofrece, si es posible, una propuesta
+trevistas, grupos focales,…). En este punto intere-            de acuerdo. Puede ser que sólo se consigan acuer-
+sa mostrar algunos de los recuadros presentados                dos parciales.
+en esta Guía; por ejemplo, el cuadro de acuerdos y
+desacuerdos sobre la información recopilada.                   • A continuación se abordan las lecciones aprendi-
+                                                               das a partir de las siguientes preguntas: “Si la ex-
+• Se propicia una ronda de opiniones para que los              periencia pudiese comenzar de nuevo, ¿qué se de-
+participantes completen la información presentada              bería hacer de manera diferente? ¿Qué se debería
+y se realicen las correcciones oportunas.                      hacer de la misma forma?
+• Se ratifican los acuerdos sobre la situación inicial,        • Se utilizan dos papelógrafos, uno para cada caso.
+el proceso de intervención y la situación actual, con          Los participantes llenarán las tarjetas, las presenta-
+relación a la experiencia en sistematización. Al fi-           rán y pegarán en el papel que corresponda.
+nal, los participantes declararán formalmente que
+están conformes con la lista de acuerdos.                      • El grupo intentará agrupar las ideas que se re-
+                                                               pitan. Se trabajará en definir tres o cuatro aspec-
+• Se discuten los desacuerdos existentes sobre la              tos que se consideró deberían hacerse de la mis-
+situación inicial, el proceso y la situación actual.           ma manera, y cuáles deberían hacerse de manera
+Los desacuerdos pueden ser de varios tipos: sobre              diferente.
+
+
+
+
+58 Guía Metodológica para la Sistematización de Experiencias
+Guía Metodológica para la Sistematización de Experiencias 59
+60 Guía Metodológica para la Sistematización de Experiencias
+Bibliografía
+ARDÓN Mejía, Mario. 2000. Guía metodológica para la sistematización participati-
+va de experiencias en agricultura sostenible. El Salvador, PASOLAC.
+CROWDER, Loy Van. 2003. La comunicación: clave para el desarrollo humano. Re-
+presentación de FAO en Nicaragua. Managua.
+DE LARA, Ana. 2003. Documento metodológico para el análisis de problemas. AECI,
+Tegucigalpa.
+FAO. 2001. Análisis socio-económico y de género (ASEG). Manual para el nivel de
+campo (Autora principal: Vicky Wilde). Roma.
+FAO. 2002. Las Buenas Prácticas Agrícolas. Programa 21, Roma.
+FRANCKE, Marfil y Morgan, María de la Luz. 1995. La Sistematización: apuesta por
+la generación de conocimientos a partir de las Experiencias de Promoción. Escue-
+la para el Desarrollo, Lima.
+GEILFUS, Franz. 1997. 80 Herramientas para el Desarrollo Participativo: diagnósti-
+co, planificación, monitoreo, evaluación. IICA, San Salvador.
+JARA, Óscar. 1998. Para sistematizar experiencias. Centro de Estudios y Publicacio-
+nes ALFORJA. San José.
+MARTÍN, María del Mar. 2004. Técnicas para el manejo de la información recopila-
+da en la sistematización de experiencias. PESA, Managua.
+MARTÍNEZ, Marco A. 2000. Una propuesta metodológica para sistematizar expe-
+riencias. ICADE, Tegucigalpa.
+MARTÍNEZ, Marco A. 2000. Planificación de la sistematización: orientaciones bási-
+cas. ICADE, Tegucigalpa.
+MARTÍNEZ, Marco A. 2000. El informe técnico: orientaciones para su preparación.
+ICADE, Tegucigalpa.
+MARTÍNEZ, Marco A. 2001. Las guías metodológicas: orientaciones para su prepa-
+ración. ICADE, Tegucigalpa.
+MARTINIC, Sergio. El Objeto de la Sistematización y sus Relaciones con la Evalua-
+ción y la Investigación.
+OCAMPO, Ada y Berdegué, Julio. 2000. Sistematización de Experiencias Locales de
+Desarrollo Agrícola y Rural. Guía Metodológica. FIDA, Lima.
+OCAMPO, Ada, Berdegué, Julio y Escobar, Germán. 2000. Sistematización de Expe-
+riencias Locales de Desarrollo Agrícola y Rural, Guías de Terreno. FIDA, Lima.
+PESA Centroamérica. 2003. Memoria del taller regional de planificación, seguimien-
+to y evaluación. PESA, Guatemala.
+PESA Centroamérica. 2003. Memoria del Taller Regional de Sistematización y Co-
+municación del PESA, Managua.
+
+
+
+                                                Guía Metodológica para la Sistematización de Experiencias 61
+              PESA Centroamérica. 2003. Memoria del 1er Taller Nacional de Sistematización.
+              PESA Honduras y SEL (Sistema de Extensión Lempira), Tegucigalpa.
+              PESA Centroamérica. 2003. Propuesta Imagen Corporativa del PESA en Centroamé-
+              rica. Documento en borrador. Unidad de Comunicaciones, Tegucigalpa.
+              PESA Centroamérica. 2004. Lineamientos para la publicación de documentos, Te-
+              gucigalpa.
+              PESA Nicaragua. 2000. Memoria del 1er Taller Nacional de Sistematización. PESA
+              / INTA, Managua.
+              PENTZKE, Carlos. Propuesta para la Sistematización de Experiencias. Centro de Es-
+              tudios y Publicaciones ALFORJA. San José.
+              SHIRAR, A. J. 2001. The Dynamics of Agricultural Intensification and Resources Con-
+              servation in the Buffer Zone of the Mayan Biosphere Reserve, Human Ecology 29,
+              Petén, Guatemala.
+              SOUZA, João Francisco de. 1997. Sistematización: un instrumento pedagógico en
+              los proyectos de desarrollo sustentable, Recife, Brasil.
+
+
+
+
+62 Guía Metodológica para la Sistematización de Experiencias
+

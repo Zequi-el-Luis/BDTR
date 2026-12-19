@@ -1,0 +1,62 @@
+DOCUMENTOS PARA DESCARGAR A MANO
+================================
+Estos sitios bloquean descargas automaticas (verificacion anti-bots) o no aceptaron
+conexion automatica. Abrelos en tu navegador, espera unos segundos a que pase la
+verificacion y guarda el PDF en la carpeta indicada.
+
+--- Repositorio del IICA (repositorio.iica.int) ---
+
+[01_Extensionismo]
+- IICA-INCA Rural-Red GTD (2012) Extensionismo y gestion territorial para el desarrollo rural
+  https://repositorio.iica.int/items/eb1e169c-32e5-4c47-ad44-a18e0d6911c7
+- IICA Mexico. Extensionismo territorial en un entorno de innovacion y buenas practicas
+  https://repositorio.iica.int/items/29778279-3cb9-4bf8-b406-371387b9a796
+- IICA. Experiencias de los extensionistas de la Red de Alto Rendimiento en el Desarrollo Rural en Mexico
+  https://hdl.handle.net/11324/8796
+- IICA. Extension rural: aspectos conceptuales, situacion y una vision de futuro
+  https://repositorio.iica.int/bitstreams/9b0e0fe4-9b1d-4b20-b627-ea770b4f0b84/download
+- IICA (2021). Asistencia tecnica y extension rural 4.0
+  https://repositorio.iica.int/server/api/core/bitstreams/91fa6df7-1458-46cb-b4eb-7456d53148a6/content
+
+[02_Gestion_territorial]
+- IICA. Analisis de casos de gestion territorial y de capacidades para el desarrollo rural en Mexico
+  https://hdl.handle.net/11324/2637
+- IICA (2008). Sepulveda: Gestion del desarrollo sostenible en territorios rurales: metodos para la planificacion
+  https://hdl.handle.net/11324/19413
+
+[03_Metodologias_y_manuales]
+- IICA. SiGET fasciculo 1: Introduccion al proceso de gestion del desarrollo de los territorios rurales
+  https://repositorio.iica.int/server/api/core/bitstreams/a33774a9-5dd5-43ca-8584-d77902e0df83/content
+
+--- Sitios de SADER/SAGARPA y CEDRSSA (no aceptaron conexion automatica) ---
+
+[04_Politicas_y_evaluaciones]
+- SAGARPA-FAO (2013). Evaluacion nacional del funcionamiento y operacion 2012, Programa de Desarrollo de Capacidades, Innovacion Tecnologica y Extensionismo Rural
+  https://www.agricultura.gob.mx/sites/default/files/sagarpa/document/2018/11/14/1530/14112018-programa-de-desarrollo-de-capacidades-innovacion-tecnologica-y-extensionismo-rural-pdciter.pdf
+- SAGARPA (2019). Propuesta de politicas publicas para el desarrollo del sector rural
+  https://www.agricultura.gob.mx/sites/default/files/sagarpa/document/2019/01/28/1608/01022019-informe-final-propuesta-de-politicas-publicas-para-el-desarrollo-del-sector-rural-y.pdf
+- CEDRSSA (2019). Ley de Desarrollo Rural Sustentable: avances en su instrumentacion
+  https://cmdrs.agricultura.gob.mx/sites/default/files/cmdrs/sesion/2019/05/15/1801/materiales/4-ldrs-analisiscederssa.pdf
+- CEDRSSA. Pagina de descargas (varios estudios)
+  http://www.cedrssa.gob.mx/descargas.htm
+
+--- core.ac.uk (copias de documentos del IICA; tiene verificacion anti-bots) ---
+Abrelas en tu navegador, espera la verificacion y guarda con este nombre:
+
+[01_Extensionismo] IICA_2017_DVE-ATER_Desempeno_vision_estrategia_servicios_ATER.pdf
+  https://core.ac.uk/download/401612893.pdf
+[01_Extensionismo] IICA_2018_Estrategias_y_mecanismos_oferta_demanda_servicios_AF.pdf
+  https://core.ac.uk/download/401609859.pdf
+[01_Extensionismo] IICA_2013_Buenas_practicas_de_extension_productores_de_cafe.pdf
+  https://core.ac.uk/download/401609437.pdf
+[02_Gestion_territorial] IICA_2005_Construyendo_el_DRS_en_los_territorios_de_Mexico.pdf
+  https://core.ac.uk/download/401611077.pdf
+[02_Gestion_territorial] IICA_2003_El_enfoque_territorial_del_desarrollo_rural.pdf
+  https://core.ac.uk/download/401608569.pdf
+[03_Metodologias_y_manuales] IICA_2017_SiGET_4_Tareas_estrategicas_gestion_territorios_rurales.pdf
+  https://core.ac.uk/download/401611992.pdf
+[03_Metodologias_y_manuales] IICA_2017_SiGET_5_Tareas_operativas_gestion_social_territorios.pdf
+  https://core.ac.uk/download/401609577.pdf
+
+Si REINTENTAR_DTR.bat deja algo en "fallidos_reintento.txt", bajalo tambien a mano.
+Si el script descargar_DTR.ps1 deja algun archivo en "fallidos.txt", bajalo tambien a mano.

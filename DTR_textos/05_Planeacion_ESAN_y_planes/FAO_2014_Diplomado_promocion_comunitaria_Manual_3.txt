@@ -1,0 +1,2652 @@
+                                             DIPLOMADO
+                              EN PROMOCIÓN COMUNITARIA
+
+                                             MANUAL 3
+                                         Promoviendo
+                                            el Cambio
+                                     en la Comunidad
+
+
+
+
+                                                                                       Janet Alba Zapata
+                                                                                     Ariel Buendía Nieto
+                                                                            Daniela Hernández Lorenzana
+                                                                                Heriberto López Antonio
+                                                                               Julio César Rosette Castro
+
+
+
+
+Organización de las Naciones Unidas para la Alimentación y la Agricultura
+México 2014
+Las denominaciones empleadas en este producto
+informativo y la forma en que aparecen presentados los
+datos que contiene no implican, por parte de la Organización
+de las Naciones Unidas para la Alimentación y la Agricultura
+(FAO), juicio alguno sobre la condición jurídica o nivel de
+desarrollo de países, territorios, ciudades o zonas, o de sus
+autoridades, ni respecto de la delimitación de sus fronteras o
+límites. La mención de empresas o productos de fabricantes
+en particular, estén o no patentados, no implica que la FAO los
+apruebe o recomiende de preferencia a otros de naturaleza
+similar que no se mencionan.
+
+Las opiniones expresadas en este producto informativo
+son las de su(s) autor(es), y no reflejan necesariamente los
+puntos de vista o políticas de la FAO.
+
+ISBN 978-92-5-308376-3 (edición impresa)
+E-ISBN 978-92-5-308377-0 (PDF)
+
+© FAO, 2014
+
+La FAO fomenta el uso, la reproducción y la difusión del
+material contenido en este producto informativo. Salvo que
+se indique lo contrario, se podrá copiar, descargar e imprimir
+el material con fines de estudio privado, investigación
+y docencia, o para su uso en productos o servicios no
+comerciales, siempre que se reconozca de forma adecuada
+a la FAO como la fuente y titular de los derechos de autor y
+que ello no implique en modo alguno que la FAO aprueba los
+puntos de vista, productos o servicios de los usuarios.
+
+Todas las solicitudes relativas a la traducción y los derechos
+de adaptación así como a la reventa y otros derechos de
+uso comercial deberán dirigirse a www.fao.org/contact-us/
+licence-request o a copyright@fao.org.
+
+Los productos de información de la FAO están disponibles en
+el sitio web de la Organización (www.fao.org/publications) y
+pueden adquirirse mediante solicitud por correo electrónico
+a publications-sales@fao.org.
+                                                   Contenido
+
+Directorio                                                  v
+Presentación                                              vii
+Listado de siglas                                         viii
+Simbología para actividades                                ix
+Resumen ¿De qué trata este módulo?                         xi
+
+Manual 3. Promoviendo el Cambio en la Comunidad
+           - Introducción                                   1
+           - Objetivo General del Módulo                    2
+           - Objetivos Específicos                          2
+           - Competencia a desarrollar                      2
+
+Tema 3.1. Herramientas para mi trabajo                      3
+           Descripción del tema                             3
+           Propósito específico del tema                    3
+           Actividades del tema                             4
+
+Tema 3.2. Con método, todo es más fácil                   15
+           Descripción del tema                           15
+           Propósito específico del tema                  15
+           Actividades del tema                           16
+
+Tema 3.3. Con buen ánimo, todos participamos              25
+           Descripción del tema                           25
+           Propósito específico del tema                  25
+           Actividades del tema                           26
+
+Tema 3.4. Teniendo claro el problema                      35
+           Descripción del tema                           35
+           Propósito específico del tema                  35
+           Actividades del tema                           36
+
+Tema 3.5. Con planes claros, acción más efectiva          43
+           Descripción del tema                           43
+           Propósito específico del tema                  43
+           Actividades del tema                           44
+
+Tema 3.6. Evaluando resultados                            49
+           Descripción del tema                           49
+           Propósito específico del tema                  49
+           Actividades del tema                           50
+
+
+           Evidencia modular                              56
+Contenido
+Listado de ilustraciones y mapas
+             Figura 1. Escalera de la participación					                                 18
+             Figura 2. Diferencias entre la metodología tradicional y la participativa   20
+             Figura 3. Tipos de técnicas y herramientas participativas                   21
+             Figura 4. Tipos de metodología					                                         25
+             Figura 5. Elementos del SENDAPA				                                         32
+             Figura 6. Componentes del SENDAPA				                                       43
+             Figura 7. Elementos para un buen seguimiento                                64
+                                                                                                               v
+
+
+
+Los contenidos del presente manual son responsabilidad de la Unidad Técnica Nacional (UTN) pues
+han sido generados y redactados a partir del proceso de capacitación que la UTN ha impartido a más de
+mil facilitadores del Proyecto Estratégico de Seguridad Alimentaria (PESA). El proyecto PESA ha sido
+convenido entre la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO, por
+sus siglas en inglés) y la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación
+(SAGARPA).
+
+
+
+
+                                   DIRECTORIO           CRÉDITOS
+
+
+                                       SAGARPA          UNIDAD TÉCNICA NACIONAL
+                                                        PESA FAO
+                     Enrique Martínez y Martínez
+                                       Secretario
+                                                        Janet Alba Zapata
+                         Arturo Osornio Sánchez
+                 Subsecretario de Desarrollo Rural      Ariel Buendía Nieto
+                     Miguel Ángel Martínez Real         Daniela Hernández Lorenzana
+       Director General de Desarrollo Territorial y
+                              Organización Rural        Heriberto López Antonio
+                          Miguel Ponce González         Julio César Rosette Castro
+                   Director de Organización Rural
+
+                                              FAO
+                         Nuria Urquía Fernández
+                 Representante de FAO en México
+                                                        J. Jesús Sotelo Barroso
+                         Eduardo Benítez Paulín         Adaptación de Contenidos
+             Representante Asistente (Programa)
+                                                        Daniela Z. Camarena
+                          Carmelo Gallardo Ruiz         Diseño Editorial /La Raíz Fotografía y Diseño
+                     Coordinador Regional PESA
+    Oficina Subregional para Mesoamérica (SLM)          Pablo Rivera Vargas
+                                                        Ilustración /La Raíz Fotografía y Diseño
+                        Julio César Rosette Castro
+  Director de la Unidad Técnica Nacional del PESA
+
+
+
+
+La preparación del Diplomado en línea en Promoción Comunitaria ha sido un esfuerzo conjunto de la
+Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación (SAGARPA), la Universidad
+Autónoma de Chiapas (UNACH) y la Organización de las Naciones Unidas para la Alimentación y la
+Agricultura (FAO).
+
+Se agradece la colaboración administrativa de Erika Gallegos y Aquiles Ibarra. La revisión y edición gráfica
+fue realizada por Jarmilla Cadenas, Mariana Estrada, Cinthya Ferman, Carolina Martínez y Emilio Villegas,
+personal de la Representación de la FAO en México.
+                                                       vii
+
+
+
+
+PRESENTACIÓN
+     ¿PARA QUÉ SIRVE ESTE MANUAL?
+
+Tú, como Agente de Cambio, has aceptado el reto y
+el compromiso de acompañar a tu comunidad en su
+camino al logro de su seguridad alimentaria y por
+ende, de su desarrollo. Además de tener la decisión
+de hacer algo por tu gente, es necesario saber
+cómo promover el cambio en tu comunidad. Este
+tercer Manual Didáctico te comparte un método
+de promoción comunitaria que ha demostrado
+ser muy efectivo, el cual consiste en una serie de
+pasos ordenados que encaminan a la comunidad
+hacia el logro de acciones que, con su participación
+y organización, les brindarán beneficios para una
+mejor calidad de vida.
+
+
+Nuevamente te proponemos que sigas con tu buena
+disposición a aprender mediante el estudio de estos
+temas y su práctica en tu comunidad. Continúa
+apoyándote en tus tutores para que tengas más
+clara la manera de desarrollar las actividades de
+este Módulo 3.
+viii
+
+
+
+
+        Listado de Siglas
+
+
+                          Sigla es una palabra que se forma comúnmente
+                          con las primeras letras de una expresión más larga.
+
+
+
+       ¿Cuáles te vas a encontrar en este Manual 3?
+
+
+          ADR     Agencia de Desarrollo Rural
+
+
+
+          FAO     Organización de las Naciones Unidas para la Alimentación y la Agricultura
+
+
+
+         PESA     Proyecto Estratégico de Seguridad Alimentaria
+
+
+
+        SAGARPA   Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y alimentación
+
+
+
+        SENDAPA   Sensibilización, Diagnóstico y Análisis, Plan de Acción
+
+
+
+         UTN      Unidad Técnica Nacional
+                                          ix
+
+
+
+
+            Simbología para actividades
+
+
+
+
+                Acudir a referencia
+ en la plataforma PESA en Internet
+
+
+
+Ver video en la plataforma de PESA
+
+
+                     Hacer lectura
+
+
+
+                 Realizar ejercicio
+
+
+
+                      Herramienta
+
+
+
+
+                        Reflexiona
+                                                                   xi
+
+
+
+
+   ¿De qué trata
+este tercer Módulo?
+                         Resumen
+Para lograr resultados positivos en los esfuerzos por cambiar
+las circunstancias en que viven las comunidades rurales, es
+necesario aplicar un método efectivo de promoción, ya que
+la metodología tradicional da muy pocos resultados. El PESA
+ha aplicado un procedimiento sencillo que ha contribuido a la
+mejora en la seguridad alimentaria de miles de hogares, con la
+labor decidida de Agentes de Cambio que como tú, están com-
+prometidos en apoyar a su gente en el camino al desarrollo.
+Este manual, que corresponde al módulo 3 de tu Diplomado
+en Promoción Comunitaria, te capacita para que apliques el
+método SENDAPA, con el que lograrás la participación activa
+y decidida de la comunidad en su propio proceso de cambio.
+
+El manual explica los pasos del SENDAPA, y expone las técnicas
+y herramientas participativas que dan buen resultado en la ruta
+que va desde la sensibilización de la gente para cambiar, hasta
+la elaboración de planes de acción orientados a la resolución de
+problemas y al aprovechamiento de oportunidades para lograr
+los propósitos de seguridad alimentaria y los proyectos de de-
+sarrollo comunitario. De la mano de este módulo aprenderás a
+trabajar de manera práctica con tu gente, aplicando la meto-
+dología participativa en sus diversas modalidades, y aprendien-
+do a monitorear y evaluar los resultados.
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /   1
+
+
+
+
+                     MÓDULO 3
+         PROMOVIENDO EL CAMBIO
+              EN LA COMUNIDAD
+                                                                        INTRODUCCIÓN
+
+
+En la mayoría de las comunidades rurales de México, se ha venido arraigando una costumbre de
+la gente que consiste en esperar a que las instituciones y organizaciones externas les brinden
+ayuda en especie, en lugar de promover actividades para que puedan satisfacer sus propias
+necesidades y solucionar sus problemas. A esta actitud se le conoce como dependencia, que
+puede estar causada por la desconfianza, o en la desmotivación. Esta dependencia incrementa
+la percepción de no contar con la suficiente capacidad para tomar la iniciativa en el camino de
+desarrollo autónomo.
+
+
+El módulo Promoviendo el Cambio en la Comunidad te permite manejar una serie de instrumentos
+que te ayudarán a lograr que las personas se motiven, emprendan acciones, planifiquen y
+evalúen los resultados de las acciones implementadas por ellos mismos, ayudando así, a que en
+las comunidades exista mayor participación.
+
+
+En este módulo aplicarás herramientas para desempeñar tu papel como Agente de Cambio.
+2   / Diplomado en Promoción Comunitaria
+
+
+
+
+    OBJETIVO GENERAL DEL MÓDULO
+                                                          TEMAS DEL MÓDULO 3:
+    Conocer el método de promoción comunitaria            3.1. Herramientas para mi trabajo
+    y diversas herramientas participativas que
+    promuevan la participación activa de la               3.2. Con método, todo es más fácil
+    comunidad para el análisis de sus problemas y
+    oportunidades, y la identificación de acciones        3.3. Con buen ánimo, todos
+    para el logro de sus objetivos de seguridad           participamos
+    alimentaria y desarrollo comunitario.
+                                                          3.4. Teniendo claro el problema
+    OBJETIVOS ESPECÍFICOS                                 3.5. Con planes claros, acción más
+                                                          efectiva
+     ••       Aplicar herramientas participativas
+              para la promoción comunitaria.              3.6. Evaluando resultados
+     ••       Explicar las fases del método
+              participativo        de      promoción
+              comunitaria.
+     ••       Identificar los pasos para sensibilizar a
+              su comunidad a la participación.
+     ••       Aplicar un método de diagnóstico y
+              análisis de la realidad comunitaria y de
+              planeación participativa.
+     ••       Conocer algunas herramientas para la
+              evaluación del logro de la planeación.
+
+
+    COMPETENCIA A DESARROLLAR
+
+    Al terminar de cursar este tercer Módulo
+    del Diplomado, cada participante habrá
+    desarrollado esta competencia para el trabajo
+    con la comunidad:
+
+          ·   Aplica metodologías participativas
+              para la promoción en los ámbitos
+              familiar, grupal y comunitario.
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /       3
+
+
+
+
+                                            TEMA 3.1
+                       HERRAMIENTAS PARA MI TRABAJO
+
+
+
+
+                                                              DESCRIPCIÓN DEL TEMA
+Para que nuestra gente de la comunidad se convenza de lo importante que es participar en sus
+acciones de desarrollo, se requiere que esté sensibilizada y motivada.
+Para ello, existe una forma de trabajar para motivar a las personas y lograr que quieran participar
+en el desarrollo de su comunidad; es importante saber cuál es, conocerla y distinguir en qué
+momento podemos y debemos usarla.
+
+El tema te llevará a reconocer los elementos básicos de métodos y técnicas para el trabajo con
+grupos en comunidad.
+
+Te invitamos a conocer esta forma de trabajar y emplear algunas herramientas que podrás usar
+en tu papel de Agente de Cambio.
+
+
+
+
+                                                   PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Reconocer los elementos básicos de herramientas para el trabajo con grupos en
+      comunidad.
+4   / Diplomado en Promoción Comunitaria
+
+
+
+
+    ACTIVIDADES DEL TEMA
+    A) Actividad preliminar
+
+    Vamos a comenzar este Módulo 3. La               contestes el cuestionario que te presentamos
+    actividad preliminar de este tema consiste       a continuación. Recuerda que es necesario
+    en que veas el video que aparece en la           resolverlo también en línea.
+    plataforma del Diplomado, y posteriormente
+
+
+         CUESTIONARIO SOBRE EL FRAGMENTO DEL VIDEO APRENDIENDO DE NOSOTROS
+
+       1. La primera parte del video Aprendiendo de Nosotros es un fragmento que se llama “Qué
+           y cómo enseñamos” ¿Cómo te pareció la actitud del técnico ante las personas que estaba
+           capacitando?
+
+    __________________________________________________________________________
+
+    _________________________________________________________________________
+
+    ___________________________________________________________________________
+
+       2. ¿Cuál fue la actitud de las personas que estaban siendo capacitadas?
+
+    __________________________________________________________________________
+
+    _________________________________________________________________________
+
+    ___________________________________________________________________________
+
+
+       3. ¿Consideras que el tipo de reunión que llevó a cabo el Técnico fue adecuado para
+           desarrollar las capacidades de las personas?
+
+
+    __________________________________________________________________________
+
+    _________________________________________________________________________
+
+    ___________________________________________________________________________
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /     5
+
+
+
+
+                                                                    B) Actividad de aprendizaje
+
+La actividad de aprendizaje de este tema          participativas que puedes aplicar como Agente
+consiste en que consultes la presentación         de Cambio en tu comunidad. Aquí te presen-
+Herramientas para mi Trabajo, en la cual des-     tamos un resumen de esta presentación.
+cubrirás cuáles son los métodos y técnicas
+
+                              HERRAMIENTAS PARA MI TRABAJO
+
+
+                                                  en tu comunidad ¿cómo se toman las
+                                                  decisiones y cómo participan las personas?
+                                                  ¿Las personas se organizan para desarrollar
+                                                  alguna actividad de beneficio común?
+                                                  Luego de hacer estas preguntas a personas
+                                                  de diversas comunidades, algunas de sus
+                                                  respuestas fueron las siguientes:
+
+                                                      ·   “Instituciones y organizaciones nos
+                                                          regalaron los apoyos, pero nosotros
+                                                          no decidimos qué apoyos debían
+                                                          llegar a nuestra comunidad y por lo
+                                                          tanto no nos comprometimos para su
+                                                          buen funcionamiento.”
+                                                      ·   “Personas ajenas a la comunidad sin
+                                                          conocer bien nuestros problemas y
+                                                          necesidades, decidieron qué proyectos
+En este tema estudiaremos la importancia de               se iban a realizar. Como el proyecto
+la participación para tu desarrollo y de cómo             no me resuelve mi problema no me
+podemos fomentarla entre las personas de la               sirve, no lo atiendo y lo abandono.”
+comunidad. Para iniciar el desarrollo del tema        ·   “Estamos organizados para la fiesta
+“Mis herramientas de trabajo”, te pedimos                 patronal pero no para actividades
+que recuerdes la actividad anterior, sobre                económicas y productivas.”
+el video “Aprendiendo de nosotros”. Ahora
+reflexiona: en tu comunidad ¿ha sucedido          Hemos visto que la mayoría de los
+alguna situación parecida a la que se presenta    proyectos fracasan o no cumplen sus metas,
+en el video?                                      precisamente por la falta de participación real
+Mucho se habla de lo importante que               de la gente en su proceso de desarrollo, que
+es la participación para el desarrollo de         va desde decir qué y cómo lo lograrán hasta
+las comunidades; muchas instituciones             organizarse y trabajar para lograrlo.
+de desarrollo y técnicos hablan de ello.
+Pero ¿cuántas de estas instituciones u                 Una labor importante para los
+organizaciones realmente promueven la                  agentes de cambio, es lograr que
+participación de las personas en sus procesos          las personas quieran participar
+de desarrollo? Por ello cabe hacer la pregunta:        en su proceso de desarrollo.
+                                                  Pero… ¿qué entendemos por participación?
+6   / Diplomado en Promoción Comunitaria
+
+
+
+
+    Existen muchas definiciones sobre ésta, para      Representamos a través de una escalera, el
+    nosotros la participación es cuando una           nivel de participación de las personas dentro
+    persona en un grupo o con la comunidad            de su comunidad. Cada escalón representa un
+    trabaja opinando, decidiendo y actuando para      nivel de participación, a medida que subimos
+    mejorarla, podemos decir que es la capacidad      somos más participativos. Veamos que nos
+    que tienen las personas de involucrarse en las    dice cada escalón:
+    decisiones y acciones que se relacionan con
+    el desarrollo de su comunidad. Sin embargo,
+    la participación no se da mágicamente, ésta
+    es como un árbol que va creciendo y que va
+    madurando.
+
+
+
+
+                                 Figura 1. Escalera de la participación
+                                                  MANUAL 3. Promoviendo el Cambio en la Comunidad /        7
+
+
+
+
+Para que asimiles mejor este concepto, haz este ejercicio: ¿ubicas en qué escalón de la escalera
+de la participación se encuentra tu comunidad y por qué?
+
+__________________________________________________________________________
+
+_________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+___________________________________________________________________________
+
+__________________________________________________________________________
+
+
+
+
+Como te habrás dado cuenta, participar no es              1) El desarrollo está en manos de la misma
+solamente estar presentes en alguna actividad                 comunidad, no en manos de personas
+o reunión sentado. Hay maneras de participar                  externas a ella, como el gobierno o
+que tienen diferentes grados de calidad. Hay                  instituciones.
+comunidades que participan sólo en acciones de
+desarrollo que les encargan otras instituciones.          2) La participación de las personas en su
+En otras ocasiones, a pesar de que la obra o                  propio desarrollo, reconociendo el poder
+apoyo sea para su beneficio, no se avanza o se                que tienen ellos mismos, tomando
+abandona, pues no existe la iniciativa de la gente.           la iniciativa para comprometerse en
+                                                              acciones en su propio beneficio.
+Si una comunidad quiere avanzar hacia su
+desarrollo debe construirlo, actuando por ellos
+mismos, con el apoyo de personas, instituciones       Existen dos formas de trabajar con la gente;
+u organizaciones externas.                            una de estas, ayuda; y la otra, dificulta la
+                                                      participación. A estas formas de trabajo se les
+Pero ¿cómo un Agente de Cambio puede                  llama metodología. El cuadro siguiente muestra
+lograr que las personas participen, cuando            las diferencias entre la metodología tradicional y
+generalmente éstas creen que el Gobierno              la participativa:
+u otras instituciones deben resolverles sus
+problemas? Pues te diremos que es haciéndoles
+comprender dos cosas importantes:
+8    / Diplomado en Promoción Comunitaria
+
+
+
+
+    Enfoque del Agente
+    de Cambio:
+
+                                    Metodología Tradicional             Metodología Participativa
+                                                                             Son seres importantes y sus
+    Cómo veo a las personas             Yo soy el único que sabe.
+                                                                             saberes son valiosos.
+
+                                                                             Reúno a las personas para que
+    Cómo hago mi trabajo en             Yo indico qué se debe hacer.
+                                                                             platiquen de sus problemas y
+                                        La gente hace lo que yo le
+    la comunidad                                                             decidan cómo resolverlos. Utilizo
+                                        diga.
+                                                                             preguntas generadoras.
+                                                                             Mujeres, hombres, niñas, niños,
+                                        Trabajo únicamente con un
+    Con quién hago mi trabajo           sector de la población.
+                                                                             personas de la tercera edad,
+                                                                             cualquier condición social.
+                                                                             Que la gente participe y desarrolle
+                                        Colocar proyectos y cumplir
+    Cuál es mi objetivo                 metas por encima de la gente.
+                                                                             sus capacidades y logre sus propios
+                                                                             objetivos.
+    La metodología participativa busca llegar a un resultado, “que todas las personas, mujeres, hombres,
+
+                  Figura 2. Diferencias entre la metodología tradicional y la participativa
+
+
+    niñas, niños y adultos mayores PARTICIPEN en la        en las personas que puede ser: “piensen un
+    construcción de su desarrollo”.                        problema y soluciónenlo”, “aprendan a realizar
+                                                           nuevas actividades”, “reflexionen y organícense”,
+         Pero… ¿cómo aplico la metodología                 “tomen acuerdos”, entre muchas posibilidades.
+           participativa en mi comunidad?
+                                                           A las técnicas que utilizan la exposición como
+    La aplicamos a través de actividades prácticas         medio para comunicarse con las personas se
+    en nuestro trabajo diario con las personas.            les llama expositiva, a las que utiliza la vista
+    Estas actividades las llamamos técnicas                y el oído se les llama audiovisual y a las que
+    participativas, las cuales son unos puentes que        utiliza el sentimiento se les llama sensitiva.
+    nos ayudan a acercarnos a las personas, enviarles
+    mensajes e información que nosotros deseamos,
+    a través de los sentidos como la vista, el oído o
+    los sentimientos. Estas buscan causar un efecto
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /          9
+
+
+
+
+                                                    TÉCNICAS
+                                                                                 HERRAMIENTAS
+                                                  PARTICIPATIVAS
+
+
+                                               Información escrita,            Rotafolios, mantas,
+                         a) Expositiva
+                                               dibujos o símbolos              mapas parlantes,
+                                                                               visitas demostrativas,
+                                                                               etc.
+
+
+
+                                               Utiliza el sonido y             Videos, canciones
+Metodología
+                         b) Audiovisual        la combinación de               con mensajes, etc.
+participativa
+                                               imágenes
+
+
+
+
+                                              Genera sentimientos          Lecturas de caso,
+                         c) Sensitiva         hacia un tema para           lecturas de reflexión,
+                                              reflexionar                  actividades de
+                                                                           acercamiento
+                                                                           físico, etc.
+
+
+                   Figura 3. Tipos de técnicas y herramientas participativas
+
+
+Existen diferentes técnicas y herramientas participativas que dependiendo el efecto que quieras
+causar en las personas, será como debes elegirlas y aplicarlas. A continuación te presentamos
+ejemplos de herramientas participativas:
+
+EXPOSITIVA
+
+
+
+                          ·    Cuando las personas, a través de un dibujo realizado
+                               por ellas, platican sobre su realidad comunitaria:
+                               Mapas parlantes
+
+
+                          ·    Cuando las personas a través de un
+                               rotafolios analizan un problema de la
+                               comunidad: Rotafolios
+
+
+                          ·    Cuando damos a conocer información a las
+                               personas a través de una presentación frente a
+                               un grupo: Exposición dialogada.
+10   / Diplomado en Promoción Comunitaria
+
+
+
+
+     AUDIOVISUAL
+
+
+                              ·   Cuando solicitamos a un grupo de personas que
+                                  vean una película o video para que reflexionen
+                                  sobre un tema: Proyección de películas
+
+
+                              ·   Cuando las personas analizan un problema
+                                  o temática componiendo una canción
+                                  aprovechando la música original de la melodía:
+                                  Canción con tema
+
+
+
+
+     SENSITIVA
+
+
+
+                              ·   Lecturas que nos hacen reflexionar sobre algún
+                                  tema: Lecturas de reflexión
+
+
+                              ·   Pláticas con preguntas que nos hacen pensar y
+                                  reflexionar sobre un tema: Diálogo reflexivo
+
+
+                              ·   Lectura de una historia real que nos cuenta qué
+                                  sucedió en ella, cómo los personajes actuaron y
+                                  qué aprendieron, para que nosotros también
+                                  aprendamos: Estudio de casos
+
+
+                              ·   Cuando las personas a través de una actuación de
+                                  una situación real pueden ver un problema que
+                                  los aqueja: Sociodrama
+
+
+                              ·   Cuando las personas a través de juegos piensan
+                                  sobre un problema que los aqueja: Dinámicas de
+                                  grupo
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /      11
+
+
+
+
+                                                                         EL MATERIAL DIDÁCTICO
+
+
+Otro recurso muy importante en la metodología participativa es el material didáctico, que es el
+conjunto de medios que apoyan los procesos de aprendizaje con grupos.
+
+Las principales razones para utilizar material didáctico en el trabajo con grupos de la comunidad,
+son:
+
+
+              ••   Facilitan el proceso de aprendizaje en ambiente grupal.
+              ••   Ayudan a las y los participantes a concretar ideas.
+              ••   Atraen la atención y mantienen el interés de las y los participantes.
+              ••   Provocan emociones vivas en la gente, relacionadas con el objetivo del
+                   grupo.
+              ••   Permiten grabar con intensidad imágenes en la memoria.
+              ••   Tienen el poder de persuasión.
+              ••   Cuestionan los conocimientos que se tienen.
+              ••   Presentan nuevas alternativas para comprender un fenómeno.
+              ••   Proporcionan o comparten información, experiencias, puntos de vista.
+              ••   Motivan a la acción.
+
+
+                                                        Ahora bien, ¿cómo debemos diseñar
+                                                        materiales didácticos?
+
+
+                                                        Es conveniente tomar en cuenta los
+                                                        criterios siguientes para el diseño de
+                                                        material didáctico:
+                                                            ~ ¿A quién van dirigidos los
+                                                                 mensajes?
+                                                            ~ ¿Qué deseo comunicar?
+                                                            ~ ¿Qué código debo emplear: como
+                                                                 imágenes, lenguaje, etc.?
+                                                            ~ ¿Qué respuesta espero de los
+                                                                 participantes?
+                                                            ~ ¿Qué saben hacer los
+                                                                 participantes?
+                                                            ~ ¿Qué aprendizajes quiero
+                                                                 propiciar?
+                                                            ~ ¿Qué ideas deseo reforzar?
+12   / Diplomado en Promoción Comunitaria
+
+
+
+
+                        SUGERENCIAS PARA LA ELABORACIÓN DE LOS MATERIALES
+
+
+
+
+        •• Para escribir texto grande para presentaciones, utilizar colores preferentemente
+            obscuros.
+        •• Para resaltar ideas claves emplear un solo color.
+        •• Emplear mayoritariamente dibujos o esquemas reforzados con poco texto.
+        •• El tamaño de la letra empleada debe ser grande para que el grupo pueda visualizarlo.
+        •• Deben permitir la integración de las ideas de los participantes.
+        •• Deben reflejar la situación que vive la gente.
+
+     La importancia de la elaboración de material didáctico se basa en el hecho de que las personas
+     percibimos la realidad con varios sentidos: la vista, el oído, la reacción emocional. El esquema
+     siguiente muestra cómo se da la asimilación de conocimientos.
+                                           MANUAL 3. Promoviendo el Cambio en la Comunidad /       13
+
+
+
+
+Esto puede resumirse en una frase que dice:    temas siguientes te iremos presentando
+dime y lo olvidaré; enséñame y tal vez lo      más herramientas participativas para que las
+recuerde; involúcrame y comprenderé.           apliques en el trabajo que desarrolles con tu
+                                               grupo y logres los objetivos de la participación.
+Esto es porque los niños y los adultos
+aprendemos de distintas formas; los adultos    A continuación te proponemos este ejercicio:
+parten de su experiencia y necesidades, y lo   observa las imágenes siguientes que reflejan
+hacen a través de actividades prácticas.       cómo se desarrolla una Metodología Tradicional
+                                               y otra la Metodología Participativa. ¿Puedes
+Las diferentes técnicas participativas se      encontrar las 7 diferencias entre las dos
+pueden combinar para su aplicación. En los     metodologías?
+
+
+                Tradicional                                      Participativa
+
+
+
+
+1. _________________________________________________________________________
+
+2._________________________________________________________________________
+
+3._________________________________________________________________________
+
+4._________________________________________________________________________
+
+5._________________________________________________________________________
+
+6._________________________________________________________________________
+
+7._________________________________________________________________________
+14   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Ahora, te invitamos a que recuerdes el video “Qué y cómo enseñamos”. ¿Cómo te pareció la
+     actitud del técnico ante las personas que estaba capacitando? Escribe tu respuesta:
+
+
+
+     A manera de repaso y como complemento a tus ideas y a tu análisis sobre este ejercicio de los
+     tipos de metodología, te compartimos un cuadro en el que se comparan ambos tipos de trabajo
+     con grupos:
+
+                 Metodología Tradicional                     Metodología Participativa
+                 El promotor toma en cuenta solo al varón.   Hay participación de varones y mujeres.
+                 No tiene un lugar apropiado, el habitante Hay un lugar adecuado, las personas se ven
+                 “sentado” en una piedra.                  cómodas.
+                 El promotor solo hace preguntas.            El método se basa en el diálogo grupal.
+                 No hay uso de materiales didácticos.        Se utiliza material didáctico como el
+                                                             rotafolios.
+                 El promotor en la camioneta provoca la No se hace diferencia que haga sentir menos
+                 idea de “yo tengo más que ustedes”.    al grupo.
+                 El promotor se dirige a la persona de arriba Hay un acomodo al mismo nivel en el evento.
+                 a abajo.
+                 Solo el promotor sabe qué va a pasar con El grupo tiene la posibilidad de conocer la
+                 la información.                          información y saber qué paso sigue.
+
+                                          Figura 4. Tipos de metodología
+
+
+     C) Actividad integradora
+
+     Hasta este momento, sabemos cuáles son los métodos y técnicas participativas, y cuáles son
+     las principales diferencias entre la metodología tradicional y la participativa para trabajar con la
+     gente.
+
+     Con la información anterior, ¿qué técnicas serían las más adecuadas para trabajarlas con tu
+     comunidad y por qué?
+
+     ___________________________________________________________________________
+
+     ___________________________________________________________________________
+
+     Contesta esta pregunta en el Foro: ¿Cuál es la importancia de los métodos y técnicas participativas?
+
+     Seguramente aprenderemos un poco más con nuestra aportación y con las de nuestros
+     compañeros.
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /       15
+
+
+
+
+                                           TEMA 3.2
+                      CON MÉTODO, TODO ES MÁS FÁCIL
+
+
+
+
+                                                             DESCRIPCIÓN DEL TEMA
+Existen diversas herramientas participativas que se utilizan para promover a las comunidades
+rurales. En nuestro caso, hemos venido construyendo un método aprovechando la riqueza de
+metodologías existentes. A este método que aquí te compartimos le llamamos SENDAPA; ya
+verás a lo largo de este tema en qué consiste y por qué le llamamos de esta manera.
+
+El objetivo de este método es que las personas se sensibilicen sobre la realidad en la que viven y
+tengan una actitud positiva para cambiar; hagan un análisis de su realidad, y planifiquen acciones
+para mejorar sus condiciones de vida.
+
+En este tema te compartiremos los fundamentos y los objetivos que persigue cada paso de este
+método.
+
+
+
+
+                                                   PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Conocer el método SENDAPA como herramienta metodológica para la promoción
+      de la comunidad.
+16   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     La actividad previa de este tema consiste en que veas el fragmento Quién toma las decisiones del
+     video “Aprendiendo de Nosotros” que aparece en la Plataforma del Diplomado. Reflexiona si en
+     tu comunidad ha sucedido alguna situación parecida a la que se presenta en el video. Cuando lo
+     hayas visto, te invitamos a que contestes las preguntas que te presentamos a continuación.
+
+
+
+     ¿Cómo participaron las personas en la elección de los proyectos a desarrollar?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     ______________________________________________________________________
+
+
+
+     Los proyectos de la institución de desarrollo, ¿ayudaban a resolver los problemas de la comunidad?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     ______________________________________________________________________
+
+
+
+     ¿Cuál fue la forma que el técnico empleó para comunicarse con las personas en la reunión?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     ______________________________________________________________________
+
+
+     ¿Cuál crees que hubiera sido la forma correcta para que el técnico se comunicara y se acercara
+     a las personas?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     ______________________________________________________________________
+                                                               MANUAL 3. Promoviendo el Cambio en la Comunidad /      17
+
+
+
+
+                                                                                     B) Actividad de aprendizaje
+
+       El SENDAPA es un método que ha comprobado                   Para iniciar el tema “Con método, todo es
+       su efectividad al ser aplicado en procesos                  más fácil”, es importante que recuerdes del
+       de promoción comunitaria. La actividad de                   tema “aprendiendo a ser Agente de Cambio”.
+       aprendizaje de este tema consiste en que                    Recordarás que la meta de la Promoción es
+       estudies el SENDAPA en la Plataforma del                    lograr que las personas de las comunidades
+       Diplomado. Aquí te presentamos una síntesis                 se motiven, quieran cambiar su realidad,
+       sobre el SENDAPA.                                           promoviendo ellos mismos con acciones su
+                                                                   propio desarrollo.
+                                                                   Para alcanzar esta meta, el PESA utiliza una
+                                                                   forma de trabajo que llama SENDAPA.
+                       SENDAPA,                                    Este método propone que TÚ como Agente de
+        una manera de hacer la promoción para el                   Cambio, desarrolles 3 grandes pasos cuando
+              desarrollo de tu comunidad                           trabajes con las personas de tu comunidad, ya se
+                                                                   trate de una reunión para resolver un conflicto
+                                                                   en el grupo de trabajo o tengas que apoyar en la
+                                                                   elaboración de un plan comunitario.
+
+
+
+       A continuación te describimos de qué se trata cada paso.
+       _________________________________________________________________________
+            1. SENDAPA
+                SENSIBILIZACIÓN
+       _________________________________________________________________________
+
+       Para hablar de este paso, te invitamos a hacer un ejercicio muy sencillo.
+       Observa la imagen siguiente.
+                                                                      “Soy un                        “Yo no
+                                                                      fracaso”                       puedo”
+                ¿Crees que algunas
+                  personas de tu
+              comunidad piensan de
+              la misma forma que el
+               personaje del dibujo?
+                                                                       “Nadie                        “Yo soy
+                                                                         me                          inútil”
+                                                                       ayuda”
+Cuando tratamos de resolver un problema o aprovechar
+una oportunidad, ya sea con una familia o un grupo, muchas
+veces se encuentra que las personas no quieren salir
+adelante, no desean participar u organizarse, se sienten sin
+ánimos o cansados; en pocas palabras se sienten incapaces
+de salir adelante y resolver sus problemas.
+
+
+       Tu primer reto como Agente de Cambio es precisamente lograr que las personas QUIERAN CAMBIAR,
+       sientan ese deseo por resolver sus problemas, vivir de forma diferente y emprendan acciones para
+       lograrlo. La sensibilización está dirigida a lograr que las personas se interesen, se motiven y quieran
+       cambiar su realidad.
+18   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Para ello debemos motivarlas, generar ese deseo interno en las personas para que tengan la fuerza de
+     emprender acciones, haciéndoles ver que sí es posible vivir mejor. La motivación que despertemos
+     en las personas será el motor interno que los moverá a trabajar, a que dirijan todas sus ganas para
+     alcanzar sus sueños y se comprometan para lograrlos.
+     _________________________________________________________________________
+          2. SENDAPA
+              DIAGNÓSTICO Y ANÁLISIS
+     _________________________________________________________________________
+
+     Una vez que logramos que las personas muestren interés y quieren mejorar la situación actual
+     en la que viven, significa que está tomando conciencia de que su problemática tiene solución
+     o que existe una serie de oportunidades que pueden aprovechar, entonces podremos realizar
+     un ejercicio de diagnóstico y análisis, con el cual buscamos conocer a fondo los problemas y las
+     oportunidades. Este paso tiene como meta que las personas tengan claro cuál es la situación a
+     resolver.
+     _________________________________________________________________________
+          3. SENDAPA
+              PLAN DE ACCIÓN
+     _________________________________________________________________________
+
+     Dice una frase muy conocida: “No llega antes el que       Una vez que tenemos el plan de acción elaborado, es
+     va más rápido, sino el que sabe a dónde va”. Esta frase   importante que le demos continuidad al mismo, lo
+     nos habla de lo importante que es saber a dónde           cual significa ir viendo o atendiendo constantemente
+     queremos llegar antes de emprender un camino para         que las actividades que planeamos se realicen
+     alcanzarlo.                                                         tal y como lo pensamos. De no ser así,
+                                                                               deberemos corregirlas y obtener
+     Con el Plan de Acción buscamos                                                las metas deseadas. Si todos nos
+     identificar alternativas y solucio-                                              comprometimos, todos debemos
+     nes a un problema determinado,                                                    trabajar.
+     situación o a un conflicto que                                                     Cuando hayamos realizado las
+     enfrente la comunidad, apro-                                                        actividades de nuestro plan, es
+     vechando los recursos con los                                                       importante que evaluemos los
+     que cuenta y definiendo las                                                         resultados que alcanzamos,
+     actividades que tenemos que                                                        de tal manera que podamos
+     llevar acabo para solucionarlos.                                                  decidir qué debemos continuar
+                                                                                     haciendo y que debemos mejorar.
+     En este paso, se trata de promover                                            Ahora bien, es importante tomar
+     que las personas de la comunidad se                                       en cuenta que el propósito de aplicar
+     comprometan a realizar las acciones de                              los pasos del SENDAPA de la Promoción es
+     solución, acordando el cómo, quiénes, con qué y el        motivar y generar la participación de las personas
+     cuándo, plasmando todo esto en un plan de acción.         para que quieran cambiar su realidad y lograr por
+                                                               ellos mismos su propio desarrollo, pasando de un “NO
+                                                               PODEMOS” a un “SÍ QUEREMOS”.
+                                                        MANUAL 3. Promoviendo el Cambio en la Comunidad /         19
+
+
+
+
+        El diagrama siguiente te muestra la reacción positiva que el SENDAPA busca promover en las
+        personas participantes de la comunidad:
+
+
+
+     Estado de ánimo de las                                                           Actitud de las personas
+    personas sin la promoción                                                              ya motivadas
+
+
+• No quiero cambiar y hacer cosas nuevas                                     • Quiero cambiar y hacer cosas nuevas
+• No quiero trabajar con los demás                                           • Quiero trabajar con las demás personas
+• No quiero participar                                                       • Quiero participar
+
+
+
+
+        Cuando apliques el método del SENDAPA,              sus palabras. Escuchar es poner atención a
+        siempre debes respetar a las personas y tener       las personas y entender los mensajes que
+        presente lo que llamamos principios. Los            nos envían, es entender los problemas que
+        principios para el PESA son guías o normas          enfrenta en su realidad. Gracias a la escucha,
+        que orienta la manera de pensar y actuar del        podemos aprender, entender, y enriquecernos
+        Agente de Cambio, que dirige su trabajo y           en nuestro propio conocimiento acerca de la
+        los cuales siempre debe tener presente. Los         realidad.
+        principios de la Promoción son:
+                                                            Observar. Es mirar algo con detenimiento y
+        Dialogar. Es platicar con las personas              atención para darse cuenta de algo que está
+        intercambiando ideas, pidiéndoles que               sucediendo con el objetivo de entender qué es
+        externen su opinión para conocer su punto de        lo que está pasando.
+        vista y discutir con ellos sobre un tema o asunto
+        con la intención de llegar a un entendimiento,      Motivar la participación. Es promover que
+        acuerdo y encontrar una solución.                   todas las personas mujeres, hombres,
+                                                            niñas, niños y personas de la tercera edad
+        Escuchar. Todas las personas tienen algo que        se interesen y trabajen por el desarrollo de
+        decir y lo dice con su sola presencia, con su       su comunidad, ya sea decidiendo, tomando
+        rostro, con su mirada, con sus manos, con           acuerdos o realizando acciones. Lo anterior
+20   / Diplomado en Promoción Comunitaria
+
+
+
+
+     con el fin de asumirse como los protagonistas      Subsidiaridad. Es el apoyo de quien más puede
+     y responsables de su propio desarrollo, de         a quien menos tiene o puede, sin hacer por el
+     manera comprometida, organizada y activa.          otro. Es hacer por los demás, dejando que ellos
+                                                        hagan lo que pueden hacer por sí mismos.
+     Corresponsabilidad. Si todos decidimos qué         Este principio nos ayuda a que las personas
+     acciones vamos a emprender para promover           que menos pueden en un inicio desarrollen sus
+     nuestro desarrollo, todos debemos hacernos         capacidades, hasta que ellas logren hacer todo
+     responsables de conseguirlo,     trabajando        por sí solas, evitando caer en el hacer por el
+     desde nuestras capacidades.                        otro, propiciando el desarrollo y crecimiento
+                                                        de las personas.
+
+
+
+                                                RECUERDA
+
+
+
+
+                         3. Plan de Acción
+                                                                  1. Sensibilización
+                         Plantear                 Escuchar
+                         Planificar               Dialogar               Motivación
+
+
+                                                                            Ciclo en
+                                                                          movimiento
+                                                                        empezando por
+                                        2. Diagnóstico-Análisis          sensibilización
+                                                 Observar
+                                                 Analizar
+
+                                      Figura 5. Elementos del SENDAPA
+
+
+
+     El SENDAPA debe aplicarse siempre que trabajes con las personas. Cuando sensibilices, recuerda
+     que tu principal objetivo es motivar; cuando diagnostiques-analices, debes lograr que las personas
+     observen y conozcan a fondo; y en el Plan de Acción, debes procurar que las personas planifiquen
+     con los recursos existentes.
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /       21
+
+
+
+
+                                                                     C) Actividad integradora
+
+
+A continuación te invitamos a contestar un cuestionario que te permitirá saber tu nivel de
+aprendizaje de este tema 2. Lee cada una de las frases siguientes, y marca la opción a, b o c según
+la que consideres que sea la respuesta correcta.
+
+
+                                       AUTOEVALUACIÓN
+
+    1. Una labor importante para los Agentes de Cambio es:
+           a. Lograr que las personas quieran participar en su proceso de desarrollo.
+           b. Lograr que las personas sigan esperando a que les lleguen las despensas.
+           c. Lograr que las personas busquen oportunidades migrando a los Estados Unidos.
+
+    2. ¿Qué es la participación?
+          a. La participación es la capacidad que tienen las personas de involucrarse en las
+              decisiones y acciones que se relacionan con su comunidad.
+          b. La participación es cuando la gente se reúne para recibir proyectos productivos
+              de instituciones de gobierno.
+          c. La participación es la habilidad de sentarse juntos a ver cómo la gente pasa por
+              su comunidad.
+
+    3. Se refiere a la participación por incentivos:
+           a. Las personas sólo participan dando información o trabajo a algunas
+               organizaciones, a cambio de recibir algún beneficio.
+           b. Las personas únicamente participan respondiendo a encuestas, cuestionarios,
+               etc. Sin embargo no les interesa conocer o utilizar los resultados generados a
+               partir de la información proporcionada.
+           c. Los habitantes de una comunidad solo asisten a las reuniones a enterarse, a
+               informarse, pero no toman decisiones colectivas en la implementación de las
+               acciones de desarrollo.
+
+    4. Se refiere al concepto de autodesarrollo:
+           a. Los grupos de la comunidad se organizan, emprenden acciones sin esperar
+               a que alguien de afuera les resuelva sus propios problemas. Las personas
+               se relacionan con agentes externos pero de forma interdependiente pues
+               coordinan sus propias iniciativas.
+           b. Las personas participan formando grupos de trabajo para responder a
+               peticiones o normatividades establecidas por las instituciones, para recibir
+               apoyos.
+           c. Los grupos de las comunidades están organizados, participan decidiendo qué
+               quieren hacer y cómo lograran el cumplimiento de sus objetivos. En este nivel
+               existe un nivel básico de conciencia y compromiso que asume el grupo.
+22   / Diplomado en Promoción Comunitaria
+
+
+
+
+        5. ¿Qué son las técnicas participativas?
+              a. Son unos puentes que nos ayudan a acercarnos a las personas, enviarles
+                  mensajes e información que nosotros deseamos, a través de los sentidos
+                  como la vista, el oído o los sentimientos. Estas buscan causar un efecto en las
+                  personas.
+              b. Son las maneras de cómo las personas evitan participar en una reunión.
+              c. Son herramientas para que la gente se niegue a participar.
+
+        6. Relaciona las técnicas participativas con alguna herramienta.
+
+           Técnicas
+                                                          Herramienta
+         participativas
+
+
+                              a. Utiliza el sonido y la combinación de imágenes. Ejemplo: videos,
+      1. Expositiva              canciones con mensajes, entre otros.
+
+
+                              b. Genera sentimientos hacia un tema para reflexionar. Ejemplo:
+      2. Audiovisual             Lecturas de caso, lecturas de reflexión, actividades de
+                                 acercamiento físico, etc.
+
+
+                              c. Información escrita, dibujos o símbolos. Ejemplos: rotafolios,
+      3. Sensitiva               mantas, mapas parlantes, visitas demostrativas, etc.
+
+
+            a. 1 con c; 2 con a y 3 con b.
+
+            b. 1 con a; 2 con c y 3 con b.
+
+            c. 1 con b; 2 con a y 3 con c.
+
+
+        7. ¿Qué significa SENDAPA?
+
+                a. Sensibilización, Diagnóstico-Análisis y Plan de Acción.
+
+                b. Sensibilidad, Dirección-Administración y Plan Anual.
+
+                c. Sensibilización, Diagnóstico Administrativo y Plan Anual.
+                                         MANUAL 3. Promoviendo el Cambio en la Comunidad /     23
+
+
+
+
+8. ¿Qué es lo más importante de la sensibilización?
+
+       a. Lograr que las personas se interesen, se motiven y quieran cambiar su realidad.
+
+       b. Lograr que las personas se den cuenta que no pueden hacer nada para salir de la
+          pobreza y marginación.
+
+       c. Lograr que las personas sigan con una actitud pasiva ante su situación poco
+          favorable.
+
+9. Se trata de conocer a fondo los problemas y las oportunidades; tiene como meta que
+   las personas tengan claro cuál es la situación a resolver. ¿A qué paso del SENDAPA nos
+   referimos?
+
+       a. Diagnóstico-Análisis
+
+       b. Plan de Acción
+
+       c. Sensibilización
+
+10. ¿A qué se refiere el plan de acción del SENDAPA?
+
+       a. A identificar alternativas y soluciones a un problema determinado, situación
+          o a un conflicto que enfrente la comunidad, aprovechando los recursos con
+          los que cuenta y definiendo las actividades que tenemos que llevar acabo para
+          solucionarlos.
+
+       b. A conocer a fondo los problemas y las oportunidades. Tiene como meta que las
+          personas tengan claro cuál es la situación a resolver.
+
+       c. A generar ese deseo interno en las personas para tengan la fuerza de
+          emprender acciones, haciéndoles ver que sí es posible vivir mejor.
+
+11. De las siguientes opciones, escoge cuáles son los 6 principios de la promoción:
+
+       a.   Dialogar                                      g.   Corresponsabilidad
+       b.   Discutir                                      h.   Tomar decisiones por la gente
+       c.   Escuchar                                      i.   Subsidiariedad
+       d.   Dirigir la reunión                            j.   Superioridad
+       e.   Observar                                      k.   Entrevistar
+       f.   Motivar la participación
+
+                                   a. A, C, E, F, G, I
+
+                                   b. B, D, F, H, J, K
+
+                                   c. A, C, D, F, H, K
+24   / Diplomado en Promoción Comunitaria
+
+
+
+
+        12. Es hacer por los demás, dejando que ellos hagan lo que pueden hacer por sí mismos.
+            ¿A qué principio de la promoción nos referimos?
+
+                a. Subsidiariedad
+
+                b. Corresponsabilidad
+
+                c. Motivar a la participación
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /     25
+
+
+
+
+                                 TEMA 3.3
+       CON BUEN ÁNIMO, TODOS PARTICIPAMOS
+
+
+
+
+                                                            DESCRIPCIÓN DEL TEMA
+El momento de la sensibilización del método SENDAPA está dirigido a lograr que las personas
+despierten y tomen conciencia sobre la realidad en la que viven y deseen cambiarla. En este tema
+las y los Agentes de Cambio manejarán herramientas que les permitan establecer relaciones de
+confianza con las personas de la comunidad, sensibilizarlas y motivarlas para que emprendan
+acciones de desarrollo.
+
+
+
+
+                                                  PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Aplicar herramientas participativas para sensibilizar a la comunidad, adaptándolas
+      para lograr que emprendan acciones de desarrollo personal y comunitario.
+26   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     La primera actividad de este tema 3, consiste    Después de haber observado el video contesta
+     en que observes el video “Quién se llevó         las siguientes preguntas:
+     mi queso”, en la Plataforma del Diplomado.
+
+
+
+        ·   ¿Qué problema se presenta en el video?
+            ___________________________________________________________________
+            ___________________________________________________________________
+            ___________________________________________________________________
+
+        ·   ¿Cuál fue la actitud de los personajes cuando se les estaba terminando su queso?
+            ___________________________________________________________________
+            ___________________________________________________________________
+            ___________________________________________________________________
+
+        ·   ¿Qué pensaba el personaje de HEM sobre el cambio y qué resultados obtuvo?
+            ___________________________________________________________________
+            ___________________________________________________________________
+            ___________________________________________________________________
+
+        ·   ¿Qué pensaba el personaje de HAW sobre el cambio y que resultados obtuvo?
+            ___________________________________________________________________
+            ___________________________________________________________________
+            ___________________________________________________________________
+
+        ·   ¿Qué objeto o cosa identificarías en tu comunidad como el queso de la película?
+            ___________________________________________________________________
+            ___________________________________________________________________
+            ___________________________________________________________________
+
+        ·   Escribe qué aprendizaje te dejó este video.
+            ___________________________________________________________________
+            ___________________________________________________________________
+            ___________________________________________________________________
+                                           MANUAL 3. Promoviendo el Cambio en la Comunidad /    27
+
+
+
+
+Como complemento de la actividad integradora de este tema 3, te invitamos a leer el documento
+siguiente.
+
+
+                     UNA PROMOTORA EN LA MONTAÑA, CAPÍTULO 1.
+
+
+         Juanita y el PESA. Una promotora en la montaña.
+                 “Caso para sensibilización”.
+                UNA PROMOTORA COMPROMETIDA CON SU COMUNIDAD
+Son las 5 de la mañana en la comunidad de la Fragua. Juanita, como de costumbre,
+levanta a su hermano Pedro, de 8 años, para que lo acompañe a traer el agua desde
+el manantial que se encuentra a dos kilómetros de distancia. Por el camino se
+encuentran a varios vecinos que ya venían de regreso, con sus pesadas cubetas
+y jarros llenos de agua, misma que acarrean desde temprano para preparar el
+desayuno y lavar los trastes del día anterior. Juanita y Pedrito refunfuñan
+diariamente por este pesado trabajo, pues realizan 4 viajes al día.
+
+_¿Porqué mi papá vendería el único burro que teníamos? –Preguntó Pedrito- bien
+que nos servía para acarrear el agua y la leña.
+Juanita tarda en responder unos segundos y recordó de pronto la mala racha que
+tuvieron el año pasado; su mamá se enfermó de gravedad y no tenían dinero para
+curarla. Primero vendieron las pocas gallinas que tenían, luego los chivos y por
+último el viejo burro que tenían amarrado en el traspatio.
+
+Después de la muerte de su madre, Juanita se hizo cargo de los quehaceres de
+la casa. Tuvo que abandonar sus sueños de ser Licenciada en Trabajo Social, y
+terminó abandonando la preparatoria. Por aquellos días, se había convocado a
+una reunión comunitaria para presentar el Programa PESA. El papá de Juanita se
+había ido a trabajar al corte de jitomate al estado de Sinaloa, junto con su
+compadre “Chon”; por lo que Juanita decidió asistir a la reunión del PESA, en
+representación de su padre.
+
+En la reunión comunitaria, el Ingeniero Carlos, facilitador de la ADR “Red Agro”
+explicó a los asistentes en qué consistía el PESA y la forma de participar en él.
+Carlos inició un diálogo con los asistentes sobre la problemática que enfrentan
+en su comunidad como el gasto que realizan las familias en la compra de sus
+alimentos, de los precios altos y sobre todo del esfuerzo diario que realizan en
+las comunidades para abastecerse de agua. Juanita se quedó mirando con profunda
+tristeza a Pedrito, su hermanito, que sentado sobre un tabique al lado de ella,
+se había quedado dormido. Puso la mano sobre la cabeza de Pedrito y al mismo
+tiempo que lo acariciaba, pensó que no quería que ni Pedrito ni sus hermanos más
+chicos siguieran viviendo de esa manera.
+
+Cuando el Ingeniero Carlos presentó fotografías de otras comunidades que sufrían
+los mismos problemas que ellos y la forma en que lo habían solucionado, a Juanita
+le brillaron los ojos. Se secó las lágrimas y un poco sonriente comentó que a
+ella le gustaría disponer de agua en su casa, de cambiar su viejo fogón por uno
+nuevo ahorrador de leña que expulse el humo al exterior. También comentó que le
+gustaría tener aunque sea unas matitas de chile, de acelga, de cilantro, y unas
+gallinas, para tener que darle de comer a sus hermanos más pequeños, pues estaba
+cansada de comer tortillas con chile y a veces acompañado de frijoles.
+
+Muy motivada por lo que había visto en las imágenes, contagió a todos los
+asistentes a la reunión y se comprometió que se levantaría más temprano si
+era necesario, para disponer de tiempo y poder participar activamente en la
+organización de la comunidad, a fin de poder cambiar.
+      28    / Diplomado en Promoción Comunitaria
+
+
+
+
+            Ahora, te pedimos que contestes las preguntas            a. Una joven que está interesada
+            siguientes basándote en lo que leíste en este               en resolver los problemas que
+            caso de la Promotora:                                       enfrenta su hogar y el querer salir
+                                                                        adelante.
+            1. ¿Qué acciones se comprometió a realizar               b. Una joven que está preocupada porque
+               Juanita para resolver los problemas que ella             su padre está trabajando en Sinaloa;
+               y más familias de la comunidad enfrentan?                ella es la responsable de cuidar a sus
+                a. Participar activamente en los trabajos               hermanos pequeños.
+                    a realizar, levantándose más temprano
+                    y colaborar en las reuniones con las         3. ¿Cómo logró Juanita que las personas de su
+                    personas de la comunidad.                       comunidad quisieran emprender acciones
+                b. Convencer a las personas de solicitar            para resolver sus problemáticas?
+                    apoyos económicos al gobierno o a                a. Entusiasmándolas y motivándolas a
+                    instituciones de desarrollo.                         emprender acciones para mejorar su
+                                                                         comunidad.
+            2. ¿Qué situación se describe en el caso?                b. Elaborando una lista de personas
+                                                                         interesadas en solicitar apoyos al
+                                                                         gobierno e instituciones de desarrollo.
+
+                B) Actividad de aprendizaje
+
+            La primera actividad de aprendizaje de este tema 3, consiste en que reflexiones en torno a al
+            tema Con buen ánimo, todos participamos, que está en la Plataforma del Diplomado y del que a
+            continuación te presentamos una síntesis.
+
+                                      CON BUEN ÁNIMO, TODOS PARTICIPAMOS
+
+            Para comenzar la reflexión, es importante recordar que el SENDAPA es una forma de trabajo que
+            se emplea para motivar a las personas y lograr que estas quieran realizar acciones para mejorar
+            su vida. Para continuar con el repaso, haz este ejercicio: de las 3 opciones que te presentamos,
+            elige cuál es el primer paso de la SENDAPA.
+
+
+            Diagnóstico y análisis                      Plan de acción                            Sensibilización
+
+
+
+“Sí puedo             “Sí puedo      Si elegiste Sensibilización, vamos bien. Este paso busca despertar el interés
+escribir”               leer”        de las personas y motivarlas a cambiar su realidad. Para lograr que las
+                                     personas se interesen y se motiven, es importante que tú, como Agente de
+                                     Cambio, promuevas que se revaloren a sí mismas, que vean que en ellos está la
+                                     solución de sus problemas, que cuentan con la inteligencia y fuerza necesaria
+“Sí puedo             “Sí puedo      para cambiar esa realidad. Lo único que tienen que hacer es proponerse un
+aprender”              lograr”       cambio y trabajar para salir adelante, desarrollando alternativas nuevas o
+                                     poco conocidas para mejorar su vida.
+                                     ¿Te gustaría que esta sea la imagen de las personas que viven en tu
+                                     comunidad?
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /      29
+
+
+
+
+La imagen muestra a una persona con un alto      y hasta poco participativas. Por ello es
+nivel de motivación. Para explicarte mejor qué   importante que el Agente de Cambio maneje
+es la motivación y su importancia, te pedimos    herramientas para generar un ambiente de
+que leas y te contestes a ti mismo o misma las   confianza con y entre las personas. Estas
+siguientes preguntas:                            técnicas pueden ser de presentación y de
+                                                 animación. En el Manual de Herramientas de
+   ~ ¿Alguna vez has querido algo con            este módulo te presentamos un conjunto de
+       todas tus ganas?                          ellas que te pueden servir para este fin.
+
+   ~ ¿Has tenido un sueño difícil de
+       alcanzar?                                 Sensibilizar a las personas sobre los
+                                                 problemas, conflictos que enfrenta un grupo
+   ~ ¿Encontraste obstáculos para                o comunidad.
+       conseguirlo?
+                                                 Sensibilizar, según el diccionario, es hacer que
+   ~ ¿Cómo le hiciste para alcanzar eso          una persona se dé cuenta de la importancia
+       que querías?                              o el valor de una cosa. El primer paso para
+                                                 que una persona cambie es que reconozca
+                                                 ante ella misma que tiene un problema. La
+Bueno, a la energía que salió de ti para         idea de sensibilizar a alguien supone que la
+que alcanzaras eso que querías se le llama       persona querrá dejar de lado las actitudes
+motivación, y esa nace de las personas, de su    que le han provocado problemas en su vida, y
+interior. Nosotros podemos promover que las      que comenzará a trabajar para su propio bien
+personas encuentren aquello que las mueva a      y el de otros. En este punto, es vital que la y
+lograr sus metas. Si las personas encuentran     el Agente de Cambio induzca a la persona a
+qué quieren lograr en sus vidas, como en tu      que se dé cuenta del problema que tiene en
+caso, encontrarán los caminos para alcanzarlo.   su vida y que es importante que lo empiece a
+                                                 resolver.
+Ahora bien, ¿qué debe hacer la y el Agente
+de Cambio para lograr sensibilizar y motivar     Para aclararte más como lograr sensibilizar
+a las personas para qué deseen un cambio en      a las personas con las cuales trabajaras te
+sus vidas? Las actividades siguientes son una    pedimos que leas el siguiente caso.
+secuencia efectiva para esto.
+
+
+Entrar en confianza con la comunidad.
+
+En tus primeros contactos con las personas
+debes ir ganándote su confianza para que
+ellas deseen participar e iniciar un trabajo
+de reflexión. Los primeros contactos con las
+personas son claves, pues te enfrentarás a un
+grupo de personas temerosas, desconfiadas
+30   / Diplomado en Promoción Comunitaria
+
+
+
+
+                Juan es un joven promotor de la comunidad del Zapote, Veracruz, que
+                quiere ayudar a resolver el problema de falta de agua en su comunidad
+                que le afecta a muchas familias, incluida la de él. Para empezar a atender
+                este problema necesita que los habitantes de su comunidad se reúnan,
+                platiquen y piensen en cómo podrían resolverlo; sin embargo, el solo
+                lograr reunir a las personas es un gran reto, pues desde hace muchos años
+                dichas familias están distanciadas y peleadas entre sí.
+
+                Juan piensa cómo podría resolver esta situación y se le ocurre sensibilizarlos
+                sobre lo importante del trabajo en conjunto para resolver problemas
+                comunes. Se le ocurre que en esta reunión, antes de tocar el tema del agua,
+                les pedirá que lean una historia y que reflexionen sobre los aprendizajes
+                que ésta les generó. Llegado el día de la reunión dio la bienvenida a los
+                participantes, les comentó para qué los había reunido y les solicitó que
+                leyeran la siguiente historia:
+
+
+                Cuenta una leyenda que Dios invitó a un hombre para conocer el cielo y el
+                infierno.
+                Fueron primero al infierno: Al abrir una puerta, el hombre miró una sala en
+                cuyo centro había una gran cacerola de riquísima sopa y alrededor de ella
+                estaban sentadas personas hambrientas y desesperadas. Cada una de ellas
+                sostenía una cuchara, pero ésta tenía un cabo muy largo, que le facilitaba
+                alcanzar la cacerola, pero no les permitía que se colocaran la sopa en su
+                propia boca.
+
+
+                Enseguida, Dios llevó al hombre a conocer el cielo. Entraron en una sala
+                idéntica a la primera. Había una cacerola que también contenía una
+                exquisita sopa, las personas estaban sentadas alrededor de la olla, con las
+                cucharas de cabo largo en las manos. La diferencia con la escena anterior
+                es que todos estaban saciados. No había hambre, ni sufrimiento. “Yo no
+                comprendo:” dijo el hombre a Dios ”¿Por qué aquí las personas están felices
+                y en la otra sala mueren de aflicción, si es todo igual?”
+
+
+                Dios sonrió y contestó:
+                “¿Usted no lo percibió? Es porque los que están aquí conmigo, aprendieron a
+                dar comida unos a otros.”
+                                               MANUAL 3. Promoviendo el Cambio en la Comunidad /        31
+
+
+
+
+Una vez terminada la lectura, Juan reflexionó con los participantes tres temas:
+
+    1. Egoísmo: Las personas en el infierno estaban muy preocupadas por su propia hambre,
+       no permitiendo que se pensaran en otra alternativa para buscar solución a su situación.
+
+    2. Individualismo. Todos buscaban un bienestar personal a la situación caótica, no tuvieron
+       iniciativa para buscar solución con su prójimo.
+
+    3. Equipo: Si hubiera un espíritu solidario y ayuda mutua, su problema hubiera sido resuelto
+       rápidamente.
+
+La gente empezó a reconocer que están igual que las personas del infierno, que por no ayudarse
+entre sí, todos están padeciendo muchos problemas. Al final de esta actividad, por primera vez
+las personas quisieron sentarse a platicar sobre sus problemas.
+
+
+
+Mostrar a la comunidad que sí es posible salir     La sensibilización debe lograr que las
+adelante iniciando un cambio.                      personas rompan con el miedo que no las deja
+                                                   emprender acciones nuevas, cambiando poco
+Este paso consiste en demostrar a las personas     a poco su forma de pensar y por lo tanto, su
+que sí se puede lograr lo que uno se propone,      forma de actuar. Si me creo una persona que
+siempre y cuando se quiera. “¡Comunidades          tendré éxito actuaré como tal y seguramente
+como la suya, ya lograron cambiar y mejorar”.      lo lograré, pero si pienso que voy a fracasar o
+                                                   que no puedo lograr algo, seguramente no lo
+                                                   lograré.
+            Es importante lograr que las
+            personas se vean y se sientan
+            capaces de alcanzar sus metas,           3. Plan de Acción
+                                                                                   1. Sensibilización
+            motivándolas a cambiar en
+            sus vidas y en su comunidad,
+            mostrándoles casos de éxito,
+            donde con ganas, dedicación y
+            trabajo salieron adelante.
+                                                               2. Diagnóstico-Análisis
+Como lo vimos en el módulo 1, cambiar
+es pensar o hacer algo diferente de lo que              Figura 6. Componentes del SENDAPA
+venimos haciendo en nuestras vidas. Con
+frecuencia, dejar de hacer algo o iniciarlo, nos   Te sugerimos que revises el Manual que viene
+cuesta mucho trabajo porque nos da temor.          dentro de este tema, donde te mostramos
+¿Has escuchado la frase que dice “más vale         algunas herramientas de trabajo que puedes
+malo conocido que bueno por conocer”?              utilizar para sensibilizar a las personas.
+32   / Diplomado en Promoción Comunitaria
+
+
+
+
+     C) Actividad integradora
+
+     Como actividad integradora de este tema 3, lee la siguiente situación y escribe cómo harías la
+     SENsibilización en la comunidad, si estuvieran viviendo en esa situación, de acuerdo a lo que
+     estudiaste en este tema.
+
+                                            ¿Cómo le harías tú?
+
+
+                 Adriano Malacara es un joven padre de familia de la comunidad “Los
+                 Magueyes” en el estado de Guerrero. Su hijo mayor, Teofilito, de 6 años
+                 de edad, en el último año ha padecido enfermedades estomacales,
+                 (vómito y diarrea) de manera frecuente. Esta enfermedad es muy
+                 común en su comunidad, ya que muchos niños la padecen.
+
+                 En ocasiones anteriores, su mamá Dolores ha podido curarlo con el
+                 medicamento que le fue recetado por la Dra. Margarita, responsable del
+                 Centro de salud. Sin embargo, en los dos últimos días está sufriendo
+                 una fuerte diarrea que no han podido controlar con esos medicamentos.
+                 Adriano y Dolores, preocupados por esta situación, llevan a su hijo al
+                 Centro de salud, después de viajar una hora en camión hasta la cabecera
+                 municipal…
+
+
+
+                                                                          Teo tiene
+                                Muchos niños de nuestra
+                                                                    una fuerte infección
+                           comunidad tienen diarrea. Tomamos
+                                                                  estomacal debido a que
+                        agua del pozo y está contaminada. Ahora
+                                                                   come alimentos y bebe
+                        que lo pienso, las familias van al baño
+                                                                      agua contaminada…
+                           en las cercanías de la comunidad,
+                                    pues no contamos
+                                 con letrinas o fosas.
+
+
+
+
+                 De regreso en la comunidad, Adriano reúne a los padres de familia
+                 del pueblo para platicarles esta situación y tratar de organizarlos para
+                 atender la salud de los niños.
+
+                 Adriano no logra nada, sabe que él solo no podrá resolver estos
+                 problemas, que requiere de la participación de los demás padres de
+                 familia, pero no sabe cómo lograr que estos se decidan colaborar entre
+                 sí para atender este grave problema.
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /   33
+
+
+
+
+                                                            ¡¡¡Siempre sucede lo mismo,
+                                                             acuerdan algo y nunca lo
+   Es importante que atendamos         ¡Yo no voy a              llevan a cabo!!!
+ los problemas de falta de agua          trabajar
+ potable y letrinas en nuestra        con los demás!
+ comunidad, porque de seguir
+   así nuestros niños seguirán                                             ¡Solo son
+          enfermándose…                                                  palabrerías!
+
+
+
+
+                                                                           ¡Yo ya me voy…!
+
+                                                                          ¡Hay personas en el
+                                                                       pueblo que dicen que van
+                                                                       a realizar cosas y nunca
+                                                                               cumplen!
+
+
+
+
+Si tú fueras Adriano, ¿cómo le harías para sensibilizar a la gente de la comunidad?
+_________________________________________________________________________
+________________________________________________________________________
+_________________________________________________________________________
+_________________________________________________________________________
+34   / Diplomado en Promoción Comunitaria
+
+
+
+
+                                            AUTOEVALUACIÓN
+
+     Para finalizar tu participación en este tema 3, te pedimos que contestes el cuestionario siguiente,
+     como actividad de autoevaluación. Elige la respuesta correcta:
+
+         1. Son los objetivos de la sensibilización del método SENDAPA.
+            a. Pedir a la gente de la comunidad que vaya a pedir dinero al gobierno.
+            b. Hacer un plan de trabajo que especifique los proyectos a gestionar.
+            c. Lograr que las personas se interesen y se motiven a cambiar su realidad.
+
+         2. Es el nombre de una herramienta que puede emplear la y el Agente de Cambio para
+             motivar a las personas para que generen y expresen ideas sobre las posibles acciones de
+             desarrollo ya sea para su grupo o comunidad.
+             a. El Rompecabezas.
+             b. El periódico Mural.
+             c. Imagen generadora.
+
+         3. Para que logres que tu gente se motive a participar en la mejora de su grupo o comunidad
+             es necesario que:
+             a. Promuevas que las personas se revaloren a sí mismas.
+             b. Vayas a la Presidencia Municipal a pedir apoyos.
+             c. Pidas cooperación económica en cada comunidad.
+
+         4. Es el primer paso para que las y los Agentes de Cambio logren sensibilizar y motivar a las
+             personas y que deseen un cambio en sus vidas.
+             a. Hacer una lista con los nombres de todas las personas de la comunidad.
+             b. Entrar en confianza con la comunidad y captar su interés.
+             c. Aclararle a la gente lo difícil que es resolver los problemas de la comunidad.
+
+         5. La sensibilización promueve que:
+            a. Solo los más listos de la comunidad se beneficien con las mejoras.
+            b. Las personas rompan con el miedo que no los deja cambiar.
+            c. Las y los Agentes de Cambio decidan qué debe lograr la comunidad.
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /       35
+
+
+
+
+                                              TEMA 3.4
+                           TENIENDO CLARO EL PROBLEMA
+
+
+
+
+                                                              DESCRIPCIÓN DEL TEMA
+El momento del Diagnóstico-Análisis del SENDAPA busca que las personas tengamos claro cuáles
+son los problemas que nos aquejan, las causas que los originaron y las consecuencias de estos en
+nuestra vida familiar y comunitaria.
+
+En este tema te presentamos algunas herramientas que de forma participativa le permitirán a la
+comunidad con tu apoyo diagnosticar-analizar las problemáticas que enfrentan, entendiéndolas
+e identificando los recursos con los que cuentan para resolverlas y lograr sus metas. Te invitamos
+a que explores estas herramientas.
+
+
+
+
+                                                   PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Aplicar herramientas para el diagnóstico y análisis de la realidad comunitaria.
+36   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     Para iniciar este tema 4, la actividad que te pedimos que realices consiste en leer Una promotora
+     en la montaña, Capítulo 2. Aquí te transcribimos esta historia.
+
+
+                          UNA PROMOTORA EN LA MONTAÑA, CAPÍTULO 2.
+
+
+
+              Son las 5 de la mañana y Juanita, como de costumbre, se
+              levantó junto con su hermanito Pedrito para acarrear agua
+              a su casa; pero ahora lo hizo con la ilusión de que pronto
+              lo dejarán de hacer. Llenando sus cubetas en el manantial,
+              se encontró con varias señoras que no pudieron asistir a la
+              reunión, preguntándole qué había sucedido en la misma. Ella muy
+              entusiasmada les comentó “platicamos sobre algunos problemas
+              que enfrentamos en la comunidad. Un facilitador del PESA
+              llamado Carlos nos enseñó fotos de cómo otras comunidades ya
+              solucionaron problemas parecidos a los de nosotros; acordamos
+              hacer una reunión para platicar cómo podemos solucionarlo. Yo
+              las invito a que asistan con nosotros a la junta de hoy por
+              la tarde”, a lo cual las señoras le respondieron “te vemos
+              tan ilusionada que queremos ir a ver qué sucede”.
+
+              Durante toda la mañana Juanita se apresuró a realizar las
+              labores de la casa para estar a tiempo a la reunión. Minutos
+              antes de la hora acordada, se dirigió al salón comunitario y
+              durante el camino fue invitando a las señoras que se encontró.
+              Juanita fue la primera en llegar al salón y observó con
+              ilusión cómo fueron llegando poco a poco varias personas de
+              la comunidad. Escuchó a Carlos (facilitador de la ADR PESA)
+              dar inicio a la reunión. Preguntó a los participantes “Para
+              saber con mayor claridad cómo está el problema del agua en su
+              comunidad, debemos realizar un diagnóstico participativo”,
+              Juanita al escuchar estas palabras se preguntó ¿cómo será
+              eso de participativo?, ¿Qué nos pedirá hacer? Carlos continuó
+              mencionándoles “ustedes son los que viven los problemas, por
+              lo tanto son los que mejor podrán explicarlos y entre todos
+              encontrar las soluciones. Para iniciar el diagnóstico, todos
+              vamos a realizar un dibujo de nuestras casas y comunidad.
+              En este dibujo debemos mostrar cómo esta nuestro hogar y
+              comunidad actualmente y como era 5 años atrás”.
+              Juanita rápidamente se apresuró a integrarse a un equipo para
+              iniciar la tarea, pero Carlos la llamó para solicitarle su
+              ayuda, expresándole “Noté que algunas señoras están temerosas
+              de hacer la actividad, no quieren ni tocar los plumones para
+              hacer los mapas. Te pido que las apoyes para que agarren
+              confianza” Juanita le responde “Cuenta con mi apoyo pero
+              explícame qué tengo que hacer”. Carlos le dice, “toma algunos
+              plumones e inicia el mapa, pídele a las señoras que te digan
+              qué dibujar. Después de unos minutos busca un pretexto para
+                            MANUAL 3. Promoviendo el Cambio en la Comunidad /   37
+
+
+
+
+salirte del salón y pídeles que ellas sigan el dibujo hasta
+que tú regreses”. Cuando retornes al equipo deja que ellas
+sigan dibujando hasta terminarlo”. Juanita así lo hizo y las
+señoras hicieron sus mapas.
+
+Concluidos los dibujos, las personas dialogaron sobre como
+ven a su comunidad, comentando “antes cocinábamos en fogones
+de tres piedras, acarreábamos la leña media hora y no nos
+costaba trabajo encontrarla en el bosque”; “en nuestros
+patios cuidábamos gallinas y sembrábamos hierbitas para
+comer”; “en nuestra comunidad llovía 10 meses del año y no
+teníamos necesidad de guardar el agua para tanto tiempo,
+solo acarreábamos el agua del manantial dos meses del año”.
+“Actualmente, en nuestras casas seguimos cocinando en estufas
+de tres piedras, pero ahora ya casi no hay leños, tenemos
+que ir más adentro del bosque para encontrarlos y cargarlos
+por más de 2 horas”; “las leñas que encontramos están un
+poco verdes y a la hora de quemarlas sacan mucho humo”; “ya
+no cultivamos hortalizas en nuestros traspatios por la falta
+de agua”; ahora llueve pocos meses del año y la poca agua
+que cae se desperdicia porque no tenemos donde guardarla”;
+“acarreamos 7 meses del año agua del manantial y cada día
+tiene menos agua”.
+
+Las personas también reflexionaron sobre cómo nacieron esos
+problemas y qué tanto ellos lo provocaron. Durante el trabajo
+de análisis de los problemas de la comunidad, Juanita pensó
+“Si hubiéramos cuidado nuestro bosque y manantiales ahora
+no tuviéramos tantos problemas”. En ese momento Carlos les
+preguntó a las personas, “¿Qué les pareció la información
+que obtuvimos en la reunión?”. Varias personas contestaron
+“Nunca habíamos pensado que nosotros mismos fuimos los
+responsables de causar muchos de los problemas que tenemos
+hoy día. “Tampoco habíamos visto los recursos que tenemos
+aún para salir adelante cuidándolos y aprovechándolos bien”.
+
+Juanita, muy atenta durante la reunión, escuchó a Carlos
+felicitar a todos los participantes por el diagnóstico que
+realizaron y cuando éste preguntó: “Ahora qué ya sabemos
+cómo estamos y cómo podremos estar si no hacemos algo para
+mejorar, ¿qué vamos hacer?, Ella rápidamente comentó “Para
+mí es muy difícil tener que acarrear todos los días el agua y
+la leña, no quiero que mis hermanos sigan haciéndolo. Por lo
+tanto, veo necesario que las personas nos pongamos las pilas
+y nos decidamos a solucionar estos problemas. Yo propongo que
+platiquemos ahora cómo solucionarlos.
+38   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Ahora, te invitamos a que contestes el                 3. ¿Qué hizo Juanita durante la
+     cuestionario sobre el caso de la Promotora.               realización del diagnóstico de los
+                                                               problemas que enfrentan en su
+         1. ¿De qué trata el caso?                              comunidad?
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        _______________________________
+     __________________________________
+     _______________________________                       4. Al elaborar el diagnóstico de los
+                                                              problemas que enfrentan las
+         2. ¿Qué hizo Juanita para que los                    personas, ¿a qué les ayudó?
+            habitantes de su comunidad                  __________________________________
+            participaran en la reunión?
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        __________________________________
+     __________________________________
+                                                        _______________________________
+     __________________________________
+     _______________________________
+
+
+
+     B) Actividad de aprendizaje
+
+
+     Para iniciar la actividad de aprendizaje y para que platiquemos sobre el tema “Teniendo claro el
+     problema”, te pedimos que elijas cuál de las siguientes opciones es el segundo paso del SENDAPA:
+
+
+     Sensibilización                           Plan de acción                    Diagnóstico y análisis
+
+
+
+
+     Efectivamente, se trata del Diagnóstico y Análisis. Ahora, aquí te ofrecemos una síntesis de este
+     tema, mismo que encontrarás en la Plataforma del Diplomado.
+                                              MANUAL 3. Promoviendo el Cambio en la Comunidad /    39
+
+
+
+
+                               TENIENDO CLARO EL PROBLEMA
+
+
+
+Como recordarás, este paso busca que las          Físico-Ambiental: Son todos aquellos recursos
+personas tengan claro cuál es la situación a      que nos brinda la naturaleza como pueden
+resolver como una actitud negativa, conflicto     ser ríos, bosques, suelos, animales, etc. y la
+en la comunidad o problema comunitario.           infraestructura con la que cuenta la comunidad
+Para empezar a tomar buenas decisiones            como pueden ser Iglesias, templos, clínicas de
+y solucionar nuestros problemas, primero          salud, escuelas, caminos, presas, represas,
+debemos conocerlos mejor. Por ello, es            etc.
+importante que realicemos actividades
+prácticas como platicar, preguntar o recorrer,    Económico-Productivo: Son las fuentes que
+que nos permitan entenderlos mejor.               tenemos en nuestra comunidad para obtener
+                                                  recursos económicos, como pueden ser
+Diagnosticar significa recoger datos para         empleo, comercio, grupos de ahorro, etc.
+evaluar problemas de diversa naturaleza.          así como los alimentos y la forma en que los
+Para el Agente de Cambio es saber cuál            producimos y las herramientas y tecnologías
+es la actitud, situación o problema que se        que ocupamos para tal fin.
+quiere cambiar ya sea en la persona, grupo
+de trabajo o en toda la comunidad. En este        Analizar es conocer qué dio origen a esas
+paso es importante conocer la situación de        actitudes, problemas, conflictos o situación,
+todos los recursos de la comunidad, ya que        y conocer cuáles son sus efectos. Todos los
+todos están entrelazados. Entre los recursos a    problemas tienen causas y efectos; las causas
+analizar están:                                   son el origen del mismo, los efectos son la
+                                                  forma en que estos nos afectan o nos dañan
+Humano-Social: Son las personas que viven         en el presente y en el futuro de las personas,
+en la comunidad, las cosas que saben hacer, las   nuestras grupos o comunidad.
+ganas y decisión que tengan de salir adelante,    Es importante que en este análisis de
+así como los grupos u organizaciones que          problemas identifiquemos cuál es el más
+han y seguirán creando en su comunidad            importante, el que dificulta más el avance
+para atender sus intereses o resolver sus         del grupo o de la comunidad para que sea el
+problemáticas.                                    primero que ataquemos. Veamos algunos
+                                                  ejemplos de análisis de problemas.
+40   / Diplomado en Promoción Comunitaria
+
+
+
+
+                                                                                         http://www.oem.com.mx/elheraldodechiapas/notas/n2906441.htm
+                       EJEMPLO 1                               EJEMPLO 2
+
+
+     Problema                                 Problema
+        • Las personas muestran una              • Escasez de agua para consumo
+            actitud de desinterés por                de las familias.
+            participar en acciones de
+            desarrollo de su comunidad.       Origen
+                                                 •     El agua se toma únicamente de
+     Origen                                            un pozo.
+        •     Malos entendidos entre las         •     Las familias no captan agua de
+              personas.                                lluvia.
+        •     Poco respeto a los acuerdos
+              tomados.                        Consecuencia
+        •     Apatía por resolver problemas      • Las madres de familia tienen que
+              comunes.                              acarrear el agua por más de 2
+                                                    hrs. desde el río que se encuentra
+     Consecuencia                                   fuera de la comunidad.
+        • Desintegración de los grupos de        • Las familias presentan problemas
+           trabajo.                                 de salud por falta de higiene.
+        • Poca organización comunitaria.         • Las familias no producen
+                                                    alimentos en sus traspatios.
+                                                 MANUAL 3. Promoviendo el Cambio en la Comunidad /           41
+
+
+
+
+Es importante que cuando analicemos los problemas, identifiquemos cuáles son los más
+importantes, los que dificultan más el avance del grupo o de la comunidad para que sean los
+primeros que abordemos. Con frecuencia, entre estos problemas prioritarios están las actitudes
+de las personas que les impiden trabajar por su propio bienestar.
+
+Estas actitudes las explicamos en el módulo 2, ¿las recuerdas? Son las actitudes reaccionaria,
+reactiva y proactiva. Es importante identificar qué actitud es la que está presente en la gente que
+te rodea para que posteriormente planteemos un plan de acción para resolverlas.
+
+      No olvides que también es importante
+      identificar las oportunidades a partir            3. Plan de Acción
+                                                                                        1. Sensibilización
+      de los recursos existentes. En este
+      paso del SENDAPA, la capacidad
+      de observación, de análisis y de
+      comunicarse, es vital para entender
+      el origen y causas del problema con las
+      personas involucradas en el mismo.                           2. Diagnóstico-Análisis
+
+
+
+Revisa el Manual que es parte de este tema, donde te mostramos algunas herramientas de
+trabajo que puedes utilizar para hacer el Diagnóstico-Análisis.
+
+
+
+                                                                            C) Actividad integradora
+
+Con las dos lecturas anteriores, ya revisadas, te invitamos a realizar la siguiente actividad integradora
+aplicando la herramienta Diagnóstico - Análisis en la comunidad.
+
+A partir de los documentos consultados en este tema, realiza lo siguiente:
+
+    a. Selecciona a una persona de tu comunidad que consideres menos dispuesta a trabajar en
+        acciones de desarrollo.
+
+    b. Lee la herramienta “Diagnóstico de actitudes limitantes” contenida en el Manual
+        Diagnóstico-Análisis.
+
+    c. Aplica los pasos descritos en la herramienta “Diagnóstico de actitudes limitantes”
+        contenida en el Manual Diagnóstico-Análisis, para conocer las actitudes limitantes de la
+        persona elegida en el paso 1.
+42   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Finalmente, explica lo siguiente en forma breve:
+
+
+        a. Los resultados que obtuviste al aplicar la herramienta “Diagnóstico de actitudes
+            limitantes”.
+     _________________________________________________________________________
+     _________________________________________________________________________
+     _______________________________________________________
+
+
+        b. Cómo te sentiste utilizando la herramienta “Diagnóstico de actitudes limitantes”.
+     _________________________________________________________________________
+     _________________________________________________________________________
+     _______________________________________________________
+
+        c. Qué aprendizajes te dejó el uso de la herramienta “Diagnóstico de actitudes limitantes”.
+     _________________________________________________________________________
+     _________________________________________________________________________
+     _______________________________________________________
+                                            MANUAL 3. Promoviendo el Cambio en la Comunidad /   43
+
+
+                                                         TEMA 3.5
+                                               CON PLANES CLAROS,
+                                              ACCIÓN MÁS EFECTIVA
+
+
+
+
+                                                           DESCRIPCIÓN DEL TEMA
+El momento del Plan de Acción de la SENDAPA busca que la comunidad establezca claramente
+qué quiere lograr en su proceso de desarrollo, acordando la forma en cómo lo logrará, quiénes
+participarán, cómo lo realizarán, qué recursos emplearán, tomando en cuenta tiempos y metas.
+
+En este tema presentaremos algunas herramientas que el SENDAPA propone para establecer
+planes de acción de forma participativa promotor-comunidad.
+
+
+
+
+                                                 PROPÓSITO ESPECÍFICO DEL TEMA
+
+     Aplicar herramientas para el diseño y ejecución de planes de acción en la comunidad.
+44   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     Como primera actividad de este tema 5, lee y analiza el caso Una promotora en la montaña,
+     Capítulo 3, que está relacionado con la etapa del Plan de Acción del SENDAPA.
+
+
+
+                         UNA PROMOTORA EN LA MONTAÑA, CAPÍTULO 3.
+
+
+
+
+        Son las 4 de la tarde en la comunidad de la Fragua. Se observan personas de todos
+        lados de la comunidad dirigirse al salón comunitario. En su interior, se encuentran
+        ya Carlos, el facilitador de la ADR PESA, y Juanita Pérez, quien interesada en
+        participar y ver cómo puede apoyar en las tareas de la reunión, decidió llegar
+        anticipadamente y buscar a Carlos para ofrecerle su colaboración. Éste le agradeció
+        su interés y le comentó “Es muy importante que sigas participando en la jornada de
+        trabajo y apoyes a otras señoras y señores para que participen y tomen decisiones;
+        ese será tu trabajo del día de hoy.” Juanita aceptó inmediatamente.
+
+        Juanita muy atenta a lo que sucedía en la reunión, escuchó a Carlos preguntar a todos:
+        “¿Recuerdan qué hemos venido haciendo en las reuniones anteriores?” Doña Josefina
+        contestó “En la reunión pasada platicamos sobre los problemas que enfrentamos las
+        familias de la comunidad y también nos dimos cuenta de los recursos que tenemos para
+        salir adelante.” A lo cual Carlos le respondió: “Muy bien, y ahora ¿recuerdan qué
+        acordamos en esa misma reunión?” Don Víctor contestó: “Quedamos en juntarnos para
+        platicar y acordar cómo los resolveremos”. Carlos continuó, “Para platicar sobre
+        las soluciones, vamos a escribir o a dibujar qué alternativas consideramos que
+        resolverán los problemas que tenemos, posteriormente las platicaremos y analizaremos
+        entre todos”.
+
+        Juanita, durante la actividad, estuvo apoyando a los grupos de mujeres y jóvenes a
+        pensar en alternativas y a plasmarlas. Después de transcurridos unos minutos, los
+        participantes presentaron ante el grupo las propuestas que ellos elaboraron y entre
+        todos analizaron cuáles eran las más viables de realizar, acordando las siguientes
+        soluciones:
+        - Guardar el agua que cae los 4 meses de lluvia para tener disponible para nuestro
+        hogar en la época de sequía.
+        - Utilizar fogones que no ocupen tanta leña para cocinar.
+
+        Juanita tomó nota de las soluciones presentadas y al momento en que Carlos solicitó
+        a los participantes que se organizaran en grupos para elaborar un plan de acción,
+        se integró inmediatamente al equipo de trabajaría el tema del agua. Ella, junto con
+        15 señoras y señores de la Comunidad, integraron el equipo A; Doña María (líder de
+        la comunidad) con 15 señoras más organizaron el equipo B con el tema del fogón. Ya
+        en su equipo de trabajo, Juanita y sus compañeros escribieron y presentaron el plan
+        de acción que hicieron. Observó que el otro equipo realizó las mismas actividades.
+
+        Al finalizar estas tareas escuchó a Carlos preguntar “¿Ahora qué hacemos con todo
+        este trabajo?” a lo cual ella respondió, “Como comunidad debemos comprometernos a
+        realizar cada una de las acciones que escribimos. Yo creo que nuestro trabajo apenas
+        inicia y las cosas que logremos dependerá de todos nosotros.” Otros participantes
+        respondieron: “Nos gusta mucho el trabajo que realizamos el día de hoy; escribimos
+        las cosas que debemos de hacer nosotros mismos para salir adelante y no esperarnos
+        a que alguien lo haga por nosotros”. Juanita al finalizar la reunión estaba muy
+        emocionada al notar que muchas personas de su comunidad estaban realmente interesadas
+        y dispuestas a trabajar organizadamente y con un plan para alcanzar sus sueños y
+        resolver algunos de los problemas que enfrentan.
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /      45
+
+
+
+
+Ahora te pedimos que contestes el cuestionario siguiente, basándote en el contenido de la lectura
+que acabas de hacer.
+
+   1. ¿De qué trata el caso?
+_________________________________________________________________________
+_________________________________________________________________________
+_________________________________________________________________________
+_______________________________________________________
+
+   2. En el caso que acabas de leer, ¿qué acciones hace Juanita durante la realización del Plan
+       de Acción?
+_________________________________________________________________________
+_________________________________________________________________________
+_________________________________________________________________________
+_______________________________________________________
+
+   3. ¿A qué ayudó a las personas de la comunidad de Juanita el que hayan elaborado el
+       diagnóstico-análisis de la problemática?
+_________________________________________________________________________
+_________________________________________________________________________
+_________________________________________________________________________
+_______________________________________________________
+46   / Diplomado en Promoción Comunitaria
+
+
+
+
+     B) Actividad de aprendizaje
+
+     Para esta actividad, te pedimos que estudies el tema que encontrarás en la Plataforma del
+     Diplomado, y del cual te presentamos aquí una síntesis.
+
+                               CON PLANES CLAROS, ACCIÓN MÁS EFECTIVA
+
+     Para comenzar el estudio de este tema, es importante que recuerdes cuál es el tercer paso del
+     SENDAPA. Identifícalo en el esquema siguiente:
+
+
+
+     Diagnóstico y análisis                       Sensibilización                         Plan de acción
+
+
+     Efectivamente, el tercer paso del SENDAPA es el Plan de Acción. Recordarás que el Plan de
+     Acción del SENDAPA busca identificar alternativas de solución a un problema, actitud negativa,
+     o conflicto generado en un grupo o problema identificado en la comunidad, aprovechando los
+     recursos con los que cuentan las personas y definiendo las actividades que tenemos que llevar a
+     cabo para lograrlo.
+
+     Para conseguir lo anterior, lo primero que debemos hacer es definir las alternativas que pode-
+     mos emprender:
+
+
+
+     Una alternativa o solución adecuada será la que empiece a resolver un problema desde sus causas y la
+     que genere mayores beneficios en el presente y en el futuro para las familias, el grupo o la comunidad.
+
+
+
+
+                               ◊   Parten de los recursos locales del grupo o
+                                   comunidad.                                       Una vez que pensamos cuál
+                               ◊   Deben ser posibles de realizar.                  de las alternativas propuestas
+     ALTERNATIVAS              ◊   Socialmente aceptadas por todas las personas.    podemos echar a andar, ahora
+        ¿QUÉ SON?              ◊   Que económicamente den beneficios a todas las    debemos pensar en cómo lo
+                                   personas involucradas.                           haremos.
+                               ◊   Que afecten en lo mínimo al ambiente.
+                                            MANUAL 3. Promoviendo el Cambio en la Comunidad /   47
+
+
+
+
+El Plan de Acción es una guía que elaboran las personas involucradas, en el que describen qué
+actividades realizarán para alcanzar el objetivo planteado. En esta guía se debe escribir:
+
+                          •   ¿Qué queremos alcanzar?
+                          •   ¿Quiénes participarán?
+                          •   ¿Cómo lo realizarán?
+                          •   ¿Qué recursos emplearán?
+                          •   ¿En qué tiempos se alcanzarán estos objetivos?
+
+
+La planeación es una de las tareas más           facilites que las personas tomen sus propias
+importantes en la vida de los grupos o           decisiones y sobre todo se comprometan
+comunidades. En muchos casos se puede            a llevarlas a cabo, entendiendo que sin la
+explicar el éxito o fracaso de una actividad     participación de ellos no podrán hacerse
+por la forma en que fue planeada. Nos            realidad los objetivos que desean alcanzar.
+pasa frecuentemente que solo planeamos           Como última parte de la actividad de
+actividades que realizaremos inmediatamente,     aprendizaje de este tema, revisa el Manual
+pero también es conveniente considerar las       de Herramientas que acompaña a este tema,
+metas a mediano y largo plazo.                   donde te mostramos algunos métodos y
+Es importante que al momento de elaborar el      técnicas de trabajo que puedes utilizar para
+Plan de Acción, tú, como Agente de Cambio,       hacer el Plan de Acción.
+
+
+
+
+                 3. Plan de Acción                       1. Sensibilización
+
+
+
+
+                              2. Diagnósitco-Análisis
+48   / Diplomado en Promoción Comunitaria
+
+
+
+
+     C) Actividad integradora
+
+     Para finalizar este tema 5, te pedimos que recuerdes la actividad del tema 4 Teniendo Claro el
+     Problema, en la que diagnosticaste una actitud limitante e hiciste el análisis en el tema anterior.
+     Ahora desarrolla un plan de acción sencillo para cambiar esa actitud; explica qué herramientas
+     ocuparías, así como todos los elementos que lleva el plan de acción. Apóyate en el cuadro siguiente
+     para que desarrolles tu ejercicio y posteriormente súbelo a la Plataforma del Diplomado.
+
+
+     PLAN DE ACCIÓN
+                                                            RECURSOS
+       PROBLEMA        OBJETIVO      ACTIVIDADES       (humanos, materiales y   FECHAS RESPONSABLE
+                                                           financieros)
+
+     Actitud
+     limitante
+
+
+
+
+     Para enviar tu archivo, pulsa el botón Examinar. Ubica y selecciona tu archivo en la computadora.
+     Haz clic en Abrir y verifica que el nombre del archivo aparezca en el recuadro. Finalmente, pulsa
+     Subir este archivo.
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /       49
+
+
+
+
+                                                      TEMA 3.6
+                                         EVALUANDO RESULTADOS
+
+
+
+
+                                                             DESCRIPCIÓN DEL TEMA
+Este sexto tema del Módulo 3 desarrolla el concepto de Seguimiento y la Evaluación del Plan de
+Acción resultante del SENDAPA.
+
+Seguimiento significa ir viendo o vigilando que las actividades que escribimos en nuestro Plan de
+Acción se realicen tal y como lo pensamos al inicio, mientras que evaluación es la calificación de
+los resultados alcanzados por nuestras acciones de desarrollo para luego decidir con bases firmes
+qué debemos cambiar para mejorarlas.
+
+Ningún programa o proyecto puede ser exitoso si los responsables no le dan seguimiento y lo
+evalúan. Tú como Agente de Cambio tienes una tarea muy importante al ayudar a tu comunidad
+a que desarrolle la habilidad de hacer un alto en el camino y evalúe sus logros y avances, pero
+también sus retos y oportunidades.
+
+En este tema te mostraremos herramientas que permitan a la comunidad y al promotor decidir
+qué tienen que vigilar y evaluar de las acciones de desarrollo plasmadas. Te invitamos a que
+revises estas herramientas.
+
+
+                                                   PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Aplicar herramientas participativas para el monitoreo y evaluación de los resultados.
+50   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     Para dar inicio a este tema Evaluando Resultados, te invitamos a que leas y analices el caso
+     siguiente, sobre el Seguimiento y la Evaluación del Plan de Acción:
+
+                             UNA PROMOTORA EN LA MONTAÑA, CAPÍTULO 4.
+      Ya han transcurrido 12 meses desde que la comunidad la Fragua en la zona de la
+      montaña de Tlapa, Guerrero, hiciera su plan de acción para arreglar los problemas
+      de falta de agua y presencia de humo en los hogares de la comunidad. Son las 7
+      de la mañana, Juanita Pérez se levanta a preparar el desayuno de sus hermanos
+      menores que tienen que irse a la escuela, ella desayuna junto con ellos y se
+      apresura a realizar las actividades de su hogar, pues por la tarde tiene una
+      reunión con los habitantes de su comunidad para revisar cómo avanzaron en su
+      plan de acción.
+
+      Llegada la hora pactada, fueron llegando los participantes al salón comunitario.
+      Juanita ahora convertida en una líder comunitaria, organizó la reunión y apoyó a
+      Carlos, el facilitador de la ADR PESA, cuando este expresó a los participantes
+      lo importante que es calificar las acciones que realizamos como grupos de trabajo,
+      esto con el objetivo de mejorar y saber qué fue lo que avanzamos. Juanita
+      comentó: “Para este trabajo recordaremos primeramente el plan de acción que
+      acordamos, posteriormente calificaremos las metas que sí alcanzamos y las que
+      no alcanzamos, escribiremos qué cosas debemos seguir haciendo como comunidad
+      y qué cosas debemos mejorar”. Durante todo este trabajo de evaluación Juanita
+      estuvo muy atenta al trabajo que sus compañeros estaban realizando, promoviendo
+      la participación y la reflexión de todos durante el trabajo. Los resultados que
+      plasmaron fueron los siguientes:
+
+                 ¿Qué logros obtuvimos?                                 ¿Qué hicimos bien?
+       · Logramos junto con la ADR tener en la comunidad · Logramos trabajar organizadamente en el
+         45 cisternas y 50 estufas ahorradoras.            grupo.
+
+       · Las familias que participamos vivimos mejor y · Casi alcanzamos las cosas que nos propusimos
+         estamos muy contentas con nuestros proyectos.   lograr.
+
+       · Aprendimos a construir cisternas y estufas.
+
+       · Ya tenemos agua en nuestros hogares y
+         cocinamos sin humo en nuestras casas.
+
+       · Estamos muy contestos con nuestros proyectos.
+                 ¿Qué nos faltó por hacer?                          ¿Cómo podemos mejorar?
+       · Llegar al total de estufas y cisternas que acorda- · Organizarnos mejor para trabajar más organiza-
+         mos en nuestro plan de acción.                       dos y que no trabaje de más el comité.
+
+                                                           · Aclarar mejor las cosas para que los proveedo-
+                                                             res respeten más los acuerdos y tomar acuer-
+                                                             dos por escrito.
+
+                                                           · Trabajar más para seguir desarrollando más a
+                                                             la comunidad.
+
+      Juanita y Carlos reflexionaron con las personas de la comunidad sobre los
+      resultados que alcanzaron y expresaron: “Nunca creímos que fuera posible hacer
+      todo lo que logramos. Al inicio de trabajo nos sentíamos poco capaces de salir
+      adelante por nosotros mismos”. Agradecieron a Juanita por obligarlos a creer en
+      ellos y realizar trabajos por su propia comunidad y se comprometieron a seguir
+      trabajando por su bienestar como comunidad.
+                                            MANUAL 3. Promoviendo el Cambio en la Comunidad /     51
+
+
+
+
+Ahora que has terminado de leer el caso, te pedimos que contestes las preguntas siguientes.
+
+   1. ¿De qué trata el caso?
+_________________________________________________________________________
+________________________________________________________________________
+_________________________________________________________________________
+
+   2. En el caso que acabas de leer, ¿qué acciones hace Juanita durante la realización del Plan
+      de Acción?
+_________________________________________________________________________
+________________________________________________________________________
+_________________________________________________________________________
+
+   3. ¿Qué logro obtuvo de la comunidad de la Fragua al realizar la evaluación del Plan de
+      Acción acordado por ellos?
+_________________________________________________________________________
+________________________________________________________________________
+_________________________________________________________________________
+52      / Diplomado en Promoción Comunitaria
+
+
+
+
+       B) Actividad de Aprendizaje
+
+       La actividad de aprendizaje de este tema consiste en que estudies el texto Seguimiento y
+       evaluación, del cual te presentamos una síntesis a continuación.
+
+
+
+                                         EVALUANDO RESULTADOS
+
+       Dar seguimiento y evaluación de los logros         el plan de acción y realizar una evaluación de
+       para el desarrollo de nuestra comunidad o          los resultados alcanzados.
+       grupo de trabajo.                                  El seguimiento busca dar continuidad a las
+                                                          actividades que escribimos en nuestro Plan
+       El proceso de la promoción comunitaria que         de Acción, para que nos aseguremos que las
+       busca resultados en beneficio de la comunidad,     realicemos tal y como lo pensamos al inicio y
+       se sigue a través de la SENDAPA cuyo método        podamos alcanzar los resultados esperados al
+       ya estudiaste en este módulo. Ahora es             finalizar el mismo.
+       importante que reconozcas la importancia de
+       darle seguimiento a las acciones acordadas en
+
+       Para poder dar un buen seguimiento debemos tener claro cinco cosas:
+
+
+     A qué actividad                                                                        Qué me demuestra
+                             En qué fecha            Cómo                 Quiénes
+       le daremos                                                                               que estoy
+                          se lo debemos dar     lo realizaremos        lo realizarán
+      seguimiento                                                                          alcanzando mi meta
+
+
+
+                                   Figura 7. Elementos para un buen seguimiento
+
+
+       Darle seguimiento a nuestras acciones de desarrollo requiere que contemos con información
+       que nos demuestre si estamos avanzando o no; a esa información le llamamos INDICADORES,
+       los cuales nos permiten observar lo logrado en dos sentidos:
+
+            ·   En cuanto a la gente ¿sigue motivada? ¿continúa participando? ¿estamos resolviendo
+                su necesidad y sus intereses?
+            ·   En cuanto a la meta establecida en un proyecto: ¿se está produciendo? ¿cuánto? ¿de
+                qué manera?
+
+       Para tener más clara esta idea, veamos el caso siguiente:
+                                             MANUAL 3. Promoviendo el Cambio en la Comunidad /    53
+
+
+
+
+Ejemplo:
+
+
+
+      Supongamos que tenemos un proyecto donde nos hemos puesto como meta que 10
+      familias de la comunidad estén dispuestas a aprender a cultivar sus hortalizas para
+      que produzcan más alimentos en sus traspatios. Por lo tanto, debemos vigilar que
+      con la motivación las familias estén participando en la capacitación, aprendiendo a
+      cultivar de mejor forma sus cultivos para que produzcan más.
+
+      Si la Motivación es alta y las familias están aplicando lo aprendido, se esperará que
+      desarrollen sus capacidades y haya un incremento en la producción, lo cual será
+      nuestro indicador de que estamos mejorando.
+
+      Pero si después de cierto tiempo, las familias aún están desanimadas, no van a
+      las capacitaciones y, por lo tanto, siguen produciendo poco, debemos ver en qué
+      estamos fallando, pues nuestros indicadores nos dicen que a pesar del trabajo no se
+      han logrado las metas.
+
+
+
+Una vez que terminamos de darle seguimiento a nuestro plan de acción, debemos evaluarlo, es
+decir, darle una calificación y pensar qué logros obtuvimos, qué aprendimos, qué nos falló, qué
+debemos mejorar para la siguiente ocasión.
+
+Ahora te invitamos a que estudies el Manual que forma parte de este tema. En el Manual te
+mostramos algunas herramientas que puedes utilizar para darle seguimiento y evaluar los
+resultados de las acciones que llevamos a cabo en nuestro plan de acción.
+54   / Diplomado en Promoción Comunitaria
+
+
+
+
+     C) Actividad Integradora
+
+     La actividad integradora de este tema consiste en que contestes el cuestionario que te
+     presentamos a continuación. Contestar estas preguntas te permitirá identificar tu nivel de
+     conocimientos y aprendizajes que has generado en este Módulo 3.
+
+
+
+                                            CUESTIONARIO
+
+
+        1. ¿Qué es la motivación?
+              a. La motivación son los estímulos que mueven a la persona a realizar
+                  determinadas acciones y persistir en ellas para su culminación.
+              b. Es la capacidad que tienen las personas de involucrarse en las decisiones y
+                  acciones que se relacionan con su comunidad.
+              c. Es la atracción de una persona hacia una cosa o situación.
+
+
+        2. ¿Cuál de las siguientes opciones debe hacer el Agente de Cambio para sensibilizar a la
+           gente?
+              a. Ganarse su confianza.
+              b. Decirles que nunca van a poder salir adelante.
+              c. Regañarlos para que cambien.
+
+
+        3. ¿Qué es la sensibilización?
+              a. Hacer que una persona se dé cuenta de la importancia o el valor de una cosa.
+              b. Ejercer fuerza para que la gente cambie.
+              c. Dar las reglas a seguir para lograr el cambio.
+
+
+        4. ¿Por qué es importante hacer un diagnóstico de alguna situación?
+              a. Ya que al conocer bien el problema, sabremos qué decisiones tomar para
+                  solucionarlo.
+              b. Ya que podemos conocer gente nueva.
+              c. Ya que al tener la información del problema, podremos convencer a la gente de
+                  que no hay soluciones.
+
+
+        5. ¿Qué es lo más importante del Análisis?
+              a. Identificar cuál es el problema más importante, el que dificulta más el avance
+                  del grupo o de la comunidad, para que sea el primero que ataquemos.
+              b. Analizar sólo los recursos económicos.
+              c. Dejar de lado las oportunidades y sólo fijarnos en los problemas.
+                                            MANUAL 3. Promoviendo el Cambio en la Comunidad /     55
+
+
+
+
+   6. Para definir un Plan de Acción, es necesario definir…
+         a. Alternativas adecuadas para resolver un problema desde sus causas y las que
+             generen mayores beneficios en el presente y en el futuro para las familias, el
+             grupo o la comunidad.
+         b. A quién le tendremos que pedir dinero y despensas.
+         c. Que la decisión de las alternativas sea de una sola persona.
+
+
+   7. ¿Qué busca el seguimiento?
+         a. Busca dar continuidad a las actividades que escribimos en nuestro Plan de
+             Acción, para que nos aseguremos que las realicemos tal y como lo pensamos al
+             inicio y podamos alcanzar los resultados esperados al finalizar el mismo.
+         b. Busca que estemos mandando a los que no tienen nada por hacer.
+         c. Buscar a las personas que no cumplen y sacarlas del grupo de trabajo.
+
+
+   8. ¿Por qué crees que sea importante evaluar el Plan de Acción?
+         a. Para reflexionar en los resultados que obtuvimos, qué aprendimos, qué nos
+             falló, qué debemos mejorar para la siguiente ocasión.
+         b. Para darle una calificación a las personas, si son buenas o malas para el trabajo y
+             así saber con quién vamos a trabajar a la próxima.
+         c. Para que el Agente de Cambio se convierta en el jefe de la organización o grupo
+             de la comunidad.
+
+No olvides contestar el cuestionario en la Plataforma del Diplomado para que sean registrados
+tus avances.
+56   / Diplomado en Promoción Comunitaria
+
+
+
+
+     EVIDENCIA MODULAR
+
+        1. Identifica un problema específico o una oportunidad en tu comunidad:
+     _________________________________________________________________________
+     ________________________________________________________________________
+     _________________________________________________________________________
+
+
+        2. Describe qué actitud limitante identificas en la mayoría de las personas de tu comunidad
+           que no ayudan a solucionar ese problema o aprovechar esa oportunidad:
+     _________________________________________________________________________
+     ________________________________________________________________________
+     _________________________________________________________________________
+
+        3. ¿Qué sería necesario cambiar? ¿Qué es lo que quieres lograr?
+
+     _________________________________________________________________________
+     ________________________________________________________________________
+     _________________________________________________________________________
+
+
+        4. Con base en lo anterior, vamos a imaginar que vas a hacer una reunión con la gente
+           de tu comunidad para lograr el cambio que planteaste anteriormente. Para esto, debes
+           planearla recordando los temas que vimos en este Módulo: Participación, SENDAPA,
+           herramientas; así como algunos otros temas de Módulos anteriores. Te proponemos
+           llenar el siguiente cuadro con la información necesaria para la reunión.
+                                       MANUAL 3. Promoviendo el Cambio en la Comunidad /   57
+
+
+
+
+                  Método SENDAPA para la Promoción de tu Comunidad
+
+                                   ¿Cómo abordarás este tema
+                                         frente a grupo?
+                                     (Cómo vas a desarrollar
+Pasos de la reunión      Tema                                    Materiales   Tiempo
+                                    cada paso: qué actividades
+                                         vas a hacer, qué
+                                       herramientas, etc…)
+
+
+
+
+  Sensibilización
+
+
+
+
+   Diagnóstico-
+     Análisis
+
+
+
+
+  Plan de Acción
+
+
+
+
+  Seguimiento y
+    Evaluación
+58   / Diplomado en Promoción Comunitaria
+
+
+
+
+     REFERENCIAS BIBLIOGRÁFICAS
+
+
+     -   Alforja (1992). Técnicas participativas para la educación popular, tomo I, quinta edición, Editorial La Tarea, Lima
+         Perú.
+     -   IMEDER, BANCO MUNDIAL, INCA, SAGARPA (2005). Paquete Pedagógico multimedial, Planeación participativa.
+     -   JICA (2007). Taller de capacitación. Metodologías de motivación y organización, 3ª edición, JICA, Managua.
+     -   PESA, México (2010). Metodología PESA para Agentes de Desarrollo Rural, Modulo II El facilitador y la promoción.
+     -   Proyecto Mazal (2003). Diseñando planes de trabajo y proyectos para la gestión local, Programas de capacitación
+         dirigencial en gestión del desarrollo rural, Perú. PubliAsesores.
+

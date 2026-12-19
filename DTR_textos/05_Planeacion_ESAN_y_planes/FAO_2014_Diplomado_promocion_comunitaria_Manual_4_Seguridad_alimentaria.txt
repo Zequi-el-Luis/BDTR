@@ -1,0 +1,2018 @@
+                                             DIPLOMADO
+                              EN PROMOCIÓN COMUNITARIA
+
+                                             MANUAL 4
+                                        La Seguridad
+                                         Alimentaria
+                                    en mi comunidad
+
+
+                                                                                       Janet Alba Zapata
+                                                                                     Ariel Buendía Nieto
+                                                                            Daniela Hernández Lorenzana
+                                                                     Juan Antonio Hernández Martínez
+                                                                                Heriberto López Antonio
+                                                                               Elvia Quintanar Quintanar
+                                                                               Julio César Rosette Castro
+                                                                                Benjamín Sánchez Bernal
+                                                                                Hadzel Sánchez Guzmán
+                                                                             Delhi Anahí Trejo Hernández
+                                                                              Mauricio Villalpando García
+
+
+
+
+Organización de las Naciones Unidas para la Alimentación y la Agricultura
+México 2014
+Las denominaciones empleadas en este producto informativo y
+la forma en que aparecen presentados los datos que contiene no
+implican, por parte de la Organización de las Naciones Unidas
+para la Alimentación y la Agricultura (FAO), juicio alguno sobre
+la condición jurídica o nivel de desarrollo de países, territorios,
+ciudades o zonas, o de sus autoridades, ni respecto de la
+delimitación de sus fronteras o límites. La mención de empresas
+o productos de fabricantes en particular, estén o no patentados,
+no implica que la FAO los apruebe o recomiende de preferencia
+a otros de naturaleza similar que no se mencionan.
+
+Las opiniones expresadas en este producto informativo son las
+de su(s) autor(es), y no reflejan necesariamente los puntos de
+vista o políticas de la FAO.
+
+ISBN 978-92-5-308378-7 (edición impresa)
+E-ISBN 978-92-5-308379-4 (PDF)
+
+© FAO, 2014
+
+La FAO fomenta el uso, la reproducción y la difusión del material
+contenido en este producto informativo. Salvo que se indique
+lo contrario, se podrá copiar, descargar e imprimir el material
+con fines de estudio privado, investigación y docencia, o para
+su uso en productos o servicios no comerciales, siempre que se
+reconozca de forma adecuada a la FAO como la fuente y titular
+de los derechos de autor y que ello no implique en modo alguno
+que la FAO aprueba los puntos de vista, productos o servicios
+de los usuarios.
+
+Todas las solicitudes relativas a la traducción y los derechos
+de adaptación así como a la reventa y otros derechos de uso
+comercial deberán dirigirse a www.fao.org/contact-us/licence-
+request o a copyright@fao.org.
+
+Los productos de información de la FAO están disponibles en
+el sitio web de la Organización (www.fao.org/publications) y
+pueden adquirirse mediante solicitud por correo electrónico a
+publications-sales@fao.org.
+                                                                   Contenido
+Directorio                                                                                  v
+Presentación                                                                              vii
+Listado de siglas                                                                         viii
+Simbología para actividades                                                                ix
+Resumen ¿De qué trata este módulo?                                                         xi
+
+Manual 4. La Seguridad Alimentaria
+           - Introducción                                                                   1
+           - Objetivo General del Módulo                                                    2
+           - Objetivos Específicos                                                          2
+           - Competencia a desarrollar                                                      2
+
+Tema 4.1. La Seguridad Alimentaria con un enfoque integral                                  3
+           Descripción del tema                                                             3
+           Propósito específico del tema                                                    3
+           Actividades del tema                                                             4
+
+Tema 4.2. Los pilares de la Seguridad Alimentaria                                         11
+           Descripción del tema                                                           11
+           Propósito específico del tema                                                  11
+           Actividades del tema                                                           12
+
+Tema 4.3. Caminando juntos es más fácil (la Organización Comunitaria)                     23
+           Descripción del tema                                                           23
+           Propósito específico del tema                                                  23
+           Actividades del tema                                                           24
+
+Tema 4.4. Juntos por la Seguridad Alimentaria                                             29
+            Descripción del tema                                                          29
+            Propósito específico del tema                                                 29
+            Actividades del tema                                                          30
+
+
+Evidencia modular                                                                         31
+
+
+
+Listado de ilustraciones y mapas
+              Figura 1. Aspectos a considerar para el logro de la Seguridad Alimentaria    7
+              Figura 2. Los pilares de la Seguridad Alimentaria                           12
+              Figura 3. El plato del “bien comer”                                         13
+              Figura 4. Herramienta los “asnos en rastrojo”                               25
+              Figura 5. Diferencias entre una comunidad desorganizada y una organizada    26
+                                                                                                               v
+
+
+
+Los contenidos del presente manual son responsabilidad de la Unidad Técnica Nacional (UTN) pues
+han sido generados y redactados a partir del proceso de capacitación que la UTN ha impartido a más de
+mil facilitadores del Proyecto Estratégico de Seguridad Alimentaria (PESA). El proyecto PESA ha sido
+convenido entre la Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO, por
+sus siglas en inglés) y la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación
+(SAGARPA).
+
+
+
+
+                                   DIRECTORIO           CRÉDITOS
+
+
+                                       SAGARPA          UNIDAD TÉCNICA NACIONAL
+                                                        PESA FAO
+                     Enrique Martínez y Martínez
+                                       Secretario
+                                                        Janet Alba Zapata
+                         Arturo Osornio Sánchez         Ariel Buendía Nieto
+                 Subsecretario de Desarrollo Rural      Daniela Hernández Lorenzana
+                     Miguel Ángel Martínez Real         Juan Antonio Hernández Martínez
+       Director General de Desarrollo Territorial y     Heriberto López Antonio
+                              Organización Rural        Julio César Rosette Castro
+                          Miguel Ponce González         Benjamín Sánchez Bernal
+                   Director de Organización Rural       Hadzel Sánchez Guzmán
+                                                        Delhi Anahí Trejo Hernández
+                                              FAO       Mauricio Villalpando García
+
+                         Nuria Urquía Fernández
+                 Representante de FAO en México
+
+                         Eduardo Benítez Paulín         J. Jesús Sotelo Barroso
+             Representante Asistente (Programa)         Adaptación de Contenidos
+                          Carmelo Gallardo Ruiz         Daniela Z. Camarena
+                     Coordinador Regional PESA
+    Oficina Subregional para Mesoamérica (SLM)          Diseño Editorial /La Raíz Fotografía y Diseño
+
+                        Julio César Rosette Castro      Pablo Rivera Vargas
+  Director de la Unidad Técnica Nacional del PESA       Ilustración /La Raíz Fotografía y Diseño
+
+
+
+
+La preparación del Diplomado en línea en Promoción Comunitaria ha sido un esfuerzo conjunto de la
+Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación (SAGARPA), la Universidad
+Autónoma de Chiapas (UNACH) y la Organización de las Naciones Unidas para la Alimentación y la
+Agricultura (FAO).
+
+Se agradece la colaboración administrativa de Erika Gallegos y Aquiles Ibarra. La revisión y edición gráfica
+fue realizada por Jarmilla Cadenas, Mariana Estrada, Cinthya Ferman, Carolina Martínez y Emilio Villegas,
+personal de la Representación de la FAO en México.
+                                                                  vii
+
+
+
+
+PRESENTACIÓN
+Estás iniciando el cuarto módulo de tu Diplomado en Promoción
+Comunitaria. Ya has cursado exitosamente tres módulos, lo
+que te ha permitido aprender y descubrir cómo promover a
+tu comunidad con compromiso y motivación, aplicando un
+método que el PESA te ha compartido.
+
+Este manual que corresponde al Módulo 4, te apoya para
+que lo curses en la plataforma en línea, y se enfoca en un
+tema fundamental para el PESA: la Seguridad Alimentaria.
+Descubrirás una manera ágil y a la vez precisa de identificar
+en qué nivel nutricional está tu gente, y qué puedes hacer para
+promover aprendizajes sobre cómo tener una mejor calidad de
+vida mediante una nutrición adecuada y suficiente.
+
+Te insistimos en la propuesta de que continúes con ánimo
+en el estudio de estos temas, y también en su aplicación en
+tu comunidad. Cuando lo consideres necesario, sigue con la
+confianza de contactar a tus tutores para resolver dudas o para
+intercambiar puntos de vista mientras cursas este Módulo 4.
+viii
+
+
+
+
+        Listado de Siglas
+
+
+                          Sigla es una palabra que se forma comúnmente
+                          con las primeras letras de una expresión más larga.
+
+
+
+       ¿Cuáles te vas a encontrar en este Manual 4?
+
+
+          ADR     Agencia de Desarrollo Rural
+
+
+
+        CONAFE    Consejo Nacional de Fomento Educativo
+
+
+
+        CONEVAL   Consejo Nacional de Evaluación de la Política de Desarrollo Social
+
+
+
+        COUSSA    Conservación y Uso Sustentable de Suelo y Agua
+
+
+
+          FAO     Organización de las Naciones Unidas para la Alimentación y la Agricultura
+
+
+
+         INEA     Instituto Nacional para la Educación de los Adulto
+
+
+
+         ONG      Organización No Gubernamental
+
+
+
+         PESA     Proyecto Estratégico de Seguridad Alimentaria
+
+
+
+        SAGARPA   Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación
+
+
+
+          SPP     Sistemas Productivos Predominantes
+
+
+
+         UTN      Unidad Técnica Nacional
+                                          ix
+
+
+
+
+            Simbología para actividades
+
+
+
+
+                Acudir a referencia
+ en la plataforma PESA en Internet
+
+
+
+Ver video en la plataforma del PESA
+
+
+                     Hacer lectura
+
+
+
+                  Realizar ejercicio
+
+
+
+                      Herramienta
+
+
+
+
+                        Reflexiona
+                                                                              xi
+
+
+
+
+         ¿De qué trata
+      este cuarto Módulo?
+                               Resumen
+
+El tema de la Seguridad Alimentaria es muy importante para el PESA ya que
+precisamente es el objetivo central de este proyecto. El manual 4 te ayuda
+a comprender a fondo el significado de este concepto de manera integral,
+ya que se refiere a la capacidad de los hogares para adquirir, mediante
+la compra o la producción, los alimentos necesarios para satisfacer los
+requerimientos nutrimentales de sus integrantes; pero también tiene una
+estrecha relación con el concepto de Organización Comunitaria, pues sin
+la participación de los habitantes de una comunidad es muy difícil que se
+logre el propósito de una nutrición suficiente y sana para las familias.
+
+Este manual te explica por qué los aspectos social-humano, económi-
+co-productivo y físico-ambiental están muy relacionados con la Seguridad
+Alimentaria, y te expone detalladamente sus cuatro dimensiones: el USO,
+la DISPONIBILIDAD, el ACCESO y la ESTABILIDAD. Para ello, es muy impor-
+tante que analices y comprendas en qué situación se encuentra tu comu-
+nidad con relación a estos aspectos y estas dimensiones, y de qué manera
+pueden contribuir a ello los grupos existentes a nivel local.
+
+Esto te permite identificar las alternativas o proyectos que tu gente puede
+echar a andar a fin de contribuir a la mejora significativa de la Seguridad
+Alimentaria de las familias que habitan en tu comunidad.
+                                           MANUAL 4. La Seguridad Alimentaria en mi comunidad /   1
+
+
+
+
+                  MÓDULO 4
+  LA SEGURIDAD ALIMENTARIA
+           EN MI COMUNIDAD
+                                                                       INTRODUCCIÓN
+
+Estás por iniciar tu cuarto Módulo del Diplomado en Promoción Comunitaria, ya lograste los
+aprendizajes de la primera mitad de tu formación como Agente de Cambio para tu comunidad,
+por lo cual te felicitamos. En el Módulo 3, aprendiste el método SENDAPA como un camino para
+animar y acompañar a tu comunidad para generar ideas de mejora a partir del análisis de su
+realidad.
+
+En este Módulo 4, conocerás qué es la Seguridad Alimentaria. Que sin duda alguna, es un tema
+que ya se maneja en tu comunidad.
+
+La Seguridad Alimentaria es la capacidad de las familias para obtener, ya sea produciendo o
+comprando, los alimentos suficientes para cubrir las necesidades nutrimentales de sus miembros.
+
+Este cuarto Módulo “La Seguridad Alimentaria en mi comunidad”, te permite conocer más acerca
+de este tema tan importante; y al mismo tiempo, te ayudará a reconocer que un elemento
+fundamental para lograr la Seguridad Alimentaria en tu comunidad es a través de la organización
+de la gente que habita en ella.
+
+En este Módulo reconocerás cómo está tu comunidad en cuanto a la Seguridad Alimentaria a
+través de un diagnóstico sencillo que aplicarás con la gente que la habita.
+2   / Diplomado en Promoción Comunitaria
+
+
+
+
+    OBJETIVO GENERAL DEL MÓDULO
+
+                                                      TEMAS DEL MÓDULO 4:
+    Comprender el concepto de Seguridad Alimen-
+    taria con un enfoque integral, comprendiendo      4.1. La Seguridad Alimentaria con
+    y reconociendo sus cuatro dimensiones en tu       un enfoque integral
+    comunidad; y comprendiendo la importancia de
+    la Organización Comunitaria como medio para       4.2. Los Pilares de la Seguridad
+    lograr dicha Seguridad Alimentaria.               Alimentaria
+
+                                                      4.3. Caminando juntos es más fácil
+    OBJETIVOS ESPECÍFICOS                             (La Organización Comunitaria)
+
+                                                      4.4. Juntos por la Seguridad
+    • Explicar el concepto Seguridad Alimentaria      Alimentaria
+    como reto comunitario a alcanzar.
+    • Identificar las dimensiones de la Seguridad
+    Alimentaria y su contribución al PESA.
+    • Exponer el concepto de Organización
+    Comunitaria y la relevancia de la participación
+    en torno a las tareas para los proyectos de
+    mejora en la comunidad.
+    • Describir los grupos organizados que
+    existen en la comunidad y sus opciones de
+    vinculación en torno a proyectos de mejora
+    comunitaria.
+
+
+    COMPETENCIA A DESARROLLAR
+
+    Al terminar de estudiar el Módulo 4
+    del Diplomado, cada participante habrá
+    desarrollado esta competencia para el trabajo
+    con la comunidad:
+
+    •     Reconocer la situación que guarda su
+    comunidad con relación a las cuatro dimensiones
+    de la Seguridad Alimentaria y cuáles son los
+    grupos existentes que contribuyen, o tienen
+    potencial de contribuir de manera directa para
+    el logro de la misma, mediante la aplicación de
+    herramientas de diagnóstico inicial.
+                                            MANUAL 4. La Seguridad Alimentaria en mi comunidad /   3
+
+
+                                       TEMA 4.1
+               LA SEGURIDAD ALIMENTARIA CON UN
+                              ENFOQUE INTEGRAL
+
+
+
+
+                                                             DESCRIPCIÓN DEL TEMA
+En este primer tema del Módulo 4 se aborda el concepto de Seguridad Alimentaria, para
+comprender que no puede lograrse de manera aislada, sino que se consigue a través de nuestra
+relación con las y los demás integrantes de una comunidad, tratando que las personas organizadas
+y con sus propios recursos, logren los cambios necesarios para mejorar considerablemente sus
+condiciones de vida, tomando en cuenta los factores social-humano, económico-productivo y
+físico-ambiental. Tomar en cuenta todos estos factores, es a lo que nos referimos como “enfoque
+integral”.
+
+
+
+
+                                                   PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Comprende el concepto de Seguridad Alimentaria con un enfoque integral, mediante
+      el análisis de situaciones reales que suelen acontecer en la comunidad, a través de un
+      estudio de caso.
+4   / Diplomado en Promoción Comunitaria
+
+
+
+
+    ACTIVIDADES DEL TEMA
+    A) Actividad preliminar
+
+    En el inicio de este Módulo 4 se expone el concepto de Seguridad Alimentaria. Como actividad
+    preliminar de este primer tema, te pedimos que veas el video Caso “Tierra del Sol” parte 1.
+    El texto del video te lo presentamos a continuación.
+
+                                  CASO “TIERRA DEL SOL”, PARTE 1.
+
+
+    Habían transcurrido tan solo 28 segundos del     y paisanos se fueron del pueblo a buscar
+    primer tiempo de la final olímpica de futbol     trabajo, por lo que al menos la mitad de
+    entre México y Brasil, cuando Oribe Peralta,     las familias su principal fuente de ingresos
+    delantero del equipo Mexicano abatió de          provienen de programas públicos, jornaleo y
+    forma contundente la portería del rival,         remesas. La venta de especies caprinas es de
+    anotando el primer gol. Todo México ovacionó     las pocas actividades agropecuarias que les
+    con gran alegría dicha hazaña; en tanto que      generan ingresos; sin embargo, debido a que
+    en la agreste región de la Mixteca Oaxaqueña,    los terrenos son montañosos con suelos muy
+    Bernardino Martínez González de frente a un      delgados, han acabado con la cubierta vegetal
+    viejo televisor intentaba desesperadamente       y se observa un grado de erosión avanzado que
+    terminar de coser el último de los dos balones   amenaza la sostenibilidad de su comunidad.
+    de futbol que zurcía diariamente para poder
+    ganarse unos cuantos pesos y ver con calma       Hasta hace poco, su comunidad se organizaba
+    la final de futbol.                              principalmente para festejar la fiesta del
+                                                     pueblo, incluso a dicha fiesta asisten muchos
+    El joven Bernardino, al igual que todos sus      paisanos que han migrado a la frontera norte
+    paisanos de San Jorge el Zapote y de la          del país e incluso a Estados Unidos. Las mujeres
+    localidad vecina el Xoconostle, se dedicaban     se organizan principalmente para cobrar
+    a zurcir balones de futbol a mano. El material   Oportunidades, y en las juntas escolares de
+    se los entregaba una persona que venía de        padres de familia.
+    Huajuapan de León, ciudad más cercana a
+    su localidad y les pagaba un total de $12.00     La esposa de Bernardino, la señora Angustia
+    por cada balón terminado. Bernardino cosía       García, de joven edad, a menudo se queja de
+    2 balones al día en una jornada de hasta 10      que el dinero no le alcanza ni para comer,
+    horas de trabajo. En cierto modo se sentía       aunado a la poca cosecha de maíz y frijol que
+    orgulloso de que la selección olímpica de        hubo el año anterior. Desde el mes pasado
+    futbol de su país estuviera ganándole a un       se comieron el último costal de maíz que
+    gigante del futbol como lo es Brasil y que él    quedaba y el frijol de que dispone apenas y
+    contribuía con sus manos a zurcir este tipo de   le alcanzará para un mes más. Debido a lo
+    balones.                                         anterior, sólo comen dos veces al día. Juanito,
+                                                     de apenas 3 años de edad, se come con gran
+    Se dedicaba a esta actividad en parte porque     apetito el plato de frijol y las tortillas que
+    la poca tierra de que disponía no producía       diariamente le da su mamá. Todavía un rato
+    el maíz y el frijol necesario para alimentar a   después se observa con mucha claridad una
+    su familia y se veía obligado a comprarlos la    especie de aro de manchas de frijol que rodea
+    mayor parte del año. Muchos de sus amigos        su pequeña boca.
+                                             MANUAL 4. La Seguridad Alimentaria en mi comunidad /      5
+
+
+
+
+Esta situación le preocupa sobremanera a           coser balones no alcanzaba para comprarlos y
+Bernardino y su esposa ya que últimamente          menos para producirlos, pues no tenían agua
+han observado que su hijo no es tan juguetón       suficiente para su cultivo.
+como antes y se muestra cada vez más
+débil, se enferma con mucha frecuencia y           La vida en San Jorge el Zapote es difícil.
+por si fuera poco, le salieron mechones de         Durante 8 meses no se dispone de agua,
+color amarillento en el cabello, de hecho no       particularmente en el período de sequía. La
+recuerdan que alguien de la familia tenga el       comunidad se pone de acuerdo para comprar
+pelo de color amarillento.                         cada 15 días una pipa de agua para el uso
+                                                   doméstico, cuyo costo es de $350.00. El agua
+Algo que también le sorprendió a Bernardino        se reparte inmediatamente con todas las
+y Angustia es que el doctor de la clínica rural    familias y la almacenan en pequeñas cubetas
+le comentó que su hijo tenía una estatura          y cualquier recipiente de que disponen,
+y un peso menor a la que corresponde a su          en condiciones poco higiénicas. La señora
+edad. Sin embargo Angustia no comprendía el        Angustia aprovecha este día para lavar la poca
+significado de esto y llegó a pensar que tal vez   ropa que tienen, en tanto en la radio se oye
+era normal, pues su familia es de estatura baja    la tradicional “Canción Mixteca” entre cuya
+a mediana, sin embargo le preocupaba que           letra se escucha: “Oh Tierra del Sol, suspiro por
+su hijo no estuviera creciendo al igual que los    verte, ahora que lejos yo vivo sin luz sin amor;
+otros niños de su misma edad. Como parte de        y al verme tan solo y triste cual hoja al viento,
+las recomendaciones del doctor se sugirió el       quisiera llorar, quisiera morir de sentimiento”.
+consumo de carnes, frutas y verduras para que
+su hijo tuviera un crecimiento normal. Aunque      Después de haber visto el video y reforzado
+el dinero que gana con el trabajo diario de        su análisis mediante la lectura del documento
+                                                   que te presentamos, reflexiona:
+
+
+                ¿Algunas de estas problemáticas las encuentras en tu comunidad?
+
+                              ¿Cuál crees que sea la más importante?
+6   / Diplomado en Promoción Comunitaria
+
+
+
+
+    B) Actividad de aprendizaje
+
+    Una de las problemáticas que se vive en las         en tu labor como Promotora o Promotor
+    comunidades rurales, tiene que ver con los          Comunitario. Para ello, puedes leer el tema en
+    alimentos insuficientes para una nutrición          la presentación que aparece en la plataforma
+    sana. El concepto de Seguridad Alimentaria se       del Diplomado. Aquí te presentamos en tu
+    relaciona con esta situación, y en esta actividad   manual 4 un resumen del concepto.
+    de aprendizaje lo comprenderás para aplicarlo
+
+
+                                      LA SEGURIDAD ALIMENTARIA
+
+
+    Desde el primer Módulo de este Diplomado,           Cuando pensamos en el desarrollo de las
+    hemos hablado de entrar a un camino                 personas, podemos enfocarnos en la idea de
+    de desarrollo y el logro de la Seguridad            cambio de una situación actual hacia otra
+    Alimentaria en tu comunidad.                        con mejores condiciones, adquiriendo nuevas
+                                                        capacidades y conocimientos.
+    Para esto te hemos compartido la definición
+    del cambio y de la promoción, algunas               Esto es parte de lo que buscamos con la
+    herramientas para que tú como Agente de             Promoción. Sin embargo, para que alguien
+    Cambio, promuevas a la gente de tu comunidad        pueda desarrollarse debe tener satisfechas las
+    para lograr la Seguridad Alimentaria.               necesidades más básicas, como por ejemplo, la
+                                                        necesidad de alimentarse y estar bien nutrido.
+    Pero ¿sabes a qué nos referimos con el
+    Desarrollo Rural y el logro de la Seguridad
+    Alimentaria en tu comunidad?
+
+    El concepto de desarrollo ha sido empleado de
+    muchas formas.
+
+    Para algunos el desarrollo es igual a crecimiento
+    económico y dicen que sin dinero, no puede
+    haber progreso en una comunidad.
+
+    Otros encuentran que la solución está en
+    desarrollar tecnologías, pues consideran al
+    atraso como una falta de conocimientos de la
+    gente.
+
+    Finalmente son formas de ver la realidad, sin
+    embargo, no hay que olvidar la esencia del
+    concepto del desarrollo, el cual debe estar                        Por tal motivo, para que se alcance el
+    centrado en las personas.                                          desarrollo humano y social es necesario
+                                                                       lograr que todas las personas en cualquier
+                                                                       momento y lugar, tengan acceso a
+                                                                       suficientes alimentos de calidad, nutritivos
+                                                                       y de acuerdo a sus preferencias, para llevar
+                                                                       una vida sana, activa y productiva. A esto
+                                                                       se le conoce como Seguridad Alimentaria.
+                                             MANUAL 4. La Seguridad Alimentaria en mi comunidad /     7
+
+
+
+
+La Seguridad Alimentaria tiene que ver con         Organización Comunitaria:
+aspectos ambientales, económicos y sociales.       La forma en que los miembros de una
+No puede solo considerar los aspectos              comunidad participan de manera activa, para
+ambientales, sin tomar en cuenta a los sociales;   decidir lo que quieren hacer en beneficio de
+o no puede mejorar el aspecto económico, sin       la misma y trabajan conjuntamente para
+considerar los factores ambientales.               lograrlo.
+
+La Seguridad Alimentaria se debe ver con un
+lente “integral” o global.
+                                                   Figura 1. Aspectos
+                                                   a considerar para el
+Te explicaremos cada uno de los aspectos
+                                                   logro de la Seguridad
+que se deben considerar para el logro de la
+                                                   Alimentaria
+Seguridad Alimentaria:
+
+
+
+ASPECTO SOCIAL - HUMANO
+
+Se refiere a promover la unión social y de
+su habilidad para trabajar en el logro de
+objetivos comunes, como lograr su Seguridad
+Alimentaria.
+                                                   ASPECTO ECONÓMICO – PRODUCTIVO
+Considera temas como:
+                                                   Sistemas de producción agropecuaria:
+Identidad comunitaria:                             Es lo que se produce en la comunidad, tanto
+                                                   en actividades agrícolas, como el maíz,
+Este tema lo estudiamos en el Módulo 2, y          frijol, sorgo, frutales, hortalizas, o pecuarias
+es el conjunto de elementos que hace una           como son las aves, cerdos, vacas, tanto
+comunidad diferente a otras, como son: su          para autoconsumo como para vender. De
+historia, su gente, su sistema de creencias y      estos sistemas depende la disponibilidad de
+sus formas de trabajar.                            alimentos en la comunidad, en alguna medida,
+                                                   los ingresos de las familias.
+Género y equidad:
+Se refiere a que todas las personas tienen         Empleo:
+derecho a la alimentación sin distinción,          Son los trabajos que generan las distintas
+brindando las mismas oportunidades de              actividades económicas, que permiten
+acceso a los alimentos, respetando las             obtener ingresos a muchas familias y así
+diferencias y evitando los tratos desiguales,      mejorar el acceso a los alimentos que no se
+la discriminación o la exclusión de algunos        producen localmente.
+grupos de la población, por creer que unos
+merecen más que otros.                             Ingresos, gastos y ahorro de las familias:
+                                                   Ingreso es la cantidad de dinero que ganan
+8   / Diplomado en Promoción Comunitaria
+
+
+
+
+    las familias con su trabajo y cómo lo gastan.     ASPECTO FÍSICO AMBIENTAL
+    El ahorro es la capacidad que se tiene para
+    mantener reservada una cantidad de dinero         Agua y suelo:
+    y destinarla para aprovechar oportunidades        Son los principales recursos naturales con
+    o enfrentar las dificultades económicas, tiene    los que contamos para producir. El buen uso
+    mucha relación con nuestra posibilidad de         y conservación de estos recursos nos ayuda
+    adquirir los alimentos que necesitamos.           a mantener un ambiente sano y se mejora la
+                                                      calidad de vida de la población. Con el cuidado
+    Servicios comerciales:                            y conservación del agua y el suelo se logra
+    Son los establecimientos que ofrecen              mantener la producción, contribuyendo así a
+    productos en la comunidad, para el consumo        la disponibilidad de alimentos sanos.
+    de las familias, por ejemplo tiendas de
+    abarrotes, mercados, etc. Los servicios           Clima:
+    comerciales influyen tanto en la disponibilidad   Es un factor que define el potencial productivo
+    como en el acceso a los alimentos.                de una región, pues influye directamente en el
+                                                      desarrollo de los cultivos o los animales. Los
+                                                      eventos climáticos como sequías, heladas,
+                                                      vientos, granizadas o inundaciones, a menudo
+                                                      afectan la producción de alimentos en muchas
+                                                      regiones.
+
+                                                      Biodiversidad:
+                                                      Es el conjunto de plantas y animales que se
+                                                      encuentran en nuestro entorno, entre los
+                                                      que seleccionamos aquellos que nos permiten
+                                                      satisfacer necesidades básicas como la
+                                                      alimentación.
+
+
+
+
+                                                      Infraestructura comunitaria:
+                                                      Forma parte del ambiente que creamos a
+                                                      nuestro alrededor en las poblaciones para
+                                                      adaptarnos a las condiciones naturales
+                                                      y aprovechar los recursos disponibles, a
+                                                      través de servicios tales como agua potable,
+                                                      electricidad, servicios sanitarios, etc., y así
+                                                      ofrecer mejores condiciones para los hogares.
+                                               MANUAL 4. La Seguridad Alimentaria en mi comunidad /                 9
+
+
+
+
+La Seguridad Alimentaria no puede lograrse             Los agentes de cambio pueden promover,
+de manera aislada, se consigue a través de             alentar, pero nunca podrán sustituir la
+nuestra relación con los demás integrantes             fuerza que se logra cuando las personas
+de una población, tratando que las personas            de manera organizada QUIERAN lograr su
+organizadas y con sus propios recursos,                propio desarrollo y alcanzar así la Seguridad
+alcancen     su     bienestar   considerando           Alimentaria.
+los factores social-humano, económico-
+productivo y físico-ambiental.                         Después de consultar la presentación sobre el
+Esta combinación de todos los factores, es a lo        concepto de Seguridad Alimentaria, realiza el
+que nos referimos cuando hablamos de “lente            siguiente ejercicio:
+integral”.
+                                                         a. Recuerda el caso “Tierra del Sol” 1ª parte
+El desarrollo es un proceso que surge desde                 que leíste. Identifica qué problemas
+el interior de las personas y de su propia                  enfrentaba la comunidad de San José
+participación en las comunidades, pues sale                 el Zapote que afectaba el logro de la
+de la motivación por tener y querer generar                 Seguridad Alimentaria.
+mejores condiciones de vida para su familia y            b. Ahora te pedimos que completes el
+para la comunidad en la que viven.                          cuadro siguiente, con las problemáticas
+                                                            que identificaste en el paso anterior.
+
+
+
+          ASPECTO                                            PROBLEMÁTICAS
+ Social-Humano                       (Ejemplo: La gente de la comunidad se reunía solo para la fiesta del pueblo)
+
+
+
+
+ Económico-Productivo                (Ejemplo: Baja producción de frijol y maíz)
+
+
+
+
+ Físico-Ambiental                    (Ejemplo: Bernardino disponía de poca tierra)
+10   / Diplomado en Promoción Comunitaria
+
+
+
+
+     C) Actividad integradora
+
+     En la primera parte de la historia “Tierra del       Luego de ver el video, identifica y escribe las
+     Sol” pudiste analizar las problemáticas que          acciones que se desarrollaron para resolver las
+     tenían Bernardino y su familia. Para saber en        problemáticas de la comunidad en la casilla del
+     qué acabó esta historia, observa la segunda          aspecto al cual se refieran. Puedes orientarte
+     parte del caso, en la plataforma del Diplomado.      con los ejemplos que te compartimos.
+
+
+
+               ASPECTO                                          PROBLEMÁTICAS
+      Social-Humano                       (Ejemplo: Participación activa en reuniones comunitarias. Se formó el
+                                          comité PESA)
+
+
+
+
+      Económico-Productivo                (Ejemplo: Empezaron a cultivar algunas hortalizas en sus patios)
+
+
+
+
+      Físico-Ambiental                    (Ejemplo: Construyeron una presa que les abastece de suficiente
+                                          agua para el riego)
+
+
+
+
+     Luego de resolver este ejercicio, te pedimos que participes en el foro La Seguridad Alimentaria
+     con un Lente Integral en el portal del Diplomado en internet, a partir de las preguntas
+     siguientes, que puedes escribir a continuación:
+
+     ¿Consideras que la comunidad de San Jorge el Zapote habría podido mejorar resolviendo
+     únicamente el problema del aspecto económico-productivo?
+     Sí___ No___ ¿Por qué?_____________________________________________________
+
+     Si queremos que nuestras comunidades alcancen la Seguridad Alimentaria, ¿cuál sería el primer
+     aspecto (social-humano, económico-productivo, físico-ambiental) a trabajar y por qué?
+                                          MANUAL 4. La Seguridad Alimentaria en mi comunidad /   11
+
+
+                                                 TEMA 4.2
+                             LOS PILARES DE LA SEGURIDAD
+                                             ALIMENTARIA
+
+
+
+
+                                                           DESCRIPCIÓN DEL TEMA
+Para que pueda lograrse la Seguridad Alimentaria deben trabajarse al mismo tiempo cuatro
+aspectos fundamentales: los “Pilares de la Seguridad Alimentaria”. En este segundo tema te
+invitamos a estudiar cada uno de dichos Pilares, para que tengas una idea clara de qué tipo de
+actividades deben hacerse para una promoción efectiva que permita a tu comunidad alcanzar
+una mejor calidad de vida.
+
+
+
+
+                                                 PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Comprende las dimensiones de la Seguridad Alimentaria, y cómo contribuye el PESA
+      para lograr la Seguridad Alimentaria en sus comunidades.
+12   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     Hasta ahora has leído sobre el concepto de Seguridad Alimentaria y la relación que tiene con
+     varios factores. En esta actividad preliminar del tema, te pedimos que analices el video sobre este
+     mismo tema: Seguridad Alimentaria PESA.
+
+     Cuando lo hayas visto, contesta las preguntas siguientes:
+
+     ¿Qué te pareció el video?
+     ________________________________________________________________________
+
+     ¿Crees que en tu comunidad han podido lograr la seguridad alimentaria?
+     ________________________________________________________________________
+
+     B) Actividad de aprendizaje
+
+     La Seguridad Alimentaria está basada en cuatro aspectos importantes, a los cuales llamaremos
+     pilares. Para que conozcas a qué se refieren estos pilares, revisa la presentación Los pilares de la
+     Seguridad Alimentaria en el portal del Diplomado. Aquí te presentamos un resumen para que
+     lo vayas estudiando. Además, en el anexo de este manual te compartimos un glosario con los
+     conceptos básicos relacionados con la Seguridad Alimentaria y Nutricional para que tengas más
+     claro el tema.
+
+                               LOS PILARES DE LA SEGURIDAD ALIMENTARIA
+     Así como los pilares de un edificio le dan
+     soporte y estabilidad, evitando que se caigan,
+     para que la Seguridad Alimentaria se alcance,
+     deben cimentarse cuatro pilares:
+
+         a) El uso adecuado de los alimentos. Se
+            entiende como la forma en que las
+            personas utilizamos y aprovechamos
+            lo que comemos para nutrimos y
+            estar sanos. Un uso adecuado de los
+            alimentos requiere higiene, diversidad
+            de la dieta, correcta preparación y
+            una buena distribución entre todos los
+            integrantes de las familias.                      Figura 2. Los pilares de la Seguridad Alimentaria
+
+         b) La disponibilidad de los alimentos,              c) El acceso físico y económico a los
+            que se encuentra en función de la                   alimentos, que se basa en la capacidad
+            producción de alimentos agrícolas y                 que tienen las personas para
+            pecuarios de tu comunidad así como                  comprar los alimentos que necesitan,
+            de la capacidad para distribuirlos                  dependiendo de sus ingresos y de sus
+            entre la población y las familias que               gastos.
+            los consumen.
+                                            MANUAL 4. La Seguridad Alimentaria en mi comunidad /    13
+
+
+
+
+      d) La estabilidad en el tiempo de los       pregunta: ¿para qué mantenernos sanos? Para
+      tres pilares anteriores, es decir que las   evitar los problemas de una mala alimentación
+      familias hagan uso, tengamos alimentos      que está causando en las comunidades como
+      disponibles y podamos acceder a ellos       desnutrición, obesidad, diabetes, presión alta,
+      todos los meses del año, no únicamente      etc.
+      en una temporada o por algunos meses.
+      La estabilidad en el tiempo requiere        Si las familias no nos preocupamos por nuestra
+      realizar un conjunto de acciones para       alimentación, este tipo de enfermedades
+      evitar situaciones que pongan en            podrían traer graves consecuencias y por lo
+      riesgo la seguridad alimentaria, ya sea     tanto no estaríamos sanos para poder lograr
+      condiciones climáticas adversas como        el desarrollo de nuestra comunidad, pero eso
+      sequías, heladas, etc., o factores tales    ¡¡podemos prevenirlo!! Y es ¡¡muy fácil!!
+      como la inestabilidad económica o
+      política.                                   Existen tres grupos de alimentos importantes
+                                                  para nuestra alimentación:
+Ahora bien, ¿cómo colabora el PESA
+para alcanzar la Seguridad Alimentaria?               a. Frutas y verduras (Grupo Verde).
+Primero, promoviendo la ORGANIZACIÓN                     Que nos ayudan a protegernos contra
+COMUNITARIA, en los cuatro aspectos:                     enfermedades.
+                                                      b. Cereales y tubérculos (Grupo
+USO: Personas bien nutridas y sanas.                     Amarillo). Que nos ayudan a mantener
+                                                         la energía durante todo el día para
+DISPONIBILIDAD: Proyectos de producción                  realizar nuestras actividades y está en
+de alimentos para autoconsumo.                           alimentos como el maíz y la papa.
+                                                      c. Origen animal y leguminosas (Grupo
+ACCESO: SISTEMAS PRODUCTIVOS                             Rojo). Que nos aporta proteínas que
+PREDOMINANTES que generan ingresos a las                 ayudan a formar nuestro cuerpo
+familias.                                                y a los niños los ayuda a crecer
+                                                         adecuadamente.
+ESTABILIDAD: conservación de AGUA y
+SUELO para la producción de sus alimentos.
+
+
+Para lograr esto, ¿por dónde debemos
+comenzar?
+
+El primer aspecto a tomar en cuenta para el
+logro de la Seguridad Alimentaria es el uso
+adecuado de los alimentos a través de una
+nutrición adecuada de las familias. La palabra
+NUTRICIÓN se refiere al conocimiento de una
+alimentación adecuada y saludable para evitar
+enfermedades y mantenernos sanos. Cabe la
+
+                                                        Figura 3. El plato del “bien comer”
+14   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Estos tres grupos de alimentos forman el          Se espera que la familia tenga como prioridad
+     PLATO DEL BIEN COMER que es la guía               satisfacer primero el consumo familiar con
+     alimentaria para la población mexicana y          los alimentos producidos, para mejorar
+     que nos orienta para saber cómo tener una         su alimentación. La responsabilidad para
+     alimentación adecuada. La regla de oro            el manejo, implementación y control del
+     para una buena alimentación de acuerdo al         traspatio y la milpa es, en algunos casos,
+     plato del bien comer nos dice que debemos         compartida por los miembros de la familia; en
+     consumir los 3 grupos de alimentos en los 3       otros casos es responsabilidad de la mujer.
+     tiempos de comida.
+ Regla del 3 x 3 de la alimentación:                   Para producir los alimentos que necesitamos
+ consumir los tres grupos de alimentos en los          para comer, requerimos de recursos naturales
+ tres tiempos de comida.                               como la tierra, el agua, buenos suelos, las
+                                                       semillas de las plantas que cultivamos o los
+     Si alguno de esos tres grupos de alimentos        animales para su crianza.
+     nos falta en nuestro desayuno, comida o cena
+     es como si nos quitaran una parte                         Los recursos naturales son muy
+     de nuestro cuerpo, es decir,                                  importantes, ya que del cuidado
+     necesitamos         consumirlos                                 de ellos dependerá que
+     para mantenernos sanos. Un                                        podamos tener alimentos
+     ejemplo de un desayuno                                              TODO EL AÑO. Este
+     adecuado: 2 tacos (maíz)                                             es otro pilar de la
+     de frijoles con calabacitas                                           Seguridad Alimentaria:
+     a la mexicana.                                                        La Estabilidad. Para
+                                                                           estudiar este pilar, nos
+     Ahora bien, ya sabemos                                                concentraremos        en
+     cómo mantenernos sanos                                                el estudio de dos de
+     con el uso adecuado de los                                           los recursos naturales
+     alimentos. Pero, ¿de dónde                                          más importantes para la
+     sacamos esos alimentos?                                            producción de alimentos: el
+     ¿Los podemos producir? ¿Ya                                       agua y el suelo.
+     se producen en mi comunidad?
+     Para la mayoría de las familias rurales,                    El agua es uno de los principales
+     la disponibilidad de alimentos depende de su      factores de producción de alimentos. Los
+     capacidad de producir lo que consumen, ya sea     cultivos obtienen el agua por lo general de dos
+     en el traspatio de su casa o en su milpa.         formas: agua de precipitación (lluvia, nieve), o
+                                                       agua de riego. Por ejemplo, se necesitan 1500
+     El traspatio y la milpa son sistemas de           litros de agua para producir 1 kg de maíz.
+     producción de alimentos para el autoconsumo       Veamos estas dos formas más a detalle:
+     que contribuyen a mejorar la seguridad
+     alimentaria y la economía de los pequeños         El agua de lluvia. La mayor parte de las
+     agricultores; permiten a la familia consumir su   tierras de cultivo de México se cultivan con
+     propia producción, lo cual significa un ahorro.   agua de lluvia, por lo que tenemos algunos
+     Por otra parte, se pueden generar ingresos        inconvenientes: solo podemos producir en
+     adicionales por la venta de los productos         una época del año, y hay regiones del país
+     excedentes.
+                                             MANUAL 4. La Seguridad Alimentaria en mi comunidad /    15
+
+
+
+
+donde llueve muy poco; la temporada de                    nuestros arroyos o ríos tienen un
+lluvias es irregular. Otra característica es que          color café, debido a que suelo de las
+el agua al caer se almacena en el suelo o corre           parcelas y cerros se va perdiendo y
+hacía algún arroyo. Sin un suelo que almacene             una parte de este suelo llega hasta los
+el agua, ésta corre y no la aprovecha la planta.          arroyos.
+                                                          La alternativa ante esta situación
+Las dos opciones ante esta situación de la                es la conservación del suelo, que
+escasez de agua de lluvia son:                            se refiere a la utilización de diversos
+                                                          métodos para evitar su degradación.
+    a) Conservar el agua en el suelo. ¿Qué es             La conservación de suelo trata de
+       el suelo? Es una mezcla de minerales,              mantener el suelo en las parcelas
+       materia orgánica (restos de plantas,               y cerros, la forma de hacerlo es
+       estiércol, etc.), agua, aire y millones            cubriendo el suelo con vegetación
+       de microorganismos vivos. Es muy                   (cultivo, rastrojo, etc.) y colocando
+       importante porque es el sostén y                   barreras que impidan que el agua y
+       fuente de nutrientes de las plantas                viento se lleven nuestro suelo.
+       (nuestros cultivos), así como el                b) Captar agua y aprovecharla mediante
+       almacenamiento de agua para las                    riego. Esta alternativa consiste en tres
+       plantas.                                           pasos: captar el agua de las fuentes
+       La degradación del suelo se                        (arroyos, manantiales, ríos), puede ser
+       refiere al deterioro que sufre como                mediante obras de captación de agua
+       consecuencia de las actividades                    como cajas, presas, etc.; y conducir
+       humanas, lo cual reduce los beneficios             el agua de la captación a las parcelas
+       que proporciona. Se pierden los                    mediante líneas de conducción
+       nutrientes del suelo y tenemos que                 (manguera, fierro galvanizado, etc.);
+       aplicar más abono. Se pierde el                    aprovechar el agua en los terrenos de
+       suelo que almacena agua y nuestros                 cultivos mediante el riego (cintilla,
+       cultivos se van secando aun cuando                 aspersión, etc.).
+       sigue lloviendo. Por ejemplo, a veces
+
+    Algunos ejemplos de este tipo de obras:
+
+              Captación de agua                                 Conducción de agua
+                  (paso 1)                                           (paso 2)
+16   / Diplomado en Promoción Comunitaria
+
+
+
+
+        Aprovechamiento en huerta de nopales           Aprovechamiento en huerto de hortalizas
+                     (paso 3)                                        (paso 4)
+
+
+
+
+     Debemos comprender que con la conservación      Muchos hogares rurales dependen del envío
+     de agua y suelo podremos producir más y         de recursos económicos de migrantes que
+     mejores alimentos, para nutrir a nuestras       se van a trabajar al norte del país o a los
+     familias. ¡Pero no todos los alimentos pueden   Estados Unidos. Principalmente son los envíos
+     producirse en la comunidad!                     de dólares los que contribuyen de manera
+     El pilar de la Seguridad Alimentaria que se     importante con los ingresos del hogar.
+     refiere al ACCESO físico y económico a los
+     alimentos, se basa en la capacidad que tienen   Pasando a otro punto, debemos tomar
+     las personas para comprar alimentos que         en cuenta que existen las actividades
+     necesitan, dependiendo de sus ingresos y de     agropecuarias, donde la mayor parte de la
+     sus gastos.                                     población participa; a estas actividades en
+                                                     conjunto las conocemos como Sistemas
+     Las familias de zonas marginadas obtienen sus   Productivos Predominantes (SPP), los cuales
+     ingresos de tres fuentes principales:           se distinguen de acuerdo a la zona. Hay SPP
+                                                     diferentes; por ejemplo:
+                                                         ·   En Yucatán, Chiapas y Oaxaca hay
+        a) Actividades agropecuarias                         zonas donde se dedican a producir
+               Ejemplos:                                     miel,
+           · Café                                        ·   En Puebla y Veracruz hay zonas que
+           · Miel                                            producen café, y
+           · Borregos,      chivos,   puercos,           ·   En Estado de México e Hidalgo, existe
+               conejos…                                      la producción de borregos.
+           · Aves (Pollos, guajolotes…)
+                                                     Estos SPP son muy importantes, ya que
+                                                     generan ingresos para las familias, a veces
+        b) Actividades no agropecuarias              constantes, a veces no. En algunos casos
+                Ejemplos:                            representan el ahorro de la familia. Pero,
+           · Jornaleo (labores en el campo,          en todos ellos, lo que se logra es contar con
+                mano de obra…)                       dinero para la familia y con esto, el acceso a los
+           · Artesanías                              alimentos.
+           · Venta de productos                      Si queremos conocer y entender un Sistema
+        c) Las remesas de los migrantes
+                                            MANUAL 4. La Seguridad Alimentaria en mi comunidad /   17
+
+
+                                                     Productivo Predominante (SPP), así como
+                                                     su importancia para nuestra comunidad,
+                                                     debemos acercarnos a las personas que
+                                                     realizan esa actividad y junto con ellas
+                                                     analizarla.
+                                                           Ejemplo del análisis de Sistemas
+
+
+
+                                 Productivos Predominantes.
+
+         Ovinos (Estado de México)                         Palma camedor (Hidalgo)
+
+   3,000 familias realizan esta actividad (la            Participan cerca de 350 familias
+      mitad de la población de la región)                           de la región.
+   Cuánto le cuesta producir un cordero: ≈                  Cuánto le cuesta producir
+                    $730.00                                     un racimo: ≈ $2.20
+         Precio de venta: ≈$1,060.00                        Precio de venta: ≈ $6.00
+  Ingreso promedio (ganancia) por familia                  Ingreso promedio semanal:
+             al año: ≈ $19,080.00                                    ≈ $200.00
+ La meta es mejorar el SPP, y lograr ingresos        La meta es mejorarlo y lograr elevar el
+                    mayores.                               ingreso de los productores.
+  En la región, existen familias que manejan                  En la zona hay algunos
+   mejor el SPP y logran mayores ingresos:         que logran un ingreso semanal de $350.00.
+             $42,400.00 (aprox.)
+
+
+Pues bien, ya vimos de qué manera obtenemos          Para hacer frente a esas necesidades o
+ingresos y que a través de los Sistemas                apuros, es importante AHORRAR.
+Productivos Predominantes (SPP) podremos
+obtener más. Sin embargo, nuestros ingresos       El ahorro es la parte de nuestros ingresos que
+se ven muy relacionados con los gastos            guardamos y apartamos en algún lugar para
+que hacemos. Los gastos es el dinero que          usarlo en el futuro. Con el ahorro podemos
+usamos para comprar cosas o para cubrir           cubrir lo necesario para sembrar productos
+las necesidades de nuestras familias, cubrir      durante todo el año; nos permite comprar
+obligaciones y compromisos, como el pago          alimentos cuando es necesario, y estar seguros
+del préstamo, el pago de los camiones de la       de que siempre vamos a poder comer alimentos
+escuela de los hijos, etc. Tenemos gastos del     sin preocuparnos por el dinero.
+hogar y gastos del campo o negocio, que           También nos permite cumplir un sueño o
+tiene que ver con el dinero que usamos para       meta que teníamos en mente.
+el trabajo de nuestras tierras o producciones.
+                                                   Para el logro de los pilares de la Seguridad
+En muchas ocasiones, estamos presionados y            Alimentaria es necesario un trabajo
+ocupamos todos nuestros ingresos para pagar        perseverante, pero sobre todo coordinado
+gastos, y algunos de ellos, que no teníamos          entre toda la gente de la comunidad.
+presente. Por eso, muchas veces ya no nos
+alcanza el dinero para cubrir con todos los       Seguramente al ir leyendo sobre cada pilar
+gastos. ¿Qué pasaría entonces si nos sale un      de la Seguridad Alimentaria, empezaste a
+imprevisto o una emergencia? ¿Si los niños se     pensar en tu comunidad. ¿Quieres conocer
+enfermaran, de dónde obtendríamos dinero?         la situación de la Seguridad Alimentaria que
+                                                  tiene tu comunidad?
+18   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Lee el siguiente material Herramienta.
+
+                               “Diagnóstico rápido de Seguridad Alimentaria”
+
+     Con el fin de que podamos emprender un plan         Ve al manual de la Herramienta del diagnóstico
+     de acción dirigido a mejorar la situación de        rápido de la Seguridad Alimentaria en tu
+     Seguridad Alimentaria, te pedimos que hagas         comunidad. Ahí se explica cómo debe ser
+     el ejercicio de aplicar un diagnóstico rápido de    aplicada y llenada.
+     algunos factores que influyen en la Seguridad
+     Alimentaria de las familias de nuestra
+     comunidad, que te será de mucha utilidad para
+     entender su situación actual.
+
+     El proceso es muy parecido cuando tenemos un
+     malestar y vamos al doctor. Durante la consulta,
+     el doctor tiene que hacer un diagnóstico para
+     poder hacer recomendaciones, como descansar
+     o tomar alguna medicina que harán que nos
+     recuperemos; un diagnóstico equivocado
+     generalmente retrasa nuestra recuperación
+     puesto que no está atendiendo las causas del
+     problema.
+
+     Es por esa razón que el doctor nos hace             Este manual será aplicado como tarea de
+     preguntas acerca de dónde nos duele y               Evidencia Modular. Si ahora tienes dudas,
+     cuándo comenzó el dolor, toma mediciones de         acláralas con tu Facilitador Tutor. Si aún no las
+     temperatura y presión y hace observaciones          tienes, a la hora de hacer tu Evidencia Modular
+     clínicas que pueden ser la revisión de los oídos,   contarás con el apoyo de tus tutores, en todos
+     boca, nariz, etc. En el caso del diagnóstico        los pasos.
+     rápido para tu comunidad, vas a recabar
+     información a través de una serie de preguntas a    Ahora te pedimos que ordenes tus ideas sobre el
+     diferentes personas, y con base a sus repuestas,    diagnóstico rápido de la Seguridad Alimentaria y
+     vas a hacer una reflexión sobre la situación de     reflexiones sobre tu experiencia de aplicarla en
+     Seguridad Alimentaria de tu comunidad.              la comunidad.
+
+     La herramienta del diagnóstico rápido de            Una vez que hayas aplicado las doce encuestas (5
+     la Seguridad Alimentaria es un conjunto de          a madres de familia, 5 a productores, 1 a la tienda
+     preguntas dirigidas a diferentes personas, a        y al puesto del tianguis y 1 a la casa de salud)
+     través de las cuales se obtienen datos, con         que son necesarias para el diagnóstico rápido, es
+     el fin de conocer la situación de cada uno de       importante sistematizar la información.
+     los pilares de la Seguridad Alimentaria en tu
+     comunidad.                                          Sistematizar significa ordenar y clasificar los
+                                                         datos que obtuvimos para generar un conoci-
+     Esta herramienta está dirigida a:                   miento. A continuación te presentamos algunos
+                                                         cuadros que te ayudarán a ordenar y a clasificar
+         ·   Madres de familia,                          esa información.
+         ·   Productores,
+         ·   Casa de salud y
+         ·   La tienda y el puesto más grande del
+             tianguis
+                                              MANUAL 4. La Seguridad Alimentaria en mi comunidad /         19
+
+
+
+
+   1. A partir de las respuestas de la pregunta 1 de la encuesta a madres de familia, llena el siguiente
+      cuadro.
+
+     Tiempos de comidas               Grupo verde             Grupo rojo            Grupo amarillo
+
+    Almuerzo o desayuno
+            (1)
+
+
+           Comida
+             (2)
+
+             Cena
+              (3)
+
+Reflexiona: ¿Las familias entrevistadas incluyen los tres grupos de alimentos en cada comida?
+
+      Escribe aquí tu respuesta:
+
+
+
+   2. De las respuestas que obtuviste en las preguntas 2 y 4 de la encuesta a las madres de
+      familia, ordena todos los alimentos que comen las familias, de acuerdo a si lo producen
+      o lo compran.
+
+   3. Después, llena la última columna de este mismo cuadro, con la respuesta que obtuviste
+      de la encuesta a la tienda y al puesto de tianguis.
+
+
+ Alimentos mencionados por las Madres de familia                           Mercado/tienda
+         Producen                         Compran                              Compran
+
+
+
+
+Reflexiona: ¿Cuál es la lista más grande (produce o compra)? ¿De dónde viene el dinero con el
+que se compran los alimentos (de venta de la producción propia, de otras actividades, programa
+de gobierno)?
+
+      Escribe aquí tu respuesta:
+20   / Diplomado en Promoción Comunitaria
+
+
+
+
+        4. Ordena los alimentos que las familias producen de acuerdo al uso que le dan a ellos:
+           consumo o venta.
+
+         Toma en cuenta las         ALIMENTOS         Para consumir en la casa        Para vender
+          respuestas de…
+         Pregunta 2 y 6 de la
+        encuesta a madres de            Traspatio
+               familia.
+
+         Pregunta 2 y 6 de la
+                                         Parcela
+       encuesta a productores.
+
+     Reflexiona: ¿Qué grupo de alimentos producen en tu localidad?
+
+           Escribe aquí tu respuesta:
+
+
+
+
+        5. Haz una lista de los alimentos que producen, tanto la madre de familia en su traspatio,
+           como el productor en su parcela, palomea o marca cuales se producen todo el año.
+
+              Alimentos que se producen                         ¿Se produce todo el año?
+
+
+
+
+     Reflexiona: ¿Qué es lo que nos falta para producir todo el año (agua, suelo, etc.)?
+
+           Escribe aquí tu respuesta:
+                                                        MANUAL 4. La Seguridad Alimentaria en mi comunidad /                21
+
+
+
+
+        6. De las respuestas que obtuviste en la pregunta 6 de la encuesta a la madre de familia y
+           de las respuestas de las preguntas 6 y 7 de la encuesta al productor, marca con una X las
+           fuentes de ingreso de cada familia:
+
+              Familia   Familia   Familia   Familia   Familia   Productor   Productor   Productor   Productor   Productor
+                1         2         3         4         5          1           2           3           4           5
+Venta de
+productos
+agrícolas
+
+Venta de
+productos
+pecuarios
+
+
+Jornaleo
+
+
+
+Remesas
+
+
+Programas
+de
+gobierno
+
+
+Otros
+
+
+
+     Reflexiona: ¿Qué fuente de ingresos es la más marcada? ¿Cuántas familias viven únicamente de
+     lo que producen?
+
+
+            Escribe aquí tu respuesta:
+22   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Con base en la información que has leído del Módulo, y con la información obtenida en la pregunta
+     a la Casa de Salud, contesta: ¿Qué relación encuentras con el número de personas que padecen
+     desnutrición, sobrepeso, obesidad y diabetes con los cuatro pilares de la Seguridad Alimentaria
+     de tu comunidad?
+
+
+
+
+     ¿Qué pilar de la Seguridad Alimentaria consideras como el más débil en tu comunidad?
+
+
+
+
+     C) Actividad integradora
+
+
+     De acuerdo con lo estudiado en este tema, participa en el Foro: Los pilares de Seguridad Alimentaria.
+     Cuando entres al Foro en la plataforma del Diplomado, comparte con tus compañeros una
+     problemática que enfrenta tu comunidad relacionada con la Seguridad Alimentaria y explícanos
+     a qué pilar corresponde (uso, disponibilidad, acceso y estabilidad).
+                                             MANUAL 4. La Seguridad Alimentaria en mi comunidad /     23
+
+
+                                         TEMA 4.3
+                    CAMINANDO JUNTOS ES MÁS FÁCIL
+                   (LA ORGANIZACIÓN COMUNITARIA)
+
+
+
+
+                                                              DESCRIPCIÓN DEL TEMA
+Para que la comunidad defina su propio rumbo y no dependa de actores ajenos a ella, se necesita
+la participación de los diferentes actores de la comunidad. Para lograr la participación de todos y
+todas en la comunidad, es necesario organizarnos, y esa es otra de nuestras tareas como agentes
+de cambio. Por ello es tan importante que el Agente de Cambio tenga muy claro el significado y
+la relevancia de la Organización Comunitaria.
+
+
+
+
+                                                   PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Comprende el concepto de Organización Comunitaria y reconoce la importancia de
+      promoverla para el logro de la Seguridad Alimentaria en su comunidad.
+24   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     Para que puedas hacer la actividad, recuerda la historia de Bernardino y su familia de la historia
+     “Tierra del Sol”. Posteriormente realiza el siguiente ejercicio: Problemas en la comunidad de San
+     Jorge el Zapote, y escribe tus respuestas en un envío en la Plataforma del Diplomado.
+     Enumera cuatro problemas que enfrentaban las familias de la comunidad de San Jorge el Zapote
+     descritas al inicio del caso. De estas problemáticas, responde:
+
+        ·   ¿Qué problemas de la comunidad ya han logrado resolver?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     _______________________________________________________
+
+        ·   ¿Quiénes los resolvieron y cómo lo lograron?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     _______________________________________________________
+
+        ·   ¿Qué papel jugó la organización comunitaria en la resolución de sus problemáticas?
+     _________________________________________________________________________
+     _________________________________________________________________________
+     _______________________________________________________
+
+     B) Actividad de aprendizaje
+
+     La Seguridad Alimentaria es movida por la gente, por la Organización Comunitaria.
+
+     Revisa en la Plataforma del Diplomado la presentación La Organización Comunitaria, para que
+     conozcas de qué manera este tipo de organización es el eje de la Seguridad Alimentaria. Aquí te
+     presentamos una síntesis de este tema.
+
+                                      La Organización Comunitaria
+
+        Al inicio de este Módulo te compartimos qué es la Seguridad Alimentaria, y que para
+        lograrla, los habitantes de una comunidad deben trabajar en varios pilares como son el uso
+        adecuado de los alimentos, el poder producirlos o el contar con los recursos económicos
+        para poderlos comprar. Lograr todo esto en una comunidad sin duda requiere esfuerzo y
+        trabajo.
+
+        Y te preguntarás, ¿cómo puede mi comunidad buscar su Seguridad Alimentaria si son muchos
+        aspectos a trabajar para conseguirla? La respuesta está en trabajar organizadamente como
+        comunidad.
+                                          MANUAL 4. La Seguridad Alimentaria en mi comunidad /   25
+
+
+
+
+ Para compartirte el tema de la Organización Comunitaria, te pedimos que observes y analices
+la siguiente imagen, posteriormente respóndete las siguientes preguntas de reflexión que
+te hacemos:
+
+
+
+
+                                                         · ¿Qué problema se presenta en la
+                                                           imagen?
+                                                      __________________________________
+                                                      __________________________________
+                                                      __________________________________
+
+                                                         · ¿Qué actitudes  muestran los
+                                                           personajes?
+                                                      __________________________________
+                                                      __________________________________
+                                                      __________________________________
+
+                                                        · ¿Lograron resolver el problema?
+                                                      __________________________________
+                                                      __________________________________
+                                                      __________________________________
+
+                                                        · ¿Cómo lograron resolver el problema?
+                                                      __________________________________
+                                                      __________________________________
+                                                      __________________________________
+
+                                                        · ¿Qué lección nos deja esta imagen?
+                                                      __________________________________
+                                                      __________________________________
+                                                      __________________________________
+
+
+
+
+                        Figura 4. Herramienta los “asnos en rastrojo”
+26   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Para que las personas o grupos, logren uno o varios objetivos, éstas deben trabajar colectivamente;
+     si cada persona o grupo “jala” por su lado, difícilmente alguien logrará beneficiarse y acabarán
+     por obstaculizarse. Del mismo modo, para que una comunidad logre su Seguridad Alimentaria,
+     sus integrantes deben trabajar entre sí conjuntamente. A este trabajo le llamamos Organización
+     Comunitaria.
+
+
+        UNA COMUNIDAD DESORGANIZADA                         UNA COMUNIDAD ORGANIZADA
+
+        No tiene claro qué quiere lograr                   Sabe a dónde quiere llegar
+
+        Tiene un bajo nivel de desempeño                   Sabe de lo que es capaz
+
+        No se motiva al cambio                             Ha decidido cambiar
+                                                           Juega un papel activo en sus
+        Asume un rol pasivo ante la realidad
+                                                           proyectos
+        Se mantiene en el aislamiento                      Se abre a nuevos horizontes
+
+        No tiene noción de la integralidad                 Está en sintonía con la naturaleza
+
+        Estanca su desarrollo                              Está en constante evolución
+
+                Figura 5. Diferencias entre una comunidad desorganizada y una organizada
+
+     Desde siempre en las comunidades rurales de nuestro país ha existido la cultura de la organización,
+     por ejemplo los niños se organizan en equipos para jugar el partido o torneo de futbol, hombres y
+     mujeres para llevar a cabo fiestas patronales, realizar limpieza al río, realizar obras para mejorar
+     la comunidad, desarrollar proyectos productivos, etc.
+
+
+     C) Actividad integradora
+
+     Para finalizar este tema 3, realiza la lectura de la herramienta El Muro de las Maravillas que está
+     en el portal del Diplomado y que a continuación te presentamos.
+                                         MANUAL 4. La Seguridad Alimentaria en mi comunidad /     27
+
+
+
+
+Herramienta                                     El Muro de las Maravillas
+                                                ¿Qué efecto queremos lograr en las
+                                                personas?
+                                                Sensibilizar a los participantes sobre los
+                                                logros que ha alcanzado su comunidad a
+                                                través del trabajo organizado.
+                                                Tiempo máximo que puedes emplear para
+                                                trabajar esta dinámica:
+                                                Respuesta: 60 minutos
+                                                Materiales:
+
+                                                •    Hojas de rotafolio
+                                                •    Plumones
+                                                •    Masking tape
+                                                •    Hojas cortadas a la mitad en forma de
+                                                     tarjetas
+
+Cómo debe desarrollar el Agente de Cambio esta técnica
+
+a. Pide a los participantes que formen grupos de 6 a 8 personas, debes entregarles marca-
+   dores de diferentes colores y varias hojas a la mitad en forma de tarjetas a cada grupo.
+b. Pide a cada grupo que escriba de 3 a 5 tarjetas, cada una con sucesos que recuerden del
+   pasado, que hayan sido muy importantes en la vida en la comunidad (escribir un suceso
+   por tarjeta). Establezca una fecha concluyente del pasado, que puede ser 30 años atrás
+   a la fecha.
+c. Pide a un representante de cada grupo que pase al frente, lea la aportación a todos los
+   participantes y pegue las tarjetas en la hoja de rotafolio que es el Muro de las Maravillas.
+d. Al tener el muro lleno con las aportaciones de todos los equipos, pregunten al pleno:
+           »¿Cuál
+            »       de estos sucesos/eventos han sido clave en la vida de la comunidad? y
+              márquelos con una estrella
+           »Identifique
+            »            ¿qué estaba pasando en la comunidad alrededor de estos eventos?
+              (aquí debemos sensibilizar a los participantes sobre los logros)
+           »¿Por
+            »      qué fueron importantes en la vida de la comunidad el que se realizaran
+              estos eventos?
+
+Al escuchar las respuestas, tú como Agente de Cambio, debes preguntar al pleno:
+           »¿Todo
+            »        lo que se ha presentado ya lo conocían todos? ¿Hay alguien que no tenía
+              esta información?
+           »¿Qué
+            »       tuvo que hacer la comunidad para obtener estos logros?
+           »¿Qué
+            »       papel jugó la organización comunitaria en la obtención de estos logros?
+           »¿Qué
+            »       hubiera sucedido en la comunidad si estos eventos o hechos no se hubie-
+              ran logrado?
+           »¿Qué
+            »       aprendizaje nos deja este ejercicio?
+28   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Reúnete con un pequeño grupo de personas y aplica la herramienta El Muro de las Maravillas
+     tomando como ejemplo tu comunidad. Después de aplicar la herramienta, realiza el siguiente
+     ejercicio: Logros en tu comunidad, que aparece en la plataforma del Diplomado.
+
+     Luego de leer el documento, en un archivo Word que subirás a la plataforma del Diplomado,
+     responde las siguientes preguntas:
+
+        a. ¿Qué logros importantes obtuvo tu comunidad?
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+        b. ¿Qué los motivó a obtener estos logros?
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+        c. Con estos logros ¿en qué aspectos mejoró tu comunidad?
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+        d. ¿Cómo se obtuvieron estos logros en tu comunidad?
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+        e. ¿Consideran importante la organización comunitaria?
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+        f.   ¿Cómo se sintieron las personas al identificar todos los logros que han obtenido a través
+             de la Organización Comunitaria?
+     ________________________________________________________________________
+     ________________________________________________________________________
+                                              MANUAL 4. La Seguridad Alimentaria en mi comunidad /   29
+
+
+
+
+                                 TEMA 4.4
+     JUNTOS POR LA SEGURIDAD ALIMENTARIA
+
+
+
+
+                                                               DESCRIPCIÓN DEL TEMA
+Los diferentes grupos que existen en las comunidades tienen sus propios objetivos, algunas
+veces es necesario acompañarlos para que su proceso de organización sea más fuerte y logren su
+Seguridad Alimentaria.
+
+
+
+
+                                                    PROPÓSITO ESPECÍFICO DEL TEMA
+
+      Identifica los tipos de grupos existentes en las mismas y analiza las relaciones sociales
+      dadas entre ellos que puedan contribuir a la seguridad alimentaria.
+30   / Diplomado en Promoción Comunitaria
+
+
+
+
+     ACTIVIDADES DEL TEMA
+     A) Actividad preliminar
+
+     Esta primera actividad del tema, consiste en que observes el video Kaisen que está en la plataforma
+     del Diplomado. Posteriormente responderás en línea a las preguntas siguientes:
+
+         ·   ¿Qué problemática se presenta en el video?
+
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+         ·   ¿Cómo logró el país que se presenta en el video resolver sus problemas de desarrollo?
+
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+
+         ·   ¿Qué papel jugaron las organizaciones o grupos de trabajo en el desarrollo del país?
+
+     ________________________________________________________________________
+     ________________________________________________________________________
+
+
+     B) Actividad de aprendizaje
+
+     Las personas se reúnen en grupos y trabajan, aportan su granito de arena para lograr la Seguridad
+     Alimentaria de su comunidad. Ahora te pedimos que leas el documento con el tema sobre los
+     grupos organizados, del cual te presentamos una síntesis a continuación.
+
+                                      LOS GRUPOS ORGANIZADOS
+
+     Antes de abordar el tema de los grupos en la comunidad, te pedimos que leas la siguiente frase y
+     posteriormente reflexiones las preguntas que aparecen después de la frase:
+
+
+                                           “Que se llame a todos,
+                                           Que todos se levanten,
+                                        Que no haya entre nosotros,
+                             Ni uno, ni dos, que se queden atrás de los demás”
+
+                                                                                            Popol Wuh
+                                                                          El libro sagrado de los Mayas
+                                                  MANUAL 4. La Seguridad Alimentaria en mi comunidad /    31
+
+
+
+
+           ·   ¿Qué nos quiere decir este                   ·   ¿Qué mensaje nos deja sobre
+               pensamiento?                                     el tema de la participación de todas
+                                                                las personas?
+
+
+       __________________________________               __________________________________
+
+
+       __________________________________               __________________________________
+
+
+       __________________________________               __________________________________
+
+
+
+       Como vimos en el tema anterior y en la frase     Pero ¿qué es un grupo? Es un conjunto de dos
+       que acabamos de reflexionar, el que una          o más personas que comparten intereses,
+       comunidad esté organizada y la mayoría de sus    dispuestas a desarrollar acciones con esfuerzo
+       habitantes estén trabajando conjuntamente,       y compromiso para alcanzar uno o varios
+       le ayuda a resolver sus problemáticas,           objetivos en común, y al cumplimiento de
+       empleando principalmente su recurso más          ciertas reglas.
+       importante: las propias personas; dedicándole
+       el interés y la tenacidad para lograrlo.         Para formar un grupo, no basta con vivir
+       La comunidad se organiza y trabaja en pro de     en el mismo lugar, con tener necesidades,
+       su desarrollo a través de grupos.                problemas o intereses comunes, se necesita
+       ¿Has escuchado la frase “juntos pero no          que los integrantes de los mismos:
+       revueltos”? Las personas se reúnen y trabajan
+       desde su tema de interés, aportando así su
+       granito de arena para lograr la seguridad            ü Decidan y trabajen juntos
+       alimentaria de su comunidad.
+                                                            ü Establezcan reglas de trabajo, de
+
+                                                                convivencia y sean respetados por
+
+En las comunidades                                              todos
+rurales, sean grandes
+                                                            ü Que       sus   integrantes   interactúen
+o pequeñas, siempre
+existen diversos grupos                                         frecuentemente
+que conviven, comparten
+ideas e intereses, que                                      ü Que se inclinen por temas de interés
+tienen objetivos comunes
+y diferentes con otros                                          común
+grupos; a partir de
+estas coincidencias e                                       ü Que tengan los mismos ideales
+intereses entre grupos
+se van relacionando en la
+comunidad.
+32   / Diplomado en Promoción Comunitaria
+
+
+
+
+                                        Por lo tanto, en las comunidades rurales existen una gran
+                                        variedad de grupos, algunos de los más frecuentes que
+                                        podemos encontrar son:
+
+                                        Grupos de festividades del pueblo. Son personas interesadas
+                                        en festejar los eventos más importantes y significativos del
+                                        Pueblo, como la fecha de fundación de la localidad, de algún
+                                        gran logro histórico, etc.
+
+                                        Grupos religiosos. Son los que de acuerdo a sus creencias
+                                        promueven y divulgan sus credos, realizan festividades a sus
+                                        patronos, realizan mejoras a sus templos e iglesias, etc.
+
+                                        Grupos de obras de mejora a la comunidad. Son las personas
+                                        interesadas en que su comunidad cuente con servicios e
+                                        infraestructura necesaria para su vida como son la luz,
+                                        agua para los hogares o para producir alimentos, drenajes,
+                                        caminos, etc.
+
+                                        Grupos políticos. Son los que se conforman de acuerdo a su
+                                        preferencia y afiliación política.
+
+                                        Grupos deportivos. Son aquellos principalmente integrados
+                                        por jóvenes interesados en realizar el deporte de su prefe-
+                                        rencia como el futbol, básquetbol, etc.
+
+                                        Grupos en pro de la salud. Son las personas que están
+                                        interesadas en mejorar o mantener la salud de las familias
+                                        en la comunidad, como son las promotoras de salud de
+                                        Oportunidades y las del Centro de Salud.
+
+                                        Grupos de aprendizaje. Son personas que se están
+                                        capacitando para la vida como son los grupos de CONAFE,
+                                        INEA, etc.
+
+                                        Consejo de ancianos. Que de acuerdo a la cultura local,
+                                        aportan su conocimiento y experiencia apoyando y dando
+                                        consejos para el buen desarrollo de la comunidad.
+
+                                        Asociaciones. Son grupos conformados por varios grupos
+                                        de productores que trabajan en actividades que les generen
+                                        ingresos económicos, los cuales se unen con objetivos de
+                                        producir y vender alimentos. Por ejemplo, la asociación de
+                                        cafeticultores, asociación ganadera, etc.
+MANUAL 4. La Seguridad Alimentaria en mi comunidad /   33
+
+
+
+
+      También encontramos a los grupos que
+      están más relacionados con la Seguridad
+      Alimentaria, como por ejemplo:
+
+      Grupos de alimentación. Son los grupos
+      interesados en mejorar la alimentación y
+      nutrición de las familias. Entre ellos los de
+      Oportunidades, en las escuelas, en torno
+      a los desayunos escolares y calientes, y los
+      grupos de nutrición del PESA interesados en
+      promover el uso adecuado de los alimentos.
+
+      Grupos de productores. Son los que están
+      aprendiendo o ya producen alimentos como
+      hortalizas, huevo, jitomate, etc., pueden
+      producir desde sus traspatios, milpas,
+      invernaderos, café, etc.
+
+      Grupos de conservación de recursos
+      naturales. Son aquellos grupos que están
+      interesados en conservar los recursos
+      naturales de la comunidad, como son los
+      grupos de conservación del bosque, de los
+      ríos, de los manantiales, comités COUSSA, etc.
+34   / Diplomado en Promoción Comunitaria
+
+
+
+
+     Una comunidad organizada es la base para que         de cada uno de ellos, para comprender qué los
+     alcance cualquier objetivo que ésta se plantee,      mueve y cómo podemos ayudar a mejorar las
+     como el logro de su Seguridad Alimentaria.           relaciones de colaboración entre ellos.
+     Aunque a la mayoría de la comunidad le               Seguramente sabes qué grupos hay en tu
+     interesa el progreso de la misma, ese progreso       comunidad porque los conoces, y tal vez
+     no siempre significa lo mismo para cada              perteneces al menos a alguno de ellos. Ahora
+     persona o grupo.                                     compartiremos contigo una herramienta que
+                                                          te ayuda a identificarlos con más claridad.
+     Para ti como Agente de Cambio, es muy                Para ello, repasa la presentación Herramienta
+     importante que identifiques quién es quién en        “El comal y las tortillas” Diagrama de Venn que
+     la comunidad, es decir, conocer qué grupos           está en la Plataforma del Diplomado. Aquí te
+     existen, cuáles son los intereses y objetivos        exponemos una síntesis a continuación.
+
+
+
+                                             HERRAMIENTA
+                                        EL COMAL Y LAS TORTILLAS
+
+     Para poder saber quién es quién en la comunidad, contamos con una herramienta llamada “El
+     Comal y las Tortillas”, la cual nos ayuda a identificar y conocer sobre las organizaciones y grupos
+     activos en las comunidades y a entender las relaciones que existen entre ellos.
+
+     El Comal y las Tortillas es un dibujo que elaboramos para plasmar las diferentes instituciones,
+     organizaciones y grupos que existen en una comunidad, así como entender las funciones que
+     desempeña cada uno de estos en la localidad.
+
+
+
+     La Herramienta de “El Comal y las Tortillas” nos ayuda a:
+
+       ·   Identificar y describir a las instituciones,
+           organizaciones, grupos o personas
+           importantes que están presentes en la
+           comunidad.
+       ·   Visualizar los intereses e interacciones
+           entre estos diferentes grupos y ver
+           quiénes participan en cada uno de ellos.
+       ·   Comprender cómo se relacionan entre
+           sí las diferentes organizaciones, grupos
+           y personas en términos de contactos y
+           cooperación.
+
+                                                                           COMUNIDAD
+                                              MANUAL 4. La Seguridad Alimentaria en mi comunidad /     35
+
+
+
+
+Los pasos para elaborar la Herramienta El
+Comal y las Tortillas, son:                         Paso 6. Ahora, de los grupos identificados en
+                                                    la comunidad, marca con un asterisco aquellos
+Paso 1. Recuerda a todas las organizaciones,        grupos que consideres están relacionados con
+instituciones o grupos que están presentes en       el tema de la Seguridad Alimentaria, o que
+la vida de tu comunidad.                            consideres quien trabaja para lograrla.
+
+Paso 2. En una hoja de rotafolios escribe los
+nombres de estos grupos, organizaciones
+o instituciones en círculos, una en cada
+círculo, los grupos o instituciones de mayor
+importancia enmárcalas en círculos más
+grandes.
+
+Paso 3. Dentro de estos círculos debemos
+marcar con símbolos si estos grupos están
+integrados por mujeres, hombres o por
+integrantes de ambos sexos.                                         COMUNIDAD
+
+Podemos utilizar los siguientes símbolos:
+                                                    Paso 7. En una hoja de libreta reflexiona
+                                                    y escribe cuáles son los intereses de cada
+                                                    uno de los grupos de la comunidad, cómo y
+                                                    porqué trabajan juntos con otros grupos u
+                                                    organizaciones, cómo se benefician los unos
+                                                    a los otros.
+                                                    Por ejemplo, el servicio de salud trabaja con el
+Hombres              Mujeres      Ambos casos       club de madres de familia, pues éste capacita a
+                                                    las madres para cuidar la higiene y salud de los
+Paso 4. Ahora marca: con muchos puntos              niños en los hogares y escuelas, les ayuda a las
+negros, si estos son grupos tienen varios           madres a tener el control de peso y estatura
+integrantes (.......); con pocos puntos, si estos   de los niños y cuidar que estos crezcan sanos.
+grupos tienen pocos integrantes (…)
+
+                                                        Recuerda que como Agente
+       Comité                        Comité
+                                   desayunos            de Cambio, es importante
+        PESA                                            que tengas claro quién es
+        ..........                  escolares
+                                       ....             quién en la comunidad e
+                                                        identifiques aquellos grupos
+Paso 5. Une con flechas a los grupos,                   de la comunidad que ya
+organizaciones o instituciones que trabajan             estén trabajando o quieran
+conjuntamente o estan relacionados entre sí,            trabajar para promover entre
+como se muestra en el ejemplo.                          ellos lazos de colaboración,
+                                                        logrando una mayor
+                                                        Organización Comunitaria
+                                                        para obtener un bien
+                                                        común llamado Seguridad
+                                                        Alimentaria.
+36   / Diplomado en Promoción Comunitaria
+
+
+
+
+      C) Actividad integradora
+
+     Para finalizar este módulo cuarto, te pedimos que leas el caso El Ámbar, la historia de una
+     comunidad organizada. Aquí te presentamos este caso a continuación.
+
+                     EL ÁMBAR, LA HISTORIA DE UNA COMUNIDAD ORGANIZADA
+
+
+
+     La comunidad El Ámbar, municipio de Jitotol       en grupos de trabajo, se capacitaron con
+     se constituyó como ejido en 1987, después de      los veterinarios que apoyaban el proyecto
+     una gestión muy larga de sus integrantes para     y para el arranque del mismo celebraron
+     lograr la dotación de tierra. Los integrantes     una fiesta en la que toda la comunidad
+     del grupo hacían reuniones, cooperaban            convivió y durante la cual el Ilol -o curandero
+     para que el comité saliera a gestionar              tradicional- del municipio vecino, celebró
+     y se mantenían constantemente                          un ritual de bendición a los animales
+     informados y participando. Cuando                         y al grupo. Para la comunidad esta
+     al fin se conformó el ejido, todos                           celebración fue muy importante: “si
+     los hombres adultos y solo                                      los animales y nosotros estamos
+     las mujeres viudas, cuyos                                          contentos, compartimos y nos
+     esposos           murieron                                            organizamos, entonces el
+     durante la lucha por                                                   proyecto va a funcionar”.
+     la    tierra,    quedaron
+     como       ejidatarios   y                                               La comunidad fue cons-
+     ejidatarias. Las familias                                             truyendo su organización
+     que conformaron el ejido                                           mediante el conjunto de comités
+     heredaron los sistemas de cultivo                               comunitarios necesarios –de agua
+     que ya existían en la finca: maíz,                          potable, de salud, de la escuela, de obras,
+     potrero, bosque y cafetales.                             etc.- y una fuerte cohesión de su asamblea
+                                                           general, desde donde se toman las decisiones
+     La asamblea distribuyó los terrenos de manera     de la vida de la población, mediante un complejo
+     equitativa entre todos los ejidatarios, de tal    mecanismo de construcción de consensos y de
+     manera que a todos les tocara igual cantidad      asambleas.
+     de terreno para hacer milpa y cafetal.
+                                                       Durante la etapa posterior al año 1994, la región
+     El potrero y el bosque quedaron para uso          vivió un proceso muy difícil de introducción de
+     común. Además, delimitaron el área del fundo      siembra de marihuana, a raíz de la presencia del
+     común, o sea el terreno en el que se estableció   ejército en la selva lacandona. Al igual que en
+     el poblado y también se distribuyeron los         muchas comunidades cercanas, en El Ámbar
+     lotes para viviendas y solares. Iniciaron el      algunas personas empezaron a sembrarla.
+     aprovechamiento del potrero, mediante             Las autoridades promovieron la discusión
+     la introducción de ganado mejorado. Para          durante muchos días del tema y finalmente,
+     su cuidado, los ejidatarios se organizaron        la asamblea acordó que no se permitiría ese
+                                            MANUAL 4. La Seguridad Alimentaria en mi comunidad /       37
+
+
+
+
+cultivo en la comunidad por todos los riesgos         la realizan de manera individual y no
+que implica para los jóvenes y para la paz de         obtienen buenos precios
+los habitantes; acordaron rondines mensuales          - los jóvenes, tanto mujeres como
+por todos los terrenos y expulsar a quienes           hombres, no tienen muchas opciones de
+tuvieran dicho cultivo. Después de los dos            trabajo, ni los que logran estudiar ni los
+primeros expulsados, nadie más sembró                 que no lo hacen
+marihuana y esa acción colectiva ha permitido         - la violencia hacia las mujeres, de la que
+a esta comunidad estar libre de siembra y de          se puede hablar poco en la asamblea, pero
+jóvenes adictos. Paralelamente, la comunidad          que las parteras y promotoras de salud
+ha realizado una tarea de promoción de la             conocen y tratan de atender
+salud y de gestión del mejoramiento del               - el agua que empieza a escasear, porque la
+poblado: escuelas, canchas para deportes y            montaña se ha ido deforestando y muchos
+organización de torneos.                              cafetales se derribaron en la pasada crisis
+                                                      de precios del café
+Actualmente, existen varios grupos en la              - la división política
+comunidad:                                            - las adicciones principalmente alcoholismo
+   - los ejidatarios
+   - los jóvenes que no tienen derecho agrario    Después de leer el caso, elabora la herramienta
+   y que van heredando terreno de sus padres,     de “El comal y las tortillas”, para ello realiza
+   pero están buscando alternativas de vida,      lo que se indica en el siguiente ejercicio. De
+   algunas emigrando y otras buscando             acuerdo a la historia El Ámbar:
+   cómo mejorar sus ingresos
+   - mujeres artesanas y otras que tienen             a. Identifica las instituciones y los grupos
+   proyectos de diversas actividades                     existentes en la comunidad.
+   productivas                                        b. Analiza cómo se interrelacionaron
+   - los cafeticultores que han intentado                entre ellos para el logro de un objetivo.
+   varias formas de producción orgánica y de          c. Identifica qué grupos existentes están
+   organización                                          más relacionados con el tema de la SA.
+   - los productores de tomate
+                                                  Realiza una interpretación de estos puntos,
+La comunidad enfrenta varios problemas en la      haciendo el diagrama del comal y las tortillas;
+actualidad:                                       sube a la plataforma del Diplomado la
+    - la comercialización de sus productos        fotografía del comal y las tortillas que elabores.
+38   / Diplomado en Promoción Comunitaria
+
+
+
+
+     EVIDENCIA MODULAR
+     Lo que se va a realizar en la Evidencia de este Módulo son básicamente dos tareas:
+
+        a) Reconocer la situación que guarda tu comunidad con relación a los cuatro pilares de la
+           Seguridad Alimentaria mediante la aplicación de la herramienta “Diagnóstico rápido de
+           la Seguridad Alimentaria”
+
+        b) Identificar los grupos existentes que contribuyen, o tienen potencial de contribuir de
+           manera directa para el logro de la Seguridad Alimentaria, mediante la aplicación de
+           herramienta “El comal y las tortillas”.
+
+     Para reconocer la situación de Seguridad Alimentaria de tu comunidad, tendrás que:
+        a. Aplicar la herramienta de “Diagnóstico rápido de la Seguridad Alimentaria” en tu
+             comunidad.
+        b. Después de aplicar la herramienta, llena los cuadros del DXrápidoS.A_Sistematización
+             los cuales te ayudarán a sistematizar toda la información que recabaste en las encuestas.
+        c. Ahora, a partir de la información que tienes, reflexiona sobre las preguntas que aparecen
+             en el mismo archivo. Anota tus respuestas en el mismo documento. DXrápidoS.A_
+             Sistematización presentación Powerpoint.
+        d. Sube el archivo en el enlace que está en el portal del Diplomado en internet, ya que éste
+             será calificado por tu Tutor.
+
+     Para identificar los grupos existentes en tu comunidad que contribuyen o tienen potencial de
+     contribuir de manera directa para el logro de la Seguridad Alimentaria:
+
+        a. Aplica la herramienta de “El comal y las tortillas” en tu comunidad a través de una
+           reunión comunitaria. Para esto te anexamos un documento para que lo uses como guía
+           (herramienta el comal y las tortillas_PDF.pdf).
+        b. En cuanto tengas hecho el diagrama, tómale una foto y súbela en el apartado de la
+           plataforma.
+        c. Responde las siguientes preguntas:
+           · ¿Cuáles son los grupos existentes que están relacionados con la Seguridad Alimentaria?
+           · Esos grupos ¿quieren trabajar por la Seguridad Alimentaria de tu comunidad?
+
+
+     Con base a las dos tareas anteriores, reflexiona y contesta:
+            ¿Cuál de los pilares de la Seguridad Alimentaria te interesa atender y desarrollar un plan
+            de acción para mejorar tu comunidad y por qué?
+                Disponibilidad y uso de alimentos para autoconsumo (enfoque nutrición)
+                Acceso: Generación de ingresos a partir de un SPP
+                Acceso: Ahorro comunitario
+                Estabilidad: Agua y suelo
+                                             MANUAL 4. La Seguridad Alimentaria en mi comunidad /     39
+
+
+
+
+                                                                           ANEXO
+                                         Glosario de términos relevantes sobre
+                                  la Seguridad Alimentaria y Nutricional (SAN)
+A continuación te presentamos una serie de conceptos que la FAO recomienda, para que quienes
+hacemos promoción comunitaria para el cambio, hablemos el mismo lenguaje.
+
+                                                                              Dieta equilibrada
+Una dieta equilibrada es la que proporciona la energía y todos los nutrientes esenciales para el
+crecimiento y una vida sana y activa. Dado que pocos alimentos contienen todos los nutrien-
+tes necesarios que permiten un crecimiento normal, el mantenimiento y el funcionamiento del
+organismo humano, para cubrir las necesidades de macronutrientes y micronutrientes de una
+persona su alimentación ha de ser variada.
+
+Cualquier combinación de alimentos que proporcione la cantidad correcta de energía alimentaria
+y todos los nutrientes esenciales en las cantidades y proporciones óptimas constituye una dieta
+equilibrada.
+
+                                                                                            Hambre
+Los nutricionistas han calculado la cantidad de energía alimentaria que las personas de diversa
+edad y sexo con distintos niveles de actividad en culturas diferentes precisan para llevar una vida
+sana y activa. Cuando las personas no tienen acceso a la cantidad de energía alimentaria necesa-
+ria para su nivel normal de actividad, se sienten hambrientas. Si la situación persiste durante más
+tiempo, conduce a la desnutrición y, en último término, a la muerte.
+
+Para la Cruzada Nacional contra el Hambre (CNcH) que encabeza el gobierno federal de México,
+el hambre se define como la situación que enfrenta una persona al encontrarse en pobreza
+extrema y con carencia alimentaria. Esta definición considera tanto el ingreso por debajo de la
+línea de bienestar mínimo, que representa el costo de una canasta de alimentos mínimos necesa-
+rios para tener una nutrición adecuada, así como la carencia de acceso a la alimentación, que se
+basa en el concepto de inseguridad alimentaria. A este concepto, el consejo que está encargado
+de coordinar la política social en México (CONEVAL), le ha llamado pobreza extrema alimentaria.
+
+                                                                                   Hambruna
+Por hambruna se entiende la escasez extrema de alimentos, la cual da lugar a un hambre aguda
+que afecta a un grupo específico de población en un área geográfica definida. Por lo general
+conduce a la inanición y a la muerte de una parte de la población afectada.
+
+La nutrición es la consecuencia de la ingesta de alimentos y la utilización de nutrientes por el
+organismo. Una buena nutrición produce un estado físico y fisiológico saludable. Se logra cuando
+la ingesta, la absorción y la utilización de alimentos proporcionan todos los nutrientes esencia-
+les en las cantidades requeridas. Una nutrición deficiente produce un estado fisiológico poco
+saludable y es debida a la falta de acceso físico, económico, social o fisiológico a las cantidades
+adecuadas de energía alimentaria y nutrientes.
+Las consecuencias de una nutrición deficiente pueden consistir en trastornos del desarrollo físico
+y mental, baja de defensas del cuerpo, aumento de la propensión a las enfermedades, disminución
+40   / Diplomado en Promoción Comunitaria
+
+
+
+
+     de la capacidad de trabajo y disminución de la productividad. Una nutrición óptima contribuye al
+     desarrollo y a que cada persona alcance todo su potencial humano.
+
+     Malnutrición
+     La malnutrición se define como un trastorno nutricional, cualquiera que sea su forma, y abarca
+     tanto la desnutrición como la sobrealimentación. Está relacionada con desequilibrios de energía,
+     de macro y micronutrientes específicos así como en los hábitos alimentarios. La malnutrición
+     se produce cuando la ingesta de macro y micronutrientes esenciales no satisface o supera las
+     necesidades metabólicas de nutrientes. Estas necesidades metabólicas varían con la edad, el sexo
+     y otros estados fisiológicos y también se ven afectadas por las condiciones ambientales, como la
+     escasez de higiene y saneamiento, que provocan diarrea transmitida por los alimentos y el agua.
+
+     La malnutrición es especialmente grave para los niños de pecho durante los primeros dos años de
+     vida así como para los niños pequeños, y tiene efectos a largo plazo en gran medida irreversibles
+     en la capacidad de los niños para crecer y aprender, así como para llegar a ser adultos productivos
+     en el futuro. Esto puede limitar el potencial de desarrollo de sociedades y naciones enteras, y
+     suponer una carga sanitaria y humanitaria costosa y permanente para el país.
+
+     Nutrientes
+     Los nutrientes son las sustancias así como los elementos y compuestos químicos que contienen
+     los alimentos. Nos hacen crecer, mantienen nuestro organismo en buen estado, nos dan ener-
+     gía y nos mantienen sanos. Para todos los nutrientes, existen recomendaciones en cuanto a la
+     ingesta diaria y los niveles inocuos de ingesta.
+
+     Seguridad Alimentaria
+     Existe seguridad alimentaria cuando todas las personas tienen en todo momento acceso físico y
+     económico a suficientes alimentos inocuos y nutritivos para satisfacer sus necesidades alimenti-
+     cias y sus preferencias en cuanto a los alimentos a fin de llevar una vida activa y sana.
+
+     Seguridad Alimentaria y Nutricional (SAN)
+     Hay seguridad alimentaria y nutricional cuando todas las personas tienen en todo momento
+     acceso físico, social y económico a alimentos en cantidad y de calidad suficientes en términos de
+     variedad, diversidad, contenido de nutrientes e inocuidad para satisfacer sus necesidades alimen-
+     ticias y sus preferencias en cuanto a los alimentos, a fin de llevar una vida activa y sana, y tienen
+     un entorno sanitario y una salud, educación y cuidados adecuados.
+
